@@ -70,6 +70,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://doldamjeju.com/posts/2026-12-29.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29.html"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/day-2026-12-29.jpg</image:loc>
+      <image:title>구름이 전용 담요인 줄 알았는데, 원래 주인이 따로 있었다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://doldamjeju.com/posts/2026-12-29-gohyang.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29-gohyang.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29-gohyang.html"/>
@@ -799,6 +811,18 @@
     <image:image>
       <image:loc>https://doldamjeju.com/tip-2026-03-14-west-east.jpg</image:loc>
       <image:title>제주 동쪽 vs 서쪽, 주말 하루 나들이 동선 잡는 법</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://doldamjeju.com/zh/posts/2026-12-29.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29.html"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/day-2026-12-29.jpg</image:loc>
+      <image:title>以为那条毯子是云朵专用的，原来主人另有其人</image:title>
     </image:image>
   </url>
   <url>

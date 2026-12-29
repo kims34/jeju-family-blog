@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 13:46:08 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:30:40 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -17,6 +17,14 @@
       <title>돌담 너머 네 식구</title>
       <link>https://doldamjeju.com/</link>
     </image>
+    <item>
+      <title>구름이 전용 담요인 줄 알았는데, 원래 주인이 따로 있었다</title>
+      <link>https://doldamjeju.com/posts/2026-12-29.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-29.html</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>화요일 낮에 집에 잠깐 들어왔더니 거실 소파 위가 평소랑 달랐다. 담요가 뭉쳐진 채로 아래까지 흘러내려 있다. 아내가 또 어디 놔둔 건가 싶어 집어 올리려는데, 담요 속에서 하얀 털 뭉치가 슬쩍 나왔다. 구름이다. 파스텔 줄무늬 담요를 이불 삼아 머리까지 덮고, 턱만 소파에 대고 나를 빤히 본다. 그 눈빛이 딱 ‘안 건드려도 되지?’ 하는 눈이다. 나는 그냥 지나갔다.</description>
+    </item>
     <item>
       <title>제주 노형 고향숯불막창 제주본점 — 월요일 밤 초벌 막창, 부추 양념장에 싹 비벼 먹었다</title>
       <link>https://doldamjeju.com/posts/2026-12-29-gohyang.html</link>

@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 13:46:08 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:30:40 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -17,6 +17,14 @@
       <title>石墙那头的一家四口</title>
       <link>https://doldamjeju.com/zh/</link>
     </image>
+    <item>
+      <title>以为那条毯子是云朵专用的，原来主人另有其人</title>
+      <link>https://doldamjeju.com/zh/posts/2026-12-29.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-29.html</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <category>济州日常</category>
+      <description>周二白天回家一趟，客厅沙发上摊着一条毯子，里面钻出一团白毛——是云朵。毯子本来是女儿的，可先钻进去的是它。</description>
+    </item>
     <item>
       <title>济州老衡 고향숯불막창 济州本店 — 周一晚上的初烤猪肠，韭菜蘸酱一拌真下饭</title>
       <link>https://doldamjeju.com/zh/posts/2026-12-29-gohyang.html</link>
