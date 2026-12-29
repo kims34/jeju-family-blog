@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 16:30:40 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:28:21 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -112,6 +112,14 @@
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 한 끼</category>
       <description>서귀포 올레시장 근처 오는정김밥. 밥 사이에 박힌 튀긴 유부가 바삭 고소하고 밥 간이 세지 않아 계속 손이 간다. 오는정김밥 4,500원, 치즈·깻잎 5,500원, 참치·떡갈비 6,000원. 다만 포장만 되고 두 줄부터 예약을 받으며 주차할 곳이 없다는 건 알고 가야 한다.</description>
+    </item>
+    <item>
+      <title>제주 노형 얼큰시원 생고기 김치찌개 노형점 — 화요일 점심 7,900원 냄비 김치찌개, 물·반찬은 셀프인 가성비 집</title>
+      <link>https://doldamjeju.com/posts/2026-12-22-kimchijjigae.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-22-kimchijjigae.html</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>화요일 점심, 노형에서 볼일 보고 들어간 김치찌개집. 냄비째 끓여 나오는 생고기 김치찌개가 얼큰하고 시원한 국물 쪽이고, 떡과 고기가 넉넉히 들어간다. 7,900원에 공기밥 1,000원, 물과 추가 반찬은 셀프다. 손님 대접하는 고급 식당은 아니고 가성비로 밥 한 끼 먹는 동네 집. 간판의 24시는 가려져 있고, 문에는 아침 9시부터 밤 11시 20분까지라고 적혀 있다.</description>
     </item>
     <item>
       <title>시험에 자꾸 틀려서, 딸을 서대문형무소까지 데리고 갔다</title>

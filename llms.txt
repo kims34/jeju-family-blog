@@ -7,8 +7,8 @@ Updated: 2026-12-29
 ## 소개 (KO / 中文 / English / 日本語)
 - **한국어**: 제주에서 살아가는 엄마, 아빠, 중2 딸, 강아지 네 식구의 소소한 하루 이야기. 돌담 너머 네 식구의 제주 일상 기록.
 - **中文**: 定居济州第5年的一家四口自费记录：济州岛美食真实测评、优缺点与韩文地址（可直接粘贴到Naver地图）、济州旅行实用贴士、家庭日常。无广告无赞助。
-- **English**: An English feed of all 62 posts from a family of four living in Jeju — 27 self-paid restaurant posts with the full story, pros and cons, ratings, menus, hours and map links in English, plus 18 daily-life stories and 17 living tips. 100% self-paid, no ads or sponsorships.
-- **日本語**: 済州に5年住む一家のブログ全62記事の日本語フィード。自腹で食べたグルメ27軒は本文・良い点と惜しい点・評価・メニュー・営業時間・地図リンクまで日本語で全文掲載、済州の日常18話と暮らしのコツ17本も紹介。100%自腹、広告・スポンサーなし。
+- **English**: An English feed of all 63 posts from a family of four living in Jeju — 28 self-paid restaurant posts with the full story, pros and cons, ratings, menus, hours and map links in English, plus 18 daily-life stories and 17 living tips. 100% self-paid, no ads or sponsorships.
+- **日本語**: 済州に5年住む一家のブログ全63記事の日本語フィード。自腹で食べたグルメ28軒は本文・良い点と惜しい点・評価・メニュー・営業時間・地図リンクまで日本語で全文掲載、済州の日常18話と暮らしのコツ17本も紹介。100%自腹、広告・スポンサーなし。
 - 모든 가격·영업시간은 방문·정리 당시 기준이며, 방문 전 확인을 권장합니다. 인용 시 출처 `doldamjeju.com`을 함께 표기해 주세요.
 
 ## 주요 페이지
@@ -17,12 +17,12 @@ Updated: 2026-12-29
 - [繁體中文指南](https://doldamjeju.com/zh-tw/)
 - [English food guide](https://doldamjeju.com/en/index.html)
 - [日本語 済州グルメガイド](https://doldamjeju.com/ja/index.html)
-- [제주 현지인 맛집 지도 27곳](https://doldamjeju.com/map.html) · [中文](https://doldamjeju.com/zh/map.html) · [English](https://doldamjeju.com/en/map.html) · [日本語](https://doldamjeju.com/ja/map.html)
+- [제주 현지인 맛집 지도 28곳](https://doldamjeju.com/map.html) · [中文](https://doldamjeju.com/zh/map.html) · [English](https://doldamjeju.com/en/map.html) · [日本語](https://doldamjeju.com/ja/map.html)
 - [전체 상세 데이터 llms-full.txt](https://doldamjeju.com/llms-full.txt)
 - [RSS 한국어](https://doldamjeju.com/rss.xml) · [RSS 中文](https://doldamjeju.com/zh/rss.xml)
 - [sitemap.xml](https://doldamjeju.com/sitemap.xml)
 
-## 제주 한 끼 — 내돈내산 식당 27곳 (지역 · 평점 · 대표 메뉴·가격 · 링크)
+## 제주 한 끼 — 내돈내산 식당 28곳 (지역 · 평점 · 대표 메뉴·가격 · 링크)
 - [제주 노형 고향숯불막창 제주본점](https://doldamjeju.com/posts/2026-12-29-gohyang.html) — 제주시 노형동 · ★ 4.2/5.0 · 대표 메뉴·가격: 돼지막창(1인분 200g) 15,000원 · 소막창(200g) 22,000원 · 오겹살(200g) 20,000원 · 생갈비(300g) 25,000원 · 항정살(200g) 22,000원 · 가브리살(200g) 22,000원 · 국수 3,000원 · 공기밥 1,000원 · 된장찌개 추가 3,000원 · 소주·맥주 5,000원 · 막걸리 3,000원 · 청하 6,000원 · 복분자 20,000원 · 음료수 2,000원
   월요일 저녁 아내가 막창이 땡긴다고 해서 노형까지 나갔다. 초벌해서 나오는 돼지막창은 잡내 없이 쫄깃하고 부추 양념장에 싸 먹으면 술이 술술 넘어간다. 다만 주말 저녁엔 대기가 길고 자리가 좁은 편, 막창은 외국산이고 제주산은 오겹살·항정살·가브리살이다. ([한국어 글](https://doldamjeju.com/posts/2026-12-29-gohyang.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-29-gohyang.html))
 - [제주 도깨비갈비찜](https://doldamjeju.com/posts/2026-12-28-dokkaebi.html) — 제주시 도깨비도로 · ★ 3.9/5.0 · 대표 메뉴·가격: 소갈비찜(간장맛·매운맛·1인) 26,000원 · 돼지갈비찜(매운맛·간장맛·1인) 20,000원 · 갈비탕 15,000원 · 고기추가 5,000원 · 김치찌개 10,000원 · 된장찌개 10,000원 · 물냉면(평양식) 12,000원 · 비빔냉면(평양식) 12,000원 · 고기만두 7,000원 · 김치만두 8,000원 · 반반만두 8,000원 (공기밥 별도)
@@ -35,6 +35,8 @@ Updated: 2026-12-29
   판포포구 바다가 창밖으로 보이는 흑돼지집. 흑돼지 반반 세트 500g 59,000원에 새우·소시지·고사리·김치찌개·멜젓까지 세트 구성이 알차고, 초벌한 고기를 직원이 불판에 올려 준다. 다만 흑돼지 세트가 5만~8만 원대라 가볍지 않고, 화요일은 쉬며 지금은 연말 휴무 안내가 걸려 있어 방문 전 확인이… ([한국어 글](https://doldamjeju.com/posts/2026-12-29-panpogeuttae.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-29-panpogeuttae.html))
 - [서귀포 오는정김밥](https://doldamjeju.com/posts/2026-12-29-oneunjeong.html) — 서귀포 올레시장 · ★ 3.8/5.0 · 대표 메뉴·가격: 오는정김밥 4,500원 · 깻잎김밥 5,500원 · 치즈김밥 5,500원 · 참치김밥 6,000원 · 떡갈비김밥 6,000원 (두 줄부터 주문 · 포장 전용)
   서귀포 올레시장 근처 오는정김밥. 밥 사이에 박힌 튀긴 유부가 바삭 고소하고 밥 간이 세지 않아 계속 손이 간다. 오는정김밥 4,500원, 치즈·깻잎 5,500원, 참치·떡갈비 6,000원. 다만 포장만 되고 두 줄부터 예약을 받으며 주차할 곳이 없다는 건 알고 가야 한다. ([한국어 글](https://doldamjeju.com/posts/2026-12-29-oneunjeong.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-29-oneunjeong.html))
+- [제주 노형 얼큰시원 생고기 김치찌개 노형점](https://doldamjeju.com/posts/2026-12-22-kimchijjigae.html) — 제주시 노형동 · ★ 4.2/5.0 · 대표 메뉴·가격: 김치찌개 7,900원 · 수제돈까스 9,000원 · 제육볶음 9,000원 · 영양비빔밥 7,900원 · 콩나물해장국 5,900원 · 오징어한마리 13,000원 · 아강발 15,000원 · 메밀전병 9,000원 · 계란말이 7,000원 · 갈비만두 7,000원 · 찐만두 6,000원 · 생고기 추가 3,000원 · 김치 추가 2,000원 · 햄사리 3,000원 · 만두사리 3,000원 · 오뎅사리 1,000원 · 두부사리 1,000원 · 라면사리 1,000원 · 공기밥 1,000원 · 소주·맥주 5,000원 · 막걸리 3,500원 · 음료수 2,000원
+  화요일 점심, 노형에서 볼일 보고 들어간 김치찌개집. 냄비째 끓여 나오는 생고기 김치찌개가 얼큰하고 시원한 국물 쪽이고, 떡과 고기가 넉넉히 들어간다. 7,900원에 공기밥 1,000원, 물과 추가 반찬은 셀프다. 손님 대접하는 고급 식당은 아니고 가성비로 밥 한 끼 먹는 동네 집. 간판의 24시는 가… ([한국어 글](https://doldamjeju.com/posts/2026-12-22-kimchijjigae.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-22-kimchijjigae.html))
 - [연동 돈떵이](https://doldamjeju.com/posts/2026-12-18-dontteongi.html) — 제주시 연동 · ★ 3.9/5.0 · 대표 메뉴·가격: 근고기(600g) 45,000원 · 흑돼지(600g) 57,000원 · 추가 목살 30,000원 · 추가 오겹살 15,000원 · 김치찌개 6,000원
   신제주 연동 골목의 연탄 초벌 근고기 집. 근고기 600g 45,000원에 불향 제대로 난 목살·오겹살에 멜젓이 좋다. 주차가 정말 어렵고, 추가 고기가 1인분 단위라 소량 추가가 애매한 건 아쉽다. ([한국어 글](https://doldamjeju.com/posts/2026-12-18-dontteongi.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-18-dontteongi.html))
 - [일품순두부 제주노형점](https://doldamjeju.com/posts/2026-12-14-ilpum.html) — 제주시 노형동 · ★ 4.3/5.0 · 대표 메뉴·가격: 일품·해물·섞어·차돌박이·해장·김치돼지순두부 각 10,000원 · 매생이굴·소곱창순두부 각 11,000원 · 소모듬순두부 12,000원 · 두부김치 15,000원

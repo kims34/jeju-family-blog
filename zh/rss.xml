@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 16:30:40 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:28:21 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -112,6 +112,14 @@
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州一餐</category>
       <description>西归浦偶来市场附近的 오는정김밥。饭里夹的炸油豆腐又香又脆，米饭调味不重，一口接一口停不下来。오는정김밥 4,500韩元，芝士·苏子叶 5,500韩元，金枪鱼·年糕排骨 6,000韩元。不过只做打包、两卷起订，也没有停车位，这些得先知道。</description>
+    </item>
+    <item>
+      <title>济州老衡 얼큰시원 생고기 김치찌개 노형점 — 周二午餐 7,900韩元一锅泡菜汤，水和加小菜都是自助的实惠小店</title>
+      <link>https://doldamjeju.com/zh/posts/2026-12-22-kimchijjigae.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-22-kimchijjigae.html</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+      <category>济州一餐</category>
+      <description>周二午餐，在老衡办完事走进的泡菜汤店。整锅端上来的生肉泡菜汤偏辣、汤头清爽，辛奇、猪肉和年糕给得实在。7,900韩元，米饭1,000韩元，水和加小菜都是自助。不是请客用的高级餐厅，而是图实惠吃一顿的社区小店。招牌上的“24시”被遮住了，门上写着早上9点到晚上11点20分。</description>
     </item>
     <item>
       <title>历史老考错，我干脆把女儿带去了西大门刑务所</title>
