@@ -188,9 +188,19 @@
   .feed.list-mode .mini-map-card,
   .feed:not(.detail-mode) .mini-map-card { display: none !important; }
   .feed.detail-mode .mini-map-card { display: block !important; width: auto; max-width: none; }
-  .mini-map { width: 100%; height: 190px; background: var(--surface-soft); pointer-events: none !important; touch-action: pan-y !important; }
-  .mini-map, .mini-map * { pointer-events: none !important; }
-  .mini-map .leaflet-container, .mini-map .leaflet-pane { touch-action: pan-y !important; }
+  /* Cooperative gestures (2026-12-29): one finger scrolls the page, two fingers pan + pinch-zoom.
+     Touch behaviour + .mp-gesture-toast styles come from map_gesture_shared.GESTURE_CSS. */
+  .mini-map { position: relative; width: 100%; height: 190px; background: var(--surface-soft); overflow: hidden; }
+
+  /* Cooperative map gestures (2026-12-29): one finger scrolls the page, two fingers pan/zoom.
+     Shared by /map.html (4 languages) and every mini map via map_gesture_shared.py. */
+  .mp-gesture-toast { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); z-index: 1200; max-width: calc(100% - 28px); margin: 0; padding: 4px 11px; border-radius: 999px; background: rgba(36, 38, 40, 0.62); color: #fff; font-size: 11px; font-weight: 700; line-height: 1.5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; opacity: 0; transition: opacity 0.2s ease; }
+  .mp-gesture-toast.is-on { opacity: 1; }
+  @media (max-width: 820px), (pointer: coarse) {
+    .mp-map, .mini-map,
+    .mp-map .leaflet-container, .mini-map .leaflet-container { touch-action: pan-y !important; }
+  }
+
   .mini-map-pin-wrap { background: transparent; border: 0; }
   .mini-map-pin { display: block; width: 22px; height: 22px; border-radius: 50%; background: #D96226; border: 3px solid #fff; box-sizing: border-box; box-shadow: 0 0 0 4px rgba(217, 98, 38, 0.28), 0 2px 6px rgba(36, 38, 40, 0.35); }
   .mini-map-fallback { margin: 0; height: 190px; display: flex; align-items: center; justify-content: center; padding: 16px; text-align: center; color: var(--ink-muted); font-size: 13px; }
@@ -229,7 +239,7 @@
 <article class="post" data-id="2026-12-27-seureureuk" data-cat="cafe" data-area="seogwipo">
 <!-- minimap:start 2026-12-27-seureureuk -->
       <div class="mini-map-card" data-place-id="2026-12-27-seureureuk">
-        <div class="mini-map" role="img" aria-label="店铺位置地图" data-lat="33.232260" data-lng="126.463340"></div>
+        <div class="mini-map" role="img" aria-label="店铺位置地图" data-lat="33.232260" data-lng="126.463340" data-gesture-msg="请用双指移动地图"></div>
         <div class="mini-map-links"><a class="mini-map-link gmap" data-mapk="google" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%A0%9C%EC%A3%BC%EC%B9%B4%ED%8E%98%20%EC%8A%A4%EB%A5%B4%EB%A5%B5%20%EC%A0%9C%EC%A3%BC%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C%20%EB%A7%90%EC%A7%88%EB%A1%9C%20428" target="_blank" rel="noopener noreferrer">谷歌地图</a><a class="mini-map-link naver" data-mapk="naver" href="https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%B9%B4%ED%8E%98%20%EC%8A%A4%EB%A5%B4%EB%A5%B5" target="_blank" rel="noopener noreferrer">Naver 地图</a><a class="mini-map-link allmap" data-mapk="allmap" href="../map.html#place=2026-12-27-seureureuk">全部美食地图</a></div>
       </div>
       <!-- minimap:end 2026-12-27-seureureuk -->
@@ -385,6 +395,125 @@
 </script>
 <script>
 (function () {
+  /* Cooperative map gestures (2026-12-29) — shared by map.html (4 languages) and every mini map.
+     Touch: one finger scrolls the page (touch-action: pan-y); two fingers pan + pinch-zoom at once.
+     Desktop: Leaflet mouse drag + wheel zoom remain enabled by the map options in the caller. */
+  function __mpCoopGestures(map, el, opts) {
+    if (!map || !el || el.__mpCoopReady) return;
+    el.__mpCoopReady = true;
+    opts = opts || {};
+    var msg = opts.toast || el.getAttribute('data-gesture-msg') || '';
+    var toastEl = document.createElement('div');
+    toastEl.className = 'mp-gesture-toast';
+    toastEl.setAttribute('role', 'status');
+    toastEl.setAttribute('aria-live', 'polite');
+    toastEl.textContent = msg;
+    el.appendChild(toastEl);
+    var toastTimer = null;
+    function hideToast() {
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = null;
+      toastEl.classList.remove('is-on');
+    }
+    function showToast() {
+      if (!msg) return;
+      toastEl.textContent = msg;
+      toastEl.classList.add('is-on');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(hideToast, 1800);
+    }
+    var coarse = !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+    if (!coarse) return;
+
+    var zooming = false, moved = false, zoom = 0, center = null, animRequest = null;
+    var pinchStartLatLng = null, startDist = 0, startZoom = 0, centerPoint = null, single = null;
+
+    function pointOf(t) {
+      var r = el.getBoundingClientRect();
+      return L.point(t.clientX - r.left, t.clientY - r.top);
+    }
+    function distance(a, b) {
+      var dx = a.x - b.x, dy = a.y - b.y;
+      return Math.sqrt(dx * dx + dy * dy);
+    }
+    function setPinching(on) {
+      if (on) {
+        el.classList.add('mp-pinching');
+        try { el.style.setProperty('touch-action', 'none', 'important'); } catch (err) { el.style.touchAction = 'none'; }
+      } else {
+        el.classList.remove('mp-pinching');
+        try { el.style.removeProperty('touch-action'); } catch (err) { el.style.touchAction = ''; }
+      }
+    }
+    function onStart(e) {
+      if (e.touches && e.touches.length === 2 && !zooming) {
+        if (e.cancelable) e.preventDefault();
+        hideToast();
+        single = null;
+        var p1 = pointOf(e.touches[0]), p2 = pointOf(e.touches[1]);
+        centerPoint = map.getSize().divideBy(2);
+        pinchStartLatLng = map.containerPointToLatLng(p1.add(p2).divideBy(2));
+        startDist = distance(p1, p2) || 1;
+        startZoom = map.getZoom();
+        zoom = startZoom;
+        center = map.getCenter();
+        moved = false;
+        zooming = true;
+        map._stop();
+        setPinching(true);
+        document.addEventListener('touchmove', onMove, { passive: false });
+        document.addEventListener('touchend', onEnd, false);
+        document.addEventListener('touchcancel', onEnd, false);
+        return;
+      }
+      if (e.touches && e.touches.length === 1 && !zooming) {
+        var p = pointOf(e.touches[0]);
+        single = { x: p.x, y: p.y, fired: false };
+      }
+    }
+    function onMove(e) {
+      if (zooming && e.touches && e.touches.length >= 2) {
+        if (e.cancelable) e.preventDefault();
+        var p1 = pointOf(e.touches[0]), p2 = pointOf(e.touches[1]);
+        var scale = distance(p1, p2) / startDist;
+        zoom = map.getScaleZoom(scale, startZoom);
+        var offset = p1.add(p2).divideBy(2).subtract(centerPoint);
+        if (scale === 1 && offset.x === 0 && offset.y === 0) return;
+        center = map.unproject(map.project(pinchStartLatLng, zoom).subtract(offset), zoom);
+        if (!moved) { moved = true; map._moveStart(true, false); }
+        if (animRequest) L.Util.cancelAnimFrame(animRequest);
+        animRequest = L.Util.requestAnimFrame(function () { map._move(center, zoom, { pinch: true, round: false }); });
+        return;
+      }
+      if (!zooming && single && e.touches && e.touches.length === 1) {
+        var t = e.touches[0];
+        var r = el.getBoundingClientRect();
+        var dx = (t.clientX - r.left) - single.x, dy = (t.clientY - r.top) - single.y;
+        if (!single.fired && (dx * dx + dy * dy) > 25) { single.fired = true; showToast(); }
+      }
+    }
+    function onEnd(e) {
+      if (!zooming) return;
+      if (e.touches && e.touches.length >= 2) return;
+      zooming = false;
+      document.removeEventListener('touchmove', onMove, false);
+      document.removeEventListener('touchend', onEnd, false);
+      document.removeEventListener('touchcancel', onEnd, false);
+      setPinching(false);
+      if (moved) {
+        if (animRequest) { L.Util.cancelAnimFrame(animRequest); animRequest = null; }
+        var finalZoom = map._limitZoom(zoom);
+        if (map.options.zoomAnimation) map._animateZoom(center, finalZoom, true, map.options.zoomSnap);
+        else map._resetView(center, finalZoom);
+      }
+      moved = false;
+      single = null;
+    }
+
+    el.addEventListener('touchstart', onStart, { passive: false });
+    el.addEventListener('touchmove', onMove, { passive: false });
+  }
+
   var cssHref = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
   var jsSrc = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
   var loading = false, queue = [];
@@ -407,10 +536,12 @@
     ready(function () {
       if (el.getAttribute('data-map-ready') === '2') return;
       el.setAttribute('data-map-ready', '2');
+      var coarse = !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
       var map = L.map(el, {
-        dragging: false, touchZoom: false, scrollWheelZoom: false, doubleClickZoom: false,
+        dragging: !coarse, touchZoom: false, scrollWheelZoom: !coarse, doubleClickZoom: false,
         boxZoom: false, keyboard: false, zoomControl: false, attributionControl: true, zoomAnimation: false
       }).setView([lat, lng], 15);
+      __mpCoopGestures(map, el);
       var osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 19,
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
@@ -425,8 +556,6 @@
         icon: L.divIcon({ className: 'mini-map-pin-wrap', html: '<span class="mini-map-pin" aria-hidden="true"></span>', iconSize: [22, 22], iconAnchor: [11, 11] }),
         interactive: false, keyboard: false
       }).addTo(map);
-      el.style.pointerEvents = 'none';
-      el.style.touchAction = 'pan-y';
       setTimeout(function () { try { map.invalidateSize(); } catch (e) {} }, 50);
     });
   }
