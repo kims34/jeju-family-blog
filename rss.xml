@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 05:22:49 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:56:22 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -47,7 +47,7 @@
       <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-29-slowmatcha.html</guid>
       <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 카페</category>
-      <description>화요일 오전, 1100로변 WE호텔 제주 2층에 있는 말차 전문 카페에 들렀다. 통창 밖으로 정원과 숲이 펼치지고, 말차 라떼는 마일드·딥그린·스모키 세 가지 중에 고른다. 슬로우 말차 라떼 6,500원, 말차 유자 몽블랑 11,000원, 소프트 베이크 타르트 4,900원. 호텔 주차장을 그대로 써서 주차도 편하다.</description>
+      <description>화요일 오전, 1100로변 WE호텔 제주 2층에 있는 말차 전문 카페에 들렀다. 통창 밖으로 정원과 숲이 펼치지고, 말차 라떼는 마일드·딥그린·스모키 세 가지 중에 고른다. 시그니처인 슬로우 말차 라떼가 6,500원이고, 디저트로 말차 유자 몽블랑이 있다. 호텔 주차장을 그대로 써서 주차도 편하다.</description>
     </item>
     <item>
       <title>시내엔 비가 부슬부슬, 1100도로는 눈꽃 터널이었다</title>
@@ -143,7 +143,7 @@
       <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-29-oneunjeong.html</guid>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 한 끼</category>
-      <description>서귀포 올레시장 근처 오는정김밥. 밥 사이에 박힌 튀긴 유부가 바삭 고소하고 밥 간이 세지 않아 계속 손이 간다. 오는정김밥 4,500원, 치즈·깻잎 5,500원, 참치·떡갈비 6,000원. 다만 포장만 되고 두 줄부터 예약을 받으며 주차할 곳이 없다는 건 알고 가야 한다.</description>
+      <description>서귀포 올레시장 근처 오는정김밥. 밥 사이에 박힌 튀긴 유부가 바삭 고소하고 밥 간이 세지 않아 계속 손이 간다. 오는정김밥은 한 줄 4,500원이고 다른 김밥도 몇 가지 있다. 다만 포장만 되고 두 줄부터 예약을 받으며 주차할 곳이 없다는 건 알고 가야 한다.</description>
     </item>
     <item>
       <title>제주 노형 얼큰시원 생고기 김치찌개 노형점 — 화요일 점심 7,900원 냄비 김치찌개, 물·반찬은 셀프인 가성비 집</title>
@@ -159,7 +159,7 @@
       <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-21-dongbaek.html</guid>
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 한 끼</category>
-      <description>월요일 점심에 안덕면 상창리까지 내려갔다. 돌담 정원이 있는 국수집인데 고기국수 12,000원, 동백국수 13,000원, 비빔국수 13,000원, 돔베고기 19,000원이다. 흑돼지 뼈를 오래 우린 육수라 진하고 깔끔하다. 가게 맞은편 주차장이 넉넉하고 테이블 간격도 넓다. 다만 화장실이 야외에 있고 고기 식감이 날마다 조금씩 다르다.</description>
+      <description>월요일 점심에 안덕면 상창리까지 내려갔다. 돌담 정원이 있는 국수집인데 고기국수 12,000원, 동백국수 13,000원이 대표다. 흑돼지 뼈를 오래 우린 육수라 진하고 깔끔하다. 가게 맞은편 주차장이 넉넉하고 테이블 간격도 넓다. 다만 화장실이 야외에 있고 고기 식감이 날마다 조금씩 다르다.</description>
     </item>
     <item>
       <title>비수기애호가 — 구좌 한동리 해녀작업장 2층, 삼면이 바다인 창가에서 당근주스 한 잔</title>
@@ -191,7 +191,7 @@
       <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-16-maji.html</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 한 끼</category>
-      <description>수요일 점심에 함덕 골목 안 쌀국수집에 갔다. 차돌 쌀국수 12,000원, 연두부튀김 분짜 15,000원, 갈비 쌀국수 16,000원, 반미 14,000원. 사골 육수가 깔끔하고 차돌박이와 숙주가 듬뿍이다. 줄 서서 주문하는 셀프 시스템에 공기밥은 무료다. 러너 할인 1,000원도 있다. 브레이크가 14:30~17:30이고 일·월은 쉰다.</description>
+      <description>수요일 점심에 함덕 골목 안 쌀국수집에 갔다. 차돌 쌀국수는 12,000원이고 연두부튀김 분짜, 갈비 쌀국수도 있다. 사골 육수가 깔끔하고 차돌박이와 숙주가 듬뿍이다. 줄 서서 주문하는 셀프 시스템에 공기밥은 무료다. 러너 할인 1,000원도 있다. 브레이크가 14:30~17:30이고 일·월은 쉰다.</description>
     </item>
     <item>
       <title>제주 겨울 북서풍·폭설 대비 실전 체크리스트</title>
@@ -223,7 +223,7 @@
       <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-11-samhwa.html</guid>
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 한 끼</category>
-      <description>금요일 저녁, 도련일동 수산물 포장집에 다녀왔다. 한우육회+탕탕이 26,800원, 멍게회 한 접시 15,000원, 모듬회 32,000원. 집에서 먹으려면 이만한 데가 없다. 회전율이 빠른 편이라 회가 신선하고 사장님이 친절하다. 건물 뒤 주차는 2~3대뿐이고 월요일은 쉰다.</description>
+      <description>금요일 저녁, 도련일동 수산물 포장집에 다녀왔다. 한우육회+탕탕이 26,800원, 멍게회 한 접시 15,000원이 시그니처다. 집에서 먹으려면 이만한 데가 없다. 회전율이 빠른 편이라 회가 신선하고 사장님이 친절하다. 건물 뒤 주차는 2~3대뿐이고 월요일은 쉰다.</description>
     </item>
     <item>
       <title>노형 만강촌옛날칼국수 — 보리밥·면사리 무한리필, 가성비 확실한 도민 한 그릇</title>

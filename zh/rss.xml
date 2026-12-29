@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 05:22:49 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:56:22 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -47,7 +47,7 @@
       <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-29-slowmatcha.html</guid>
       <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州咖啡馆</category>
-      <description>周二上午，去了1100路旁WE酒店济州二楼的抹茶专门咖啡店。落地窗外是庭园和树林，抹茶拿铁分Mild·Deep Green·Smoky三种可选。슬로우 말차 라떼 6,500韩元、말차 유자 몽블랑 11,000韩元、소프트 베이크 타르트 4,900韩元。用酒店停车场停车也方便。</description>
+      <description>周二上午，去了1100路旁WE酒店济州二楼的抹茶专门咖啡店。落地窗外是庭园和树林，抹茶拿铁分Mild·Deep Green·Smoky三种可选。招牌슬로우 말차 라떼 6,500韩元，还有말차 유자 몽블랑等甜点。用酒店停车场停车也方便。</description>
     </item>
     <item>
       <title>市区细雨绵绵，1100号公路却是一条雾凇隧道</title>
@@ -143,7 +143,7 @@
       <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-29-oneunjeong.html</guid>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州一餐</category>
-      <description>西归浦偶来市场附近的 오는정김밥。饭里夹的炸油豆腐又香又脆，米饭调味不重，一口接一口停不下来。오는정김밥 4,500韩元，芝士·苏子叶 5,500韩元，金枪鱼·年糕排骨 6,000韩元。不过只做打包、两卷起订，也没有停车位，这些得先知道。</description>
+      <description>西归浦偶来市场附近的 오는정김밥。饭里夹的炸油豆腐又香又脆，米饭调味不重，一口接一口停不下来。오는정김밥一卷4,500韩元，还有芝士、苏子叶、金枪鱼等几种。不过只做打包、两卷起订，也没有停车位，这些得先知道。</description>
     </item>
     <item>
       <title>济州老衡 얼큰시원 생고기 김치찌개 노형점 — 周二午餐 7,900韩元一锅泡菜汤，水和加小菜都是自助的实惠小店</title>
@@ -159,7 +159,7 @@
       <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-21-dongbaek.html</guid>
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州一餐</category>
-      <description>周一中午开车去了安德面上仓里。一家带石墙庭园的汤面店，고기국수 12,000韩元、동백국수 13,000韩元、비빔국수 13,000韩元、돔베고기 19,000韩元。黑猪骨熬的汤头浓而干净。对面停车场宽敞，桌距也宽。不过洗手间在户外，肉的口感每天略有差别。</description>
+      <description>周一中午开车去了安德面上仓里。一家带石墙庭园的汤面店，고기국수 12,000韩元、동백국수 13,000韩元是招牌。黑猪骨熬的汤头浓而干净。对面停车场宽敞，桌距也宽。不过洗手间在户外，肉的口感每天略有差别。</description>
     </item>
     <item>
       <title>비수기애호가 — 旧左汉东里海女作业场二楼，三面环海的窗前喝一杯胡萝卜汁</title>
@@ -191,7 +191,7 @@
       <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-16-maji.html</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州一餐</category>
-      <description>周三中午去了咸德巷子里的越南米粉店。차돌 쌀국수 12,000韩元、연두부튀김 분짜 15,000韩元、갈비 쌀국수 16,000韩元、반미 14,000韩元。牛骨汤清爽，烤牛肉片和豆芽给得很足。先排队点餐的自主模式，米饭免费。跑者有1,000韩元优惠。午休14:30~17:30，周日、周一休息。</description>
+      <description>周三中午去了咸德巷子里的越南米粉店。차돌 쌀국수 12,000韩元，还有연두부튀김 분짜、갈비 쌀국수。牛骨汤清爽，烤牛肉片和豆芽给得很足。先排队点餐的自主模式，米饭免费。跑者有1,000韩元优惠。午休14:30~17:30，周日、周一休息。</description>
     </item>
     <item>
       <title>济州冬季西北风与降雪实用应对清单</title>
@@ -223,7 +223,7 @@
       <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-11-samhwa.html</guid>
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州一餐</category>
-      <description>周五晚上，去了道莲一洞的水产打包店。한우육회+탕탕이 26,800韩元、멍게회一盒15,000韩元、모듬회 32,000韩元。买回家吃没有比这更合适的。周转快所以够新鲜，老板也亲切。楼后只能停2~3辆，周一休息。</description>
+      <description>周五晚上，去了道莲一洞的水产打包店。한우육회+탕탕이 26,800韩元、멍게회一盒15,000韩元是招牌。买回家吃没有比这更合适的。周转快所以够新鲜，老板也亲切。楼后只能停2~3辆，周一休息。</description>
     </item>
     <item>
       <title>老衡 만강촌옛날칼국수 — 整只鸡腿的칼국수，보리밥和面条无限续</title>
