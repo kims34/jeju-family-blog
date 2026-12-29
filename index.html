@@ -526,6 +526,12 @@
   .rating-stars { color: var(--tangerine); letter-spacing: 0.04em; font-size: 13px; white-space: nowrap; }
   .rating-num { color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; margin-left: 4px; }
   .feed.list-mode .rating-card { display: none; }
+  /* 2026-12-30 대표 가격 box under 한눈에 별점 (detail view only; list cards hide it) */
+  .price-card { background: var(--surface-soft); border-radius: 14px; padding: 12px 16px; margin: 0 0 16px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-size: 14px; line-height: 1.55; }
+  .price-card strong { font-size: 12.5px; font-weight: 800; color: var(--tangerine); background: var(--tangerine-soft); border-radius: 999px; padding: 1px 9px; white-space: nowrap; }
+  .price-card .price-main { font-weight: 800; color: var(--ink); }
+  .price-card .price-sub { color: var(--ink-muted); font-size: 13px; }
+  .feed.list-mode .price-card { display: none; }
 
   /* Blog list -> click title to read detail mode */
   .feed.list-mode {
@@ -900,6 +906,93 @@
   </div>
 
   <main class="feed" id="feed">
+
+    <article class="post" data-id="2026-12-30-minkyung" data-cat="food" data-area="east">
+<!-- minimap:start 2026-12-30-minkyung -->
+      <div class="mini-map-card" data-place-id="2026-12-30-minkyung">
+        <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.553720" data-lng="126.825981" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
+        <div class="mini-map-links"><a class="mini-map-link naver" data-mapk="naver" href="https://naver.me/xdnuBZr5" target="_blank" rel="noopener noreferrer">네이버 지도</a><a class="mini-map-link gmap" data-mapk="google" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%AF%BC%EA%B2%BD%EC%9D%B4%EB%84%A4%20%EC%96%B4%EB%93%B1%ED%8F%AC%EC%8B%9D%EB%8B%B9%20%EC%A0%9C%EC%A3%BC%20%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EA%B5%AC%EC%A2%8C%EC%9D%8D%20%ED%95%B4%EB%A7%9E%EC%9D%B4%ED%95%B4%EC%95%88%EB%A1%9C%20830" target="_blank" rel="noopener noreferrer">구글 지도</a><a class="mini-map-link allmap" data-mapk="allmap" href="map.html#place=2026-12-30-minkyung">전체 맛집 지도</a></div>
+      </div>
+      <!-- minimap:end 2026-12-30-minkyung -->
+      <img class="post-cover" src="food-2026-12-30-minkyung.jpg" alt="제주 구좌 민경이네 어등포식당 통우럭튀김 — 접시 가득 붉은 매콤 양념과 송송 썬 파, 통깨를 올린 통우럭 튀김과 뒤쪽 김치·해초무침·알감자" loading="lazy">
+      <div class="post-body">
+        <div class="post-meta">
+          <span class="badge food">제주 한 끼</span>
+          <span>2026.12.30</span>
+          <span>제주시 구좌읍 행원</span>
+          <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.4</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.6</span></span>
+        </div>
+        <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-30-minkyung.html">제주 구좌 민경이네 어등포식당 — 바다 앞에서 통째로 튀긴 우럭, 매콤달콤 양념에 밥 다 비웠다</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.4 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div>
+          </div>
+        </div>
+        <p class="post-excerpt">화요일 점심때 구좌 해안도로를 타다 바다 바로 앞에서 밥을 먹었다. 통째로 튀긴 우럭 위에 매콤달콤한 양념과 파, 통깨가 듬뿍 올라온다. 직원이 먹기 좋게 발라 주고 지느러미까지 바삭하다. 다만 등뼈와 잔가시는 조심해야 하고, 주말 점심엔 대기가 있다.</p>
+        <div class="price-card">
+          <strong>대표 가격</strong>
+          <span class="price-main">우럭정식(1인·2인 이상) 18,000원 · 민경이물회(1인) 18,000원</span>
+          <span class="price-sub">전복죽(1인) 16,000원</span>
+        </div>
+        <div class="post-text">
+          <p>화요일 점심때 구좌 쪽 볼일을 보고 나오는데 배가 고팠다. 그냥 제주시로 올라가기엔 아쉬워서 해안도로로 빠졌다. 월정리를 지나 바다 바로 앞, 도로 하나 건너면 파도 소리가 들리는 자리에 <strong>민경이네 어등포식당</strong>이 있다. 간판에는 ‘민경이네 어등포해녀촌’이라고 적혀 있다. 1999년에 문을 열어 2017년에 이 자리로 옮긴 집이다.</p>
+          <p>들어가 보니 홀이 꽤 넓다. 테이블 간격도 여유 있고, 유리창이 통째로 바다 쪽으로 뚫려 있다. 창가에 앉으면 밥 먹는 내내 바다가 보인다. 점심시간인데도 테이블 절반쯤 차 있었고, 주말 12시에서 1시 사이에는 밖에서 15~30분쯤 기다려야 할 때가 있다. 주차장은 매장 앞뒤로 넓어서 큰 차나 렌터카도 대기 편하다.</p>
+          <p>시킨 건 우럭정식 1인 18,000원. 2인 이상 주문해야 한다. 주문하고 조금 앉아 있으면 통째로 튀긴 우럭이 큰 접시에 나온다. 직원이 “사진 찍으실 거예요?” 하고 먼저 물어본다. 사진을 다 찍으니까 그 자리에서 먹기 좋게 발라 준다. 굵은 등뼈만 빼면 머리부터 꼬리, 지느러미까지 다 먹을 수 있다.</p>
+          <p>겉은 진짜 바삭하다. 지느러미 쪽은 과자처럼 씹힌다. 위에 올린 양념은 매콤달콤한데 많이 자극적이지는 않다. 파를 송송 썰어 넣고 통깨를 뿌려서 씹을 때마다 고소하다. 살은 결이 굵게 떨어지는데 속은 촉촉하다. 양념을 밥 위에 올리고 우럭 살을 한 점 얹어 먹으면 숟가락이 멈추지 않는다. 양념만 먹으면 살짝 짤 수 있으니 밥이랑 같이 먹는 게 낫다.</p>
+          <p>우럭정식에는 해물된장찌개가 뚝배기로 같이 나온다. 꽃게가 들어가서 국물이 얼큰하고 개운하다. 반찬은 김치, 해초무침, 알감자 조림이 나왔는데 짜지 않고 삼삼하다. 우럭 양념이 진해서 오히려 잘 어울린다. 공기밥도 같이 나와서 한 그릇이면 양이 꽤 넉넉하다.</p>
+          <p>메뉴는 그리 많지 않다. 우럭정식, 민경이물회, 전복죽, 전복뚝배기, 제주산 성게국, 제주산 옥돔구이, 갈치조림, 세트메뉴 정도. 민경이물회도 1인 18,000원으로 우럭정식과 같은 값이더라. 옆 테이블 물회국수는 붉은 양념에 한치, 전복, 문어가 들어가 있던데, 다음에 오면 우럭정식이랑 하나 같이 시켜 봐야겠다.</p>
+          <p>아쉬운 건 뼈다. 통우럭이라 등뼈가 굵고 잔가시도 있다. 어르신이나 치아가 약한 분, 아이는 옆에서 발라 주면서 먹여야 한다. 바삭하게 튀긴 게 장점이지만 어른 입에는 살짝 단단하게 느껴질 수 있고, 바짝 튀겨 나와 살이 조금 퍽퍽한 날도 있다. 목요일은 정기휴무고 설·추석 당일에도 쉰다.</p>
+          <p>주말 점심 12시~1시에는 대기가 있을 수 있으니 이른 점심이나 2시가 넘은 시간을 노리는 게 낫다. 월정리해수욕장까지 차로 6분, 세화·김녕해수욕장은 10분, 비자림은 13분, 스누피가든과 성산일출봉은 20분 거리다. 동쪽 돌다가 들르기 좋다.</p>
+          <p>구좌 해안도로에서 바다 보며 한 끼 먹을 일 있으면 여기. 우럭정식 2인분이면 둘이 배부르게 먹는다. 영업은 09:00~20:00, 라스트오더 19:20이고 목요일은 쉰다.</p>
+          <div class="review-split">
+            <div class="review-box pros">
+              <h3>좋았던 점</h3>
+              <ul>
+                <li>통째로 튀긴 우럭, 겉은 바삭하고 지느러미까지 씹힌다</li>
+                <li>직원이 먹기 좋게 발라 줘서 편하다</li>
+                <li>매콤달콤한 양념이 자극적이지 않고 밥도둑이다</li>
+                <li>해물된장찌개가 얼큰하고 개운하다</li>
+                <li>김치·해초무침·알감자 반찬이 삼삼하게 잘 나온다</li>
+                <li>바다 앞 통창 오션뷰, 홀이 넓고 자리 간격이 여유롭다</li>
+                <li>주차장이 넓어 차로 오기 편하다</li>
+                <li>1999년부터 이어 온 구좌 대표 집이다</li>
+              </ul>
+            </div>
+            <div class="review-box cons">
+              <h3>아쉬운 점</h3>
+              <ul>
+                <li>등뼈가 굵고 잔가시가 있어 아이·치아가 약한 분은 주의</li>
+                <li>양념만 먹으면 살짝 짜서 밥과 함께 먹어야 한다</li>
+                <li>주말 점심 12~13시에는 15~30분 대기가 있다</li>
+                <li>바짝 튀겨져 단단하게 느껴질 수 있다</li>
+                <li>목요일 정기휴무 (설·추석 당일 휴무)</li>
+                <li>우럭정식은 2인 이상 주문</li>
+              </ul>
+            </div>
+          </div>
+          <p><strong>한줄 정리:</strong> 구좌 해안도로 바다 앞 우럭튀김. 우럭정식 1인 18,000원, 2인 이상. 통째로 튀겨 지느러미까지 바삭하다. 목요일 쉰다.</p>
+        </div>
+        <div class="place-info">
+          <span><strong>주소</strong> 제주특별자치도 제주시 구좌읍 해맞이해안로 830 1층 (행원리 102) · <a href="https://naver.me/xdnuBZr5" target="_blank" rel="noopener">네이버 지도</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%AF%BC%EA%B2%BD%EC%9D%B4%EB%84%A4%20%EC%96%B4%EB%93%B1%ED%8F%AC%EC%8B%9D%EB%8B%B9%20%EC%A0%9C%EC%A3%BC%20%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EA%B5%AC%EC%A2%8C%EC%9D%8D%20%ED%95%B4%EB%A7%9E%EC%9D%B4%ED%95%B4%EC%95%88%EB%A1%9C%20830" target="_blank" rel="noopener noreferrer">구글 지도</a></span>
+          <span><strong>영업시간</strong> 월~수, 금~일 09:00 ~ 20:00 (라스트오더 19:20) · 목요일 정기휴무 (설·추석 당일 휴무)</span>
+          <span><strong>주차 · 전화</strong> 무료 전용 주차장(매장 앞·옆, 버스도 가능) · 0507-1320-7500 (064-782-7500)</span>
+          <span><strong>메뉴</strong> 우럭정식(1인·2인 이상) 18,000원 · 민경이물회(1인) 18,000원 · 전복죽(1인) 16,000원 · 전복뚝배기 16,000원 · 제주산 성게국 16,000원 · 제주산 옥돔구이 40,000원 · 갈치조림(2인) 55,000원 · 세트 50,000원~104,000원</span>
+          <span style="margin-top:6px;opacity:.75;font-size:12.5px;">직접 결제하고 남기는 기록입니다 · 협찬·광고 없음</span>
+        </div>
+        <div class="post-footer">
+          <span class="tags">#제주한끼 #구좌맛집 #민경이네어등포식당 #우럭튀김 #제주오션뷰</span>
+          <button type="button" class="like-btn" data-like="2026-12-30-minkyung">♡ 간직하기</button>
+        </div>
+      </div>
+    </article>
 
     <article class="post" data-id="2026-12-29" data-cat="daily">
       <img class="post-cover" src="day-2026-12-29.jpg" alt="파스텔 줄무늬 담요 속에서 턱을 소파에 대고 엎드려 카메라를 보는 흰 곱슬털 강아지 구름이" loading="lazy">

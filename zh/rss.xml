@@ -8,8 +8,8 @@
     <copyright>© 2026 济州石墙之家 (doldamjeju.com)</copyright>
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 22:41:31 +0900</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:22:49 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -17,6 +17,14 @@
       <title>济州石墙之家</title>
       <link>https://doldamjeju.com/zh/</link>
     </image>
+    <item>
+      <title>济州旧左 민경이네 어등포식당 — 海边整条炸黑鲪，甜辣酱汁拌饭全吃光</title>
+      <link>https://doldamjeju.com/zh/posts/2026-12-30-minkyung.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-30-minkyung.html</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>济州一餐</category>
+      <description>周二午饭时间在旧左海岸公路开车，正好就在海边吃了顿饭。整条炸黑鲪上铺满甜辣酱汁、葱花和白芝麻，店员会帮忙剔好，连鱼鳍都酥脆。只是中骨和细刺要当心，周末午饭要排队。</description>
+    </item>
     <item>
       <title>以为那条毯子是云朵专用的，原来主人另有其人</title>
       <link>https://doldamjeju.com/zh/posts/2026-12-29.html</link>

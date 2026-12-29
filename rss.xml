@@ -8,8 +8,8 @@
     <copyright>© 2026 제주 돌담집 (doldamjeju.com)</copyright>
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 22:41:31 +0900</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:22:49 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -17,6 +17,14 @@
       <title>제주 돌담집</title>
       <link>https://doldamjeju.com/</link>
     </image>
+    <item>
+      <title>제주 구좌 민경이네 어등포식당 — 바다 앞에서 통째로 튀긴 우럭, 매콤달콤 양념에 밥 다 비웠다</title>
+      <link>https://doldamjeju.com/posts/2026-12-30-minkyung.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-30-minkyung.html</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>화요일 점심때 구좌 해안도로를 타다 바다 바로 앞에서 밥을 먹었다. 통째로 튀긴 우럭 위에 매콤달콤한 양념과 파, 통깨가 듬뿍 올라온다. 직원이 먹기 좋게 발라 주고 지느러미까지 바삭하다. 다만 등뼈와 잔가시는 조심해야 하고, 주말 점심엔 대기가 있다.</description>
+    </item>
     <item>
       <title>구름이 전용 담요인 줄 알았는데, 원래 주인이 따로 있었다</title>
       <link>https://doldamjeju.com/posts/2026-12-29.html</link>
