@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>済州グルメ・日常・暮らしのコツ — 全63記事 | doldamjeju.com</title>
+<title>済州グルメ・日常・暮らしのコツ — 全63記事 | 済州 石垣の家</title>
 <meta name="description" content="済州に5年住む一家のブログ全63記事の日本語フィード。自腹で食べたグルメ28軒は本文・良い点と惜しい点・評価・メニュー・営業時間・地図リンクまで日本語で全文掲載、済州の日常18話と暮らしのコツ17本も紹介。100%自腹、広告・スポンサーなし。">
 <meta name="msvalidate.01" content="7ED9B3EE21A6084DB184BCF44D4295D3">
 <meta name="geo.region" content="KR-49">
@@ -15,10 +15,10 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/">
 <link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/">
 <link rel="alternate" hreflang="x-default" href="https://doldamjeju.com/">
-<link rel="alternate" type="application/rss+xml" title="石垣の向こうの四人家族 RSS (Korean)" href="https://doldamjeju.com/rss.xml">
-<link rel="alternate" type="application/rss+xml" title="石垣の向こうの四人家族 RSS (Chinese)" href="https://doldamjeju.com/zh/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="済州 石垣の家 RSS (Korean)" href="https://doldamjeju.com/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="済州 石垣の家 RSS (Chinese)" href="https://doldamjeju.com/zh/rss.xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="石垣の向こうの四人家族">
+<meta property="og:site_name" content="済州 石垣の家">
 <meta property="og:title" content="済州グルメ・日常・暮らしのコツ — 全63記事">
 <meta property="og:description" content="済州に5年住む一家のブログ全63記事の日本語フィード。自腹で食べたグルメ28軒は本文・良い点と惜しい点・評価・メニュー・営業時間・地図リンクまで日本語で全文掲載、済州の日常18話と暮らしのコツ17本も紹介。100%自腹、広告・スポンサーなし。">
 <meta property="og:url" content="https://doldamjeju.com/ja/index.html">
@@ -40,7 +40,7 @@
   "inLanguage": "ja",
   "isPartOf": {
     "@type": "Blog",
-    "name": "石垣の向こうの四人家族",
+    "name": "済州 石垣の家",
     "url": "https://doldamjeju.com/"
   },
   "mainEntity": {
@@ -446,6 +446,8 @@
     --tangerine-soft: rgba(217, 98, 38, 0.12);
     --sea: #2A686D;
     --sea-soft: rgba(42, 104, 109, 0.11);
+    --coffee: #8A5A2B;
+    --coffee-soft: rgba(138, 90, 43, 0.14);
     --shadow: 0 10px 28px rgba(36, 38, 40, 0.06);
   }
   @media (prefers-color-scheme: dark) {
@@ -460,6 +462,8 @@
       --tangerine-soft: rgba(240, 138, 75, 0.16);
       --sea: #6DB3B8;
       --sea-soft: rgba(109, 179, 184, 0.15);
+      --coffee: #D9A066;
+      --coffee-soft: rgba(217, 160, 102, 0.18);
       --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
   }
@@ -800,6 +804,10 @@
   .badge.food {
     background: var(--tangerine-soft);
     color: var(--tangerine);
+  }
+  .badge.cafe {
+    background: var(--coffee-soft);
+    color: var(--coffee);
   }
   .photo-grid {
     display: grid;
@@ -1212,7 +1220,9 @@
   @media (max-width: 520px) {
     .feed.list-mode .post-body { padding: 11px 14px; gap: 5px; }
     .feed.list-mode article[data-cat="food"] .post-meta > .badge,
-    .feed.list-mode article[data-cat="food"] .post-meta > span:nth-of-type(3) { display: none; }
+    .feed.list-mode article[data-cat="food"] .post-meta > span:nth-of-type(3),
+    .feed.list-mode article[data-cat="cafe"] .post-meta > .badge,
+    .feed.list-mode article[data-cat="cafe"] .post-meta > span:nth-of-type(3) { display: none; }
     .feed.list-mode .post-meta { gap: 6px; }
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
@@ -1236,14 +1246,14 @@
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="../weather-badge.js" defer></script>
 <script>
-  (function(){ function syncFB(){ var fb=document.getElementById('foodBanner'); if(!fb) return; var act=document.querySelector('.tab.active'); var isFoodTab=!!(act && act.dataset.cat==='food'); var back=document.getElementById('back-bar'); var detail=!!(back && !back.hidden); var show=false; if(detail){ var vis=null; document.querySelectorAll('.post').forEach(function(p){ if(!p.hidden && !vis) vis=p; }); show=!!(vis && vis.getAttribute('data-cat')==='food'); } else { show=isFoodTab; } fb.hidden=!show; } document.addEventListener('click',function(){setTimeout(syncFB,0);}); window.addEventListener('hashchange',function(){setTimeout(syncFB,0);}); window.addEventListener('popstate',function(){setTimeout(syncFB,0);}); window.addEventListener('load',function(){setTimeout(syncFB,0);}); syncFB(); })();
+  (function(){ function syncFB(){ var fb=document.getElementById('foodBanner'); if(!fb) return; var act=document.querySelector('.tab.active'); var isFoodTab=!!(act && (act.dataset.cat==='food'||act.dataset.cat==='cafe')); var back=document.getElementById('back-bar'); var detail=!!(back && !back.hidden); var show=false; if(detail){ var vis=null; document.querySelectorAll('.post').forEach(function(p){ if(!p.hidden && !vis) vis=p; }); show=!!(vis && (vis.getAttribute('data-cat')==='food'||vis.getAttribute('data-cat')==='cafe')); } else { show=isFoodTab; } fb.hidden=!show; } document.addEventListener('click',function(){setTimeout(syncFB,0);}); window.addEventListener('hashchange',function(){setTimeout(syncFB,0);}); window.addEventListener('popstate',function(){setTimeout(syncFB,0);}); window.addEventListener('load',function(){setTimeout(syncFB,0);}); syncFB(); })();
 </script>
 </head>
 <body>
 <div class="wrap">
   <header class="masthead">
     <div class="masthead-top">
-      <h1 class="blog-title">石垣の向こうの四人家族</h1>
+      <h1 class="blog-title">済州 石垣の家</h1>
       <div class="masthead-right">
         <a class="map-link" href="map.html">🗺️ グルメマップ</a>
         <nav class="lang-switch" aria-label="言語">
@@ -1261,6 +1271,7 @@
   <nav class="tabs" aria-label="カテゴリ">
     <button type="button" class="tab" data-cat="all">すべて</button>
     <button type="button" class="tab active" data-cat="food">済州グルメ</button>
+    <button type="button" class="tab" data-cat="cafe">済州カフェ</button>
     <button type="button" class="tab" data-cat="daily">済州の日常</button>
     <button type="button" class="tab" data-cat="tips">済州暮らしのコツ</button>
   </nav>
@@ -3632,7 +3643,12 @@
 
   </main>
 
-  <footer class="site-footer">石垣の向こうの四人家族 · doldamjeju.com/ja/
+  <div class="empty" id="feed-empty" data-cafe-strong="最初の済州カフェ記録を準備中です。" data-cafe-text="済州で飲んだカフェの記録を、ここに少しずつ残します。" hidden>
+    <strong></strong>
+    <span></span>
+  </div>
+
+  <footer class="site-footer">済州 石垣の家 · doldamjeju.com/ja/
     <nav class="footer-hubs" aria-label="言語 · RSS">
       <span>言語:</span>
       <a href="../">한국어</a> ·
@@ -3659,6 +3675,7 @@
   var backBar = document.getElementById('back-bar');
   var backBtn = document.getElementById('back-btn');
   var tabsNav = document.querySelector('.tabs');
+  var emptyBox = document.getElementById('feed-empty');
   var currentCat = 'food';
   var activeId = null;
 
@@ -3668,16 +3685,29 @@
       feed.classList.add('detail-mode');
       backBar.hidden = false;
       tabsNav.hidden = true;
+      if (emptyBox) emptyBox.hidden = true;
       posts.forEach(function (p) { p.hidden = p.getAttribute('data-id') !== activeId; });
     } else {
       feed.classList.remove('detail-mode');
       feed.classList.add('list-mode');
       backBar.hidden = true;
       tabsNav.hidden = false;
+      var shown = 0;
       posts.forEach(function (p) {
         var m = currentCat === 'all' || p.getAttribute('data-cat') === currentCat;
         p.hidden = !m;
+        if (m) shown++;
       });
+      if (emptyBox) {
+        var empty = shown === 0;
+        emptyBox.hidden = !empty;
+        if (empty) {
+          var es = emptyBox.querySelector('strong');
+          var ep = emptyBox.querySelector('span');
+          if (es) es.textContent = emptyBox.getAttribute('data-' + currentCat + '-strong') || '';
+          if (ep) ep.textContent = emptyBox.getAttribute('data-' + currentCat + '-text') || '';
+        }
+      }
     }
   }
   posts.forEach(function (p) {
@@ -3718,15 +3748,23 @@
 (function () {
   var currentArea = 'all';
   var chips = document.querySelectorAll('.area-chip');
-  function syncAreaChips() {
-    var posts = document.querySelectorAll('.post');
+  function activeCat() {
+    var t = document.querySelector('.tab.active');
+    return t ? t.dataset.cat : '';
+  }
+  function isPlaceCat(c) { return c === 'food' || c === 'cafe'; }
+  function countFor(cat, area) {
+    var n = 0;
+    document.querySelectorAll('.post').forEach(function (p) {
+      if (p.dataset.cat === cat && (area === 'all' || p.dataset.area === area)) n++;
+    });
+    return n;
+  }
+  function syncAreaChips(cat) {
     chips.forEach(function (c) {
       var a = c.getAttribute('data-area');
       if (!a || a === 'all') { c.hidden = false; return; }
-      var count = 0;
-      posts.forEach(function (p) {
-        if (p.dataset.cat === 'food' && p.dataset.area === a) count++;
-      });
+      var count = countFor(cat, a);
       c.hidden = (count === 0);
       if (count === 0 && currentArea === a) {
         currentArea = 'all';
@@ -3737,16 +3775,19 @@
   function syncAreaUI() {
     var bar = document.getElementById('areaFilters');
     if (!bar) return;
-    var activeTab = document.querySelector('.tab.active');
-    var isFood = activeTab && activeTab.dataset.cat === 'food';
+    var cat = activeCat();
+    var isPlace = isPlaceCat(cat);
     var back = document.getElementById('back-bar');
     var inDetail = back && !back.hidden;
-    bar.hidden = !(isFood && !inDetail);
+    var total = isPlace ? countFor(cat, 'all') : 0;
+    bar.hidden = !(isPlace && !inDetail && total > 0);
     if (inDetail) return;
+    if (!isPlace) return;
+    syncAreaChips(cat);
+    if (total === 0) return;
     var posts = document.querySelectorAll('.post');
     posts.forEach(function (el) {
-      if (!isFood) return;
-      if (el.dataset.cat !== 'food') { el.hidden = true; return; }
+      if (el.dataset.cat !== cat) { el.hidden = true; return; }
       var match = (currentArea === 'all' || el.dataset.area === currentArea);
       el.hidden = !match;
     });
@@ -3764,7 +3805,6 @@
     }
   });
   window.addEventListener('hashchange', function () { setTimeout(syncAreaUI, 0); });
-  syncAreaChips();
   setTimeout(syncAreaUI, 0);
 })();
 </script>

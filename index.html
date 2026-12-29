@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="msvalidate.01" content="7ED9B3EE21A6084DB184BCF44D4295D3">
-<title>돌담 너머 네 식구</title>
-<meta name="description" content="제주에서 살아가는 엄마, 아빠, 중2 딸, 강아지 네 식구의 소소한 하루 이야기. 돌담 너머 네 식구의 제주 일상 기록.">
+<title>제주 돌담집</title>
+<meta name="description" content="제주에서 살아가는 엄마, 아빠, 중2 딸, 강아지 네 식구의 소소한 하루 이야기. 제주 돌담집의 제주 일상 기록.">
 <link rel="canonical" href="https://doldamjeju.com/">
 <link rel="alternate" hreflang="ko" href="https://doldamjeju.com/">
 <link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/index.html">
@@ -13,12 +13,12 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/">
 <link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/">
 <link rel="alternate" hreflang="x-default" href="https://doldamjeju.com/">
-<link rel="alternate" type="application/rss+xml" title="돌담 너머 네 식구 RSS" href="https://doldamjeju.com/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="제주 돌담집 RSS" href="https://doldamjeju.com/rss.xml">
 <meta name="theme-color" content="#F6F2EA" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#17191C" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="돌담 너머 네 식구">
-<meta property="og:title" content="돌담 너머 네 식구">
+<meta property="og:site_name" content="제주 돌담집">
+<meta property="og:title" content="제주 돌담집">
 <meta property="og:description" content="제주에서 살아가는 엄마, 아빠, 중2 딸, 강아지 네 식구의 소소한 하루 이야기.">
 <meta property="og:url" content="https://doldamjeju.com/">
 <meta property="og:image" content="https://doldamjeju.com/day1-cover.png">
@@ -27,7 +27,7 @@
 <meta property="og:image:alt" content="눈바람 지나간 겨울 제주 돌담과 감귤">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="돌담 너머 네 식구">
+<meta name="twitter:title" content="제주 돌담집">
 <meta name="twitter:description" content="제주에서 살아가는 엄마, 아빠, 중2 딸, 강아지 네 식구의 소소한 하루 이야기.">
 <meta name="twitter:image" content="https://doldamjeju.com/day1-cover.png">
 <meta name="twitter:image:alt" content="눈바람 지나간 겨울 제주 돌담과 감귤">
@@ -48,6 +48,8 @@
     --tangerine-soft: rgba(217, 98, 38, 0.12);
     --sea: #2A686D;
     --sea-soft: rgba(42, 104, 109, 0.11);
+    --coffee: #8A5A2B;
+    --coffee-soft: rgba(138, 90, 43, 0.14);
     --shadow: 0 10px 28px rgba(36, 38, 40, 0.06);
   }
   @media (prefers-color-scheme: dark) {
@@ -62,6 +64,8 @@
       --tangerine-soft: rgba(240, 138, 75, 0.16);
       --sea: #6DB3B8;
       --sea-soft: rgba(109, 179, 184, 0.15);
+      --coffee: #D9A066;
+      --coffee-soft: rgba(217, 160, 102, 0.18);
       --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
   }
@@ -402,6 +406,10 @@
   .badge.food {
     background: var(--tangerine-soft);
     color: var(--tangerine);
+  }
+  .badge.cafe {
+    background: var(--coffee-soft);
+    color: var(--coffee);
   }
   .photo-grid {
     display: grid;
@@ -814,7 +822,9 @@
   @media (max-width: 520px) {
     .feed.list-mode .post-body { padding: 11px 14px; gap: 5px; }
     .feed.list-mode article[data-cat="food"] .post-meta > .badge,
-    .feed.list-mode article[data-cat="food"] .post-meta > span:nth-of-type(3) { display: none; }
+    .feed.list-mode article[data-cat="food"] .post-meta > span:nth-of-type(3),
+    .feed.list-mode article[data-cat="cafe"] .post-meta > .badge,
+    .feed.list-mode article[data-cat="cafe"] .post-meta > span:nth-of-type(3) { display: none; }
     .feed.list-mode .post-meta { gap: 6px; }
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
@@ -823,7 +833,7 @@
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
-  (function(){ function syncFB(){ var fb=document.getElementById('foodBanner'); if(!fb) return; var act=document.querySelector('.tab.active'); var isFoodTab=!!(act && act.dataset.cat==='food'); var back=document.getElementById('back-bar'); var detail=!!(back && !back.hidden); var show=false; if(detail){ var vis=null; document.querySelectorAll('.post').forEach(function(p){ if(!p.hidden && !vis) vis=p; }); show=!!(vis && vis.getAttribute('data-cat')==='food'); } else { show=isFoodTab; } fb.hidden=!show; } document.addEventListener('click',function(){setTimeout(syncFB,0);}); window.addEventListener('hashchange',function(){setTimeout(syncFB,0);}); window.addEventListener('popstate',function(){setTimeout(syncFB,0);}); window.addEventListener('load',function(){setTimeout(syncFB,0);}); syncFB(); })();
+  (function(){ function syncFB(){ var fb=document.getElementById('foodBanner'); if(!fb) return; var act=document.querySelector('.tab.active'); var isFoodTab=!!(act && (act.dataset.cat==='food'||act.dataset.cat==='cafe')); var back=document.getElementById('back-bar'); var detail=!!(back && !back.hidden); var show=false; if(detail){ var vis=null; document.querySelectorAll('.post').forEach(function(p){ if(!p.hidden && !vis) vis=p; }); show=!!(vis && (vis.getAttribute('data-cat')==='food'||vis.getAttribute('data-cat')==='cafe')); } else { show=isFoodTab; } fb.hidden=!show; } document.addEventListener('click',function(){setTimeout(syncFB,0);}); window.addEventListener('hashchange',function(){setTimeout(syncFB,0);}); window.addEventListener('popstate',function(){setTimeout(syncFB,0);}); window.addEventListener('load',function(){setTimeout(syncFB,0);}); syncFB(); })();
 </script>
 <script src="weather-badge.js" defer></script>
 </head>
@@ -831,7 +841,7 @@
 <div class="wrap">
   <header class="masthead">
     <div class="masthead-top">
-      <h1 class="blog-title">돌담 너머 네 식구</h1>
+      <h1 class="blog-title">제주 돌담집</h1>
       <div class="masthead-right">
         <a class="map-link" href="map.html">🗺️ 맛집 지도</a>
         <nav class="lang-switch" aria-label="언어 전환">
@@ -848,6 +858,7 @@
   <nav class="tabs" aria-label="카테고리">
     <button type="button" class="tab" data-cat="all">전체</button>
     <button type="button" class="tab active" data-cat="food">제주 한 끼</button>
+    <button type="button" class="tab" data-cat="cafe">제주 카페</button>
     <button type="button" class="tab" data-cat="daily">제주 일상</button>
     <button type="button" class="tab" data-cat="tips">제주 살이 팁</button>
   </nav>
@@ -3861,7 +3872,7 @@
   </section>
 
   <footer class="site-footer">
-    <span>돌담 너머 네 식구</span><span id="footer-comment-slot" hidden> · <a href="#comments">댓글 남기기</a></span>
+    <span>제주 돌담집</span><span id="footer-comment-slot" hidden> · <a href="#comments">댓글 남기기</a></span>
     <nav class="footer-hubs" aria-label="지역별 맛집 모음">
       <span>지역별 맛집 모음:</span>
       <a href="area/nohyeong.html">공항·신제주</a> ·
@@ -3871,7 +3882,7 @@
     </nav>
     <nav class="footer-hubs" aria-label="English · RSS">
       <span>English:</span>
-      <a href="en/">Jeju Food Guide</a> ·
+      <a href="en/">Jeju Stone Wall House</a> ·
       <a href="rss.xml">RSS</a>
     </nav>
     <nav class="footer-hubs" aria-label="사이트 안내">
@@ -4021,11 +4032,14 @@
         if (match) shown++;
       });
       if (foodEmpty) {
-        foodEmpty.hidden = !(shown === 0 && (currentCat === 'food' || currentCat === 'tips'));
+        foodEmpty.hidden = !(shown === 0 && (currentCat === 'food' || currentCat === 'tips' || currentCat === 'cafe'));
         if (!foodEmpty.hidden) {
           var es = foodEmpty.querySelector('strong');
           var ep = foodEmpty.querySelector('span');
-          if (currentCat === 'tips') {
+          if (currentCat === 'cafe') {
+            if (es) es.textContent = '첫 제주 카페 기록을 준비 중이에요.';
+            if (ep) ep.innerHTML = '제주에서 마셔 본 카페 이야기를<br>이 자리에 하나씩 남깁니다.';
+          } else if (currentCat === 'tips') {
             if (es) es.textContent = (currentLang === 'zh') ? '还没有整理好的生活贴士' : '아직 정리된 제주 살이 팁이 없어요';
             if (ep) ep.innerHTML = (currentLang === 'zh') ? '济州生活里真正实用的小经验，<br>会慢慢记在这里。' : '제주에서 살며 직접 겪은 유용한 생활 정보가<br>하나씩 쌓입니다.';
           } else {
@@ -4115,15 +4129,23 @@
   (function () {
     var currentArea = 'all';
     var chips = document.querySelectorAll('.area-chip');
-    function syncAreaChips() {
-      var posts = document.querySelectorAll('.post');
+    function activeCat() {
+      var t = document.querySelector('.tab.active');
+      return t ? t.dataset.cat : '';
+    }
+    function isPlaceCat(c) { return c === 'food' || c === 'cafe'; }
+    function countFor(cat, area) {
+      var n = 0;
+      document.querySelectorAll('.post').forEach(function (p) {
+        if (p.dataset.cat === cat && (area === 'all' || p.dataset.area === area)) n++;
+      });
+      return n;
+    }
+    function syncAreaChips(cat) {
       chips.forEach(function (c) {
         var a = c.getAttribute('data-area');
         if (!a || a === 'all') { c.hidden = false; return; }
-        var count = 0;
-        posts.forEach(function (p) {
-          if (p.dataset.cat === 'food' && p.dataset.area === a) count++;
-        });
+        var count = countFor(cat, a);
         c.hidden = (count === 0);
         if (count === 0 && currentArea === a) {
           currentArea = 'all';
@@ -4134,16 +4156,19 @@
     function syncAreaUI() {
       var bar = document.getElementById('areaFilters');
       if (!bar) return;
-      var activeTab = document.querySelector('.tab.active');
-      var isFood = activeTab && activeTab.dataset.cat === 'food';
+      var cat = activeCat();
+      var isPlace = isPlaceCat(cat);
       var back = document.getElementById('back-bar');
       var inDetail = back && !back.hidden;
-      bar.hidden = !(isFood && !inDetail);
+      var total = isPlace ? countFor(cat, 'all') : 0;
+      bar.hidden = !(isPlace && !inDetail && total > 0);
       if (inDetail) return;
+      if (!isPlace) return;
+      syncAreaChips(cat);
+      if (total === 0) return;
       var posts = document.querySelectorAll('.post');
       posts.forEach(function (el) {
-        if (!isFood) return;
-        if (el.dataset.cat !== 'food') { el.hidden = true; return; }
+        if (el.dataset.cat !== cat) { el.hidden = true; return; }
         var match = (currentArea === 'all' || el.dataset.area === currentArea);
         el.hidden = !match;
       });
@@ -4163,7 +4188,6 @@
       }
     });
     window.addEventListener('hashchange', function () { setTimeout(syncAreaUI, 0); });
-    syncAreaChips();
     setTimeout(syncAreaUI, 0);
   })();
 </script>

@@ -1,4 +1,4 @@
-# doldamjeju.com — 돌담 너머 네 식구 (KO / ZH / ZH-Hant / EN)
+# doldamjeju.com — 제주 돌담집 (KO / ZH / ZH-Hant / EN)
 # Allow every search engine and AI search crawler, including CN-facing engines.
 
 User-agent: *

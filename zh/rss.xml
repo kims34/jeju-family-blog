@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>石墙那头的一家四口</title>
+    <title>济州石墙之家</title>
     <link>https://doldamjeju.com/zh/</link>
     <description>定居济州第5年的一家四口自费记录：济州岛美食真实测评、优缺点与韩文地址、济州旅行实用贴士、家庭日常。无广告无赞助。</description>
     <language>zh-CN</language>
-    <copyright>© 2026 石墙那头的一家四口 (doldamjeju.com)</copyright>
+    <copyright>© 2026 济州石墙之家 (doldamjeju.com)</copyright>
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 17:28:21 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:29:49 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://doldamjeju.com/day1-cover.png</url>
-      <title>石墙那头的一家四口</title>
+      <title>济州石墙之家</title>
       <link>https://doldamjeju.com/zh/</link>
     </image>
     <item>

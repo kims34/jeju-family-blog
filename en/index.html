@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Jeju Food, Daily Life &amp; Living Tips — 63 Posts | doldamjeju.com</title>
+<title>Jeju Food, Daily Life &amp; Living Tips — 63 Posts | Jeju Stone Wall House</title>
 <meta name="description" content="An English feed of all 63 posts from a family of four living in Jeju — 28 self-paid restaurant posts with the full story, pros and cons, ratings, menus, hours and map links in English, plus 18 daily-life stories and 17 living tips. 100% self-paid, no ads or sponsorships.">
 <meta name="msvalidate.01" content="7ED9B3EE21A6084DB184BCF44D4295D3">
 <meta name="geo.region" content="KR-49">
@@ -15,10 +15,10 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/">
 <link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/">
 <link rel="alternate" hreflang="x-default" href="https://doldamjeju.com/">
-<link rel="alternate" type="application/rss+xml" title="Four Beyond the Stone Wall RSS (Korean)" href="https://doldamjeju.com/rss.xml">
-<link rel="alternate" type="application/rss+xml" title="Four Beyond the Stone Wall RSS (Chinese)" href="https://doldamjeju.com/zh/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="Jeju Stone Wall House RSS (Korean)" href="https://doldamjeju.com/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="Jeju Stone Wall House RSS (Chinese)" href="https://doldamjeju.com/zh/rss.xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Four Beyond the Stone Wall">
+<meta property="og:site_name" content="Jeju Stone Wall House">
 <meta property="og:title" content="Jeju Food, Daily Life &amp; Living Tips — 63 Posts">
 <meta property="og:description" content="An English feed of all 63 posts from a family of four living in Jeju — 28 self-paid restaurant posts with the full story, pros and cons, ratings, menus, hours and map links in English, plus 18 daily-life stories and 17 living tips. 100% self-paid, no ads or sponsorships.">
 <meta property="og:url" content="https://doldamjeju.com/en/index.html">
@@ -40,7 +40,7 @@
   "inLanguage": "en",
   "isPartOf": {
     "@type": "Blog",
-    "name": "Four Beyond the Stone Wall",
+    "name": "Jeju Stone Wall House",
     "url": "https://doldamjeju.com/"
   },
   "mainEntity": {
@@ -446,6 +446,8 @@
     --tangerine-soft: rgba(217, 98, 38, 0.12);
     --sea: #2A686D;
     --sea-soft: rgba(42, 104, 109, 0.11);
+    --coffee: #8A5A2B;
+    --coffee-soft: rgba(138, 90, 43, 0.14);
     --shadow: 0 10px 28px rgba(36, 38, 40, 0.06);
   }
   @media (prefers-color-scheme: dark) {
@@ -460,6 +462,8 @@
       --tangerine-soft: rgba(240, 138, 75, 0.16);
       --sea: #6DB3B8;
       --sea-soft: rgba(109, 179, 184, 0.15);
+      --coffee: #D9A066;
+      --coffee-soft: rgba(217, 160, 102, 0.18);
       --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
   }
@@ -800,6 +804,10 @@
   .badge.food {
     background: var(--tangerine-soft);
     color: var(--tangerine);
+  }
+  .badge.cafe {
+    background: var(--coffee-soft);
+    color: var(--coffee);
   }
   .photo-grid {
     display: grid;
@@ -1212,7 +1220,9 @@
   @media (max-width: 520px) {
     .feed.list-mode .post-body { padding: 11px 14px; gap: 5px; }
     .feed.list-mode article[data-cat="food"] .post-meta > .badge,
-    .feed.list-mode article[data-cat="food"] .post-meta > span:nth-of-type(3) { display: none; }
+    .feed.list-mode article[data-cat="food"] .post-meta > span:nth-of-type(3),
+    .feed.list-mode article[data-cat="cafe"] .post-meta > .badge,
+    .feed.list-mode article[data-cat="cafe"] .post-meta > span:nth-of-type(3) { display: none; }
     .feed.list-mode .post-meta { gap: 6px; }
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
@@ -1236,14 +1246,14 @@
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="../weather-badge.js" defer></script>
 <script>
-  (function(){ function syncFB(){ var fb=document.getElementById('foodBanner'); if(!fb) return; var act=document.querySelector('.tab.active'); var isFoodTab=!!(act && act.dataset.cat==='food'); var back=document.getElementById('back-bar'); var detail=!!(back && !back.hidden); var show=false; if(detail){ var vis=null; document.querySelectorAll('.post').forEach(function(p){ if(!p.hidden && !vis) vis=p; }); show=!!(vis && vis.getAttribute('data-cat')==='food'); } else { show=isFoodTab; } fb.hidden=!show; } document.addEventListener('click',function(){setTimeout(syncFB,0);}); window.addEventListener('hashchange',function(){setTimeout(syncFB,0);}); window.addEventListener('popstate',function(){setTimeout(syncFB,0);}); window.addEventListener('load',function(){setTimeout(syncFB,0);}); syncFB(); })();
+  (function(){ function syncFB(){ var fb=document.getElementById('foodBanner'); if(!fb) return; var act=document.querySelector('.tab.active'); var isFoodTab=!!(act && (act.dataset.cat==='food'||act.dataset.cat==='cafe')); var back=document.getElementById('back-bar'); var detail=!!(back && !back.hidden); var show=false; if(detail){ var vis=null; document.querySelectorAll('.post').forEach(function(p){ if(!p.hidden && !vis) vis=p; }); show=!!(vis && (vis.getAttribute('data-cat')==='food'||vis.getAttribute('data-cat')==='cafe')); } else { show=isFoodTab; } fb.hidden=!show; } document.addEventListener('click',function(){setTimeout(syncFB,0);}); window.addEventListener('hashchange',function(){setTimeout(syncFB,0);}); window.addEventListener('popstate',function(){setTimeout(syncFB,0);}); window.addEventListener('load',function(){setTimeout(syncFB,0);}); syncFB(); })();
 </script>
 </head>
 <body>
 <div class="wrap">
   <header class="masthead">
     <div class="masthead-top">
-      <h1 class="blog-title">Four Beyond the Stone Wall</h1>
+      <h1 class="blog-title">Jeju Stone Wall House</h1>
       <div class="masthead-right">
         <a class="map-link" href="map.html">🗺️ Food Map</a>
         <nav class="lang-switch" aria-label="Language">
@@ -1261,6 +1271,7 @@
   <nav class="tabs" aria-label="Categories">
     <button type="button" class="tab" data-cat="all">All</button>
     <button type="button" class="tab active" data-cat="food">Jeju Food</button>
+    <button type="button" class="tab" data-cat="cafe">Jeju Cafes</button>
     <button type="button" class="tab" data-cat="daily">Jeju Daily</button>
     <button type="button" class="tab" data-cat="tips">Jeju Living Tips</button>
   </nav>
@@ -3632,7 +3643,12 @@
 
   </main>
 
-  <footer class="site-footer">Four Beyond the Stone Wall · doldamjeju.com/en/
+  <div class="empty" id="feed-empty" data-cafe-strong="First Jeju cafe post coming soon." data-cafe-text="Cafes we try around Jeju will land here one by one." hidden>
+    <strong></strong>
+    <span></span>
+  </div>
+
+  <footer class="site-footer">Jeju Stone Wall House · doldamjeju.com/en/
     <nav class="footer-hubs" aria-label="Languages · RSS">
       <span>Languages:</span>
       <a href="../">한국어</a> ·
@@ -3659,6 +3675,7 @@
   var backBar = document.getElementById('back-bar');
   var backBtn = document.getElementById('back-btn');
   var tabsNav = document.querySelector('.tabs');
+  var emptyBox = document.getElementById('feed-empty');
   var currentCat = 'food';
   var activeId = null;
 
@@ -3668,16 +3685,29 @@
       feed.classList.add('detail-mode');
       backBar.hidden = false;
       tabsNav.hidden = true;
+      if (emptyBox) emptyBox.hidden = true;
       posts.forEach(function (p) { p.hidden = p.getAttribute('data-id') !== activeId; });
     } else {
       feed.classList.remove('detail-mode');
       feed.classList.add('list-mode');
       backBar.hidden = true;
       tabsNav.hidden = false;
+      var shown = 0;
       posts.forEach(function (p) {
         var m = currentCat === 'all' || p.getAttribute('data-cat') === currentCat;
         p.hidden = !m;
+        if (m) shown++;
       });
+      if (emptyBox) {
+        var empty = shown === 0;
+        emptyBox.hidden = !empty;
+        if (empty) {
+          var es = emptyBox.querySelector('strong');
+          var ep = emptyBox.querySelector('span');
+          if (es) es.textContent = emptyBox.getAttribute('data-' + currentCat + '-strong') || '';
+          if (ep) ep.textContent = emptyBox.getAttribute('data-' + currentCat + '-text') || '';
+        }
+      }
     }
   }
   posts.forEach(function (p) {
@@ -3718,15 +3748,23 @@
 (function () {
   var currentArea = 'all';
   var chips = document.querySelectorAll('.area-chip');
-  function syncAreaChips() {
-    var posts = document.querySelectorAll('.post');
+  function activeCat() {
+    var t = document.querySelector('.tab.active');
+    return t ? t.dataset.cat : '';
+  }
+  function isPlaceCat(c) { return c === 'food' || c === 'cafe'; }
+  function countFor(cat, area) {
+    var n = 0;
+    document.querySelectorAll('.post').forEach(function (p) {
+      if (p.dataset.cat === cat && (area === 'all' || p.dataset.area === area)) n++;
+    });
+    return n;
+  }
+  function syncAreaChips(cat) {
     chips.forEach(function (c) {
       var a = c.getAttribute('data-area');
       if (!a || a === 'all') { c.hidden = false; return; }
-      var count = 0;
-      posts.forEach(function (p) {
-        if (p.dataset.cat === 'food' && p.dataset.area === a) count++;
-      });
+      var count = countFor(cat, a);
       c.hidden = (count === 0);
       if (count === 0 && currentArea === a) {
         currentArea = 'all';
@@ -3737,16 +3775,19 @@
   function syncAreaUI() {
     var bar = document.getElementById('areaFilters');
     if (!bar) return;
-    var activeTab = document.querySelector('.tab.active');
-    var isFood = activeTab && activeTab.dataset.cat === 'food';
+    var cat = activeCat();
+    var isPlace = isPlaceCat(cat);
     var back = document.getElementById('back-bar');
     var inDetail = back && !back.hidden;
-    bar.hidden = !(isFood && !inDetail);
+    var total = isPlace ? countFor(cat, 'all') : 0;
+    bar.hidden = !(isPlace && !inDetail && total > 0);
     if (inDetail) return;
+    if (!isPlace) return;
+    syncAreaChips(cat);
+    if (total === 0) return;
     var posts = document.querySelectorAll('.post');
     posts.forEach(function (el) {
-      if (!isFood) return;
-      if (el.dataset.cat !== 'food') { el.hidden = true; return; }
+      if (el.dataset.cat !== cat) { el.hidden = true; return; }
       var match = (currentArea === 'all' || el.dataset.area === currentArea);
       el.hidden = !match;
     });
@@ -3764,7 +3805,6 @@
     }
   });
   window.addEventListener('hashchange', function () { setTimeout(syncAreaUI, 0); });
-  syncAreaChips();
   setTimeout(syncAreaUI, 0);
 })();
 </script>

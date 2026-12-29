@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>돌담 너머 네 식구</title>
+    <title>제주 돌담집</title>
     <link>https://doldamjeju.com/</link>
     <description>제주에서 살아가는 엄마, 아빠, 중2 딸, 강아지 구름이 네 식구의 제주 일상 · 제주 살이 팁 · 제주 한 끼 기록.</description>
     <language>ko</language>
-    <copyright>© 2026 돌담 너머 네 식구 (doldamjeju.com)</copyright>
+    <copyright>© 2026 제주 돌담집 (doldamjeju.com)</copyright>
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 17:28:21 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:29:49 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://doldamjeju.com/day1-cover.png</url>
-      <title>돌담 너머 네 식구</title>
+      <title>제주 돌담집</title>
       <link>https://doldamjeju.com/</link>
     </image>
     <item>

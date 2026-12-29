@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>剩53秒的拉面，女儿一辈子最认真的三分钟｜石墙那头的一家四口</title>
+<title>剩53秒的拉面，女儿一辈子最认真的三分钟｜济州石墙之家</title>
 <meta name="description" content="便利店那种自助煮面机。女儿站在机器前，屏幕还剩53秒，眼睛一眨不眨地搅着筷子。在家煮面要也这么认真就好了。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-09-20.html">
 <link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-09-20.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-09-20.html">
 <link rel="alternate" hreflang="x-default" href="https://doldamjeju.com/posts/2026-09-20.html">
-<link rel="alternate" type="application/rss+xml" title="石墙那头的一家四口 RSS" href="https://doldamjeju.com/zh/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="济州石墙之家 RSS" href="https://doldamjeju.com/zh/rss.xml">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="石墙那头的一家四口">
+<meta property="og:site_name" content="济州石墙之家">
 <meta property="og:title" content="剩53秒的拉面，女儿一辈子最认真的三分钟">
 <meta property="og:description" content="便利店那种自助煮面机。女儿站在机器前，屏幕还剩53秒，眼睛一眨不眨地搅着筷子。在家煮面要也这么认真就好了。">
 <meta property="og:url" content="https://doldamjeju.com/zh/posts/2026-09-20.html">
@@ -34,11 +34,11 @@
   "datePublished": "2026-09-20",
   "author": {
     "@type": "Person",
-    "name": "石墙那头的一家四口"
+    "name": "济州石墙之家"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "石墙那头的一家四口"
+    "name": "济州石墙之家"
   }
 }
 </script>
@@ -47,6 +47,7 @@
     --bg: #F6F2EA; --surface: #FFFDF8; --surface-soft: #EFE9DD;
     --ink: #242628; --ink-muted: #5C6066; --line: rgba(36, 38, 40, 0.12);
     --tangerine: #D96226; --tangerine-soft: rgba(217, 98, 38, 0.12);
+    --coffee: #8A5A2B; --coffee-soft: rgba(138, 90, 43, 0.14);
     --sea: #2A686D; --sea-soft: rgba(42, 104, 109, 0.11);
     --shadow: 0 10px 28px rgba(36, 38, 40, 0.06);
   }
@@ -55,6 +56,7 @@
       --bg: #17191C; --surface: #202327; --surface-soft: #2A2E33;
       --ink: #F2EEE6; --ink-muted: #A6AAB2; --line: rgba(242, 238, 230, 0.12);
       --tangerine: #F08A4B; --tangerine-soft: rgba(240, 138, 75, 0.16);
+      --coffee: #D9A066; --coffee-soft: rgba(217, 160, 102, 0.18);
       --sea: #6DB3B8; --sea-soft: rgba(109, 179, 184, 0.15);
       --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
@@ -78,6 +80,7 @@
   .post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-muted); margin-bottom: 10px; }
   .badge { font-size: 12px; font-weight: 700; color: var(--sea); background: var(--sea-soft); padding: 4px 10px; border-radius: 999px; }
   .badge.food { color: var(--tangerine); background: var(--tangerine-soft); }
+  .badge.cafe { color: var(--coffee); background: var(--coffee-soft); }
   .post-title { margin: 0 0 14px; font-size: clamp(22px, 5vw, 28px); line-height: 1.32; letter-spacing: -0.02em; }
   .post-name-pair { margin: -4px 0 14px; padding: 8px 12px; background: var(--surface-soft); border-radius: 10px; font-size: 13.5px; color: var(--ink); line-height: 1.6; }
   .post-name-pair .pair-label { display: inline-block; font-size: 11.5px; font-weight: 800; color: var(--sea); background: var(--sea-soft); border-radius: 999px; padding: 1px 8px; margin-right: 5px; vertical-align: 1px; }
@@ -159,7 +162,9 @@
   @media (max-width: 520px) {
     .feed.list-mode .post-body { padding: 11px 14px; gap: 5px; }
     .feed.list-mode article[data-cat="food"] .post-meta > .badge,
-    .feed.list-mode article[data-cat="food"] .post-meta > span:nth-of-type(3) { display: none; }
+    .feed.list-mode article[data-cat="food"] .post-meta > span:nth-of-type(3),
+    .feed.list-mode article[data-cat="cafe"] .post-meta > .badge,
+    .feed.list-mode article[data-cat="cafe"] .post-meta > span:nth-of-type(3) { display: none; }
     .feed.list-mode .post-meta { gap: 6px; }
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
@@ -171,7 +176,7 @@
 <div class="wrap">
   <div class="topbar">
     <a class="back-link" href="../">← 返回列表</a>
-    <a class="brand" href="../">石墙那头的一家四口</a>
+    <a class="brand" href="../">济州石墙之家</a>
     <nav class="lang-switch" aria-label="语言切换"><a href="../../posts/2026-09-20.html" class="lang-btn">한국어</a><a href="./2026-09-20.html" class="lang-btn active">中文</a></nav>
   </div>
 
@@ -226,7 +231,7 @@
     </ul>
   </section>
 
-  <footer class="site-footer">石墙那头的一家四口 · doldamjeju.com/zh/ · <a href="../../zh/about.html">关于</a> · <a href="../../zh/privacy.html">隐私政策</a> · <a href="../../zh/contact.html">联系</a></footer>
+  <footer class="site-footer">济州石墙之家 · doldamjeju.com/zh/ · <a href="../../zh/about.html">关于</a> · <a href="../../zh/privacy.html">隐私政策</a> · <a href="../../zh/contact.html">联系</a></footer>
 </div>
 <script>
 (function () {
