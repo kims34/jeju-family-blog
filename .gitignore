@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# 내부 빌드·검증 스크립트 및 비공개 문서는 공개 저장소 밖(../jeju-blog-private/)에 둔다.
+*.py
+FOOD_GUIDE.md
+zh_hant_map.json
+*.jsonl

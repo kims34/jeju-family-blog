@@ -1,0 +1,73 @@
+# doldamjeju.com — 돌담 너머 네 식구 (KO / ZH / ZH-Hant / EN)
+# Allow every search engine and AI search crawler, including CN-facing engines.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Sogou web spider
+User-agent: Sogou
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+# AI search / assistant crawlers (ChatGPT, Perplexity, Claude, Gemini, Apple, etc.)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# llms.txt for AI answer engines
+# https://doldamjeju.com/llms.txt
+# https://doldamjeju.com/llms-full.txt
+
+Sitemap: https://doldamjeju.com/sitemap.xml

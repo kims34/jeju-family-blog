@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>돌담 너머 네 식구</title>
+    <link>https://doldamjeju.com/</link>
+    <description>제주에서 살아가는 엄마, 아빠, 중2 딸, 강아지 구름이 네 식구의 제주 일상 · 제주 살이 팁 · 제주 한 끼 기록.</description>
+    <language>ko</language>
+    <copyright>© 2026 돌담 너머 네 식구 (doldamjeju.com)</copyright>
+    <generator>doldamjeju build_posts.py</generator>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:40:37 +0900</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>https://doldamjeju.com/day1-cover.png</url>
+      <title>돌담 너머 네 식구</title>
+      <link>https://doldamjeju.com/</link>
+    </image>
+    <item>
+      <title>제주 노형 고향숯불막창 제주본점 — 월요일 밤 초벌 막창, 부추 양념장에 싹 비벼 먹었다</title>
+      <link>https://doldamjeju.com/posts/2026-12-29-gohyang.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-29-gohyang.html</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>월요일 저녁 아내가 막창이 땡긴다고 해서 노형까지 나갔다. 초벌해서 나오는 돼지막창은 잡내 없이 쫄깃하고 부추 양념장에 싸 먹으면 술이 술술 넘어간다. 다만 주말 저녁엔 대기가 길고 자리가 좁은 편, 막창은 외국산이고 제주산은 오겹살·항정살·가브리살이다.</description>
+    </item>
+    <item>
+      <title>시내엔 비가 부슬부슬, 1100도로는 눈꽃 터널이었다</title>
+      <link>https://doldamjeju.com/posts/2026-12-28.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-28.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>월요일 오전, 시내 볼일 보고 올라오는 길이었다. 시내는 7도에 비가 부슬부슬 오더라. 앞유리에 뭐가 묻었나 싶어 와이퍼를 한 번 돌렸는데 진짜 빗방울이었음. 이 날씨에 위로 올라가면 뭐가 나올지 짐작은 했는데, 이 정도일 줄은 몰랐다.</description>
+    </item>
+    <item>
+      <title>제주공항에서 연동·노형 시내 이동, 버스·택시·결제 한 번에 정리</title>
+      <link>https://doldamjeju.com/posts/zh-guide-2026-12-27.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/zh-guide-2026-12-27.html</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>제주 5년차 도민으로서 공항에 손님이 오면 제일 먼저 알려 주는 게 공항에서 연동·노형까지 들어가는 방법이다. 제주국제공항은 시내와 붙어 있어서 차로 10~20분이면 신제주 숙소 앞에 닿는다. 큰 공항에서 먼 곳까지 달려야 하는 육지랑 달리 시내버스도 택시도 부담이 적어서, 도착 첫날 동선만 정해 두면 나머지 여행이 훨씬 수월해진다.</description>
+    </item>
+    <item>
+      <title>제주 도깨비갈비찜 — 도깨비도로 지나다 먹은 갈비탕 한 그릇, 갈비찜은 다음에</title>
+      <link>https://doldamjeju.com/posts/2026-12-28-dokkaebi.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-28-dokkaebi.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>월요일 점심, 도깨비도로 쪽 볼일 보고 들른 노형 도깨비갈비찜에서 갈비탕을 먹었다. 맑은 국물에 고기도 부드럽지만 간이 살짝 짠 편, 기본찬은 정갈하고 김치는 신김치 위주다. 갈비찜은 1인 20,000~26,000원에 공기밥이 별도라 체감 단가는 조금 높은 편.</description>
+    </item>
+    <item>
+      <title>서귀포 제일수산횟집 — 활 고등어회 한 상, 가격과 주차는 미리 보자</title>
+      <link>https://doldamjeju.com/posts/2026-12-27-jeilsusan.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-27-jeilsusan.html</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>일요일 저녁 서귀포 올레시장 근처 제일수산횟집에서 활 고등어회를 먹었다. 비린 맛 없이 고소한 회에 상차림도 푸짐. 대신 6만~12만 원대 가격, 저녁 대기, 5시 이후에만 열리는 주차는 알고 가야 한다.</description>
+    </item>
+    <item>
+      <title>바다 차박 가려고 캠핑카 싣던 날, 눈이 먼저 왔다</title>
+      <link>https://doldamjeju.com/posts/2026-12-27-camper-snow.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-27-camper-snow.html</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>토요일 저녁에 캠핑카에 이불이랑 그릇, 라면 박스까지 실었다. 일요일 아침에 바다로 나갈 생각이었다. 아내가 “일기예보 보니까 비 온다던데” 했다. 나는 “제주 비는 금방 그친다”고 했다. 이 말이 화근이었다.</description>
+    </item>
+    <item>
+      <title>시내는 비 온다는데 우리 집은 눈이 온다</title>
+      <link>https://doldamjeju.com/posts/2026-12-26-snow.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-26-snow.html</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>오후에 밖에 나가 봤더니 마당이 하얗다. 한 시간 전에 동네 카톡방에서 “비 온다”고 한 사람이 있었는데. 우리 집 올라오는 길부터 눈으로 바뀐다. 제주 산 지 5년이 다 돼 가도 이 고도 차이는 아직 적응이 안 된다.</description>
+    </item>
+    <item>
+      <title>서귀포 미세스더들리 스테이크하우스 — 장점과 아쉬운 점, 있는 그대로</title>
+      <link>https://doldamjeju.com/posts/2026-12-26-mrsdudley.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-26-mrsdudley.html</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>금요일 저녁 가족끼리 양식 먹자고 포장해 온 서귀포 미세스더들리. 고기는 부드럽고 공간도 넓다. 안심 39,000원·2인 세트 6만~10만 원대라 자주 가긴 부담스럽다.</description>
+    </item>
+    <item>
+      <title>제주 온 지 만 5년 되는 해, 첫 글은 창밖 얘기로 시작한다</title>
+      <link>https://doldamjeju.com/posts/2026-12-26.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-26.html</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>블로그를 시작한다. 아내가 “너도 마흔 넘었으니까 뭐 좀 적어 두라”고 했다. 딸은 “아빠가 글을 써?” 하고 한 번 웃었다. 그 웃음 값이면 시작해 볼 만하다. 회사 보고서는 많이 썼는데 이런 글은 처음이다. 뭘 쓸지 몰라서 일단 오늘 창밖부터 적는다.</description>
+    </item>
+    <item>
+      <title>한경 판포그때그집 제주협재판포점 — 바다 보며 먹는 흑돼지, 그때그집 여러 지점 중에 여기가 제일 낫더라</title>
+      <link>https://doldamjeju.com/posts/2026-12-29-panpogeuttae.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-29-panpogeuttae.html</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>판포포구 바다가 창밖으로 보이는 흑돼지집. 흑돼지 반반 세트 500g 59,000원에 새우·소시지·고사리·김치찌개·멜젓까지 세트 구성이 알차고, 초벌한 고기를 직원이 불판에 올려 준다. 다만 흑돼지 세트가 5만~8만 원대라 가볍지 않고, 화요일은 쉬며 지금은 연말 휴무 안내가 걸려 있어 방문 전 확인이 먼저다.</description>
+    </item>
+    <item>
+      <title>서귀포 오는정김밥 — 튀긴 유부가 들어간 한 줄, 전화 예약해 포장해 왔다</title>
+      <link>https://doldamjeju.com/posts/2026-12-29-oneunjeong.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-29-oneunjeong.html</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>서귀포 올레시장 근처 오는정김밥. 밥 사이에 박힌 튀긴 유부가 바삭 고소하고 밥 간이 세지 않아 계속 손이 간다. 오는정김밥 4,500원, 치즈·깻잎 5,500원, 참치·떡갈비 6,000원. 다만 포장만 되고 두 줄부터 예약을 받으며 주차할 곳이 없다는 건 알고 가야 한다.</description>
+    </item>
+    <item>
+      <title>시험에 자꾸 틀려서, 딸을 서대문형무소까지 데리고 갔다</title>
+      <link>https://doldamjeju.com/posts/2026-12-19.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-19.html</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>딸이 역사 시험에서 또 틀렸다고 했다. 어느 독립운동가가 어디서 뭐 했는지가 자꾸 헷갈린다고 한다. 그럼 가서 보자 했다. 아내는 “추운데 웬 날벽락이냐” 했고, 딸은 “아빠 진짜 최악”이라고 했다. 그래도 갔다. 요즘 사춘기라 아빠랑 붙어 다니기 싫어하면서도, “가자”고 하면 짜증부터 내고 따라나와 준다.</description>
+    </item>
+    <item>
+      <title>연동 돈떵이 — 연탄불 향 진한 근고기, 주차는 포기하는 셈 치자</title>
+      <link>https://doldamjeju.com/posts/2026-12-18-dontteongi.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-18-dontteongi.html</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>신제주 연동 골목의 연탄 초벌 근고기 집. 근고기 600g 45,000원에 불향 제대로 난 목살·오겹살에 멜젓이 좋다. 주차가 정말 어렵고, 추가 고기가 1인분 단위라 소량 추가가 애매한 건 아쉽다.</description>
+    </item>
+    <item>
+      <title>제주 겨울 북서풍·폭설 대비 실전 체크리스트</title>
+      <link>https://doldamjeju.com/posts/2026-12-15.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-15.html</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>제주 겨울은 기온 숫자보다 바람이 훨씬 매섭다. 체감온도가 0°C라도 북서풍이 세게 불면 영하처럼 느껴져서 방풍 외투, 목도리, 귀 덮는 모자, 장갑은 사실상 필수. 같은 날씨라도 바람이 모이는 골짜기랑 해안도로는 더 춥게 느껴지니 아침에 나가기 전에 기온만 보지 말고 풍속·체감온도도 같이 확인하자.</description>
+    </item>
+    <item>
+      <title>일품순두부 제주노형점 — 제주 지점 중 내 입맛엔 여기가 제일, 24시간 연중무휴</title>
+      <link>https://doldamjeju.com/posts/2026-12-14-ilpum.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-14-ilpum.html</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>제주에 일품순두부 지점이 많아도 맛은 다 같지 않다. 여러 군데 다녀 본 기준으로는 노형점이 제일 낫다. 24시간이라 아침 일찍 가기 좋고, 점심 웨이팅과 주차 만차만 피하면 된다.</description>
+    </item>
+    <item>
+      <title>투탕카멘과 투트모세 사이에 낀 우리 딸</title>
+      <link>https://doldamjeju.com/posts/2026-12-12.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-12.html</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>딸이 이집트 전시를 보러 가자고 했다. 몇 달 전부터 고대 이집트 영상을 보더니 파라오 이름을 줄줄 외우기 시작했다. 아내는 “애가 갑자기 왜 저러냐” 했고, 나는 “가자” 했다. 서울 빛의 시어터에서 한 이집트 특별전이다.</description>
+    </item>
+    <item>
+      <title>노형 만강촌옛날칼국수 — 보리밥·면사리 무한리필, 가성비 확실한 도민 한 그릇</title>
+      <link>https://doldamjeju.com/posts/2026-12-09-mangangchon.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-09-mangangchon.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>공항 쪽 볼일 끝나고 들른 노형 만강촌옛날칼국수. 큼직한 닭다리가 올라간 닭반마리 칼국수(9,900원)에 보리밥·면사리 무한리필. 뒤편 주차장이 2~3칸뿐이고 피크엔 15~20분 대기하는 건 아쉽다.</description>
+    </item>
+    <item>
+      <title>흰 장갑 끼고 달고나에 진심인 딸, 나는 세 번 만에 깨졌다</title>
+      <link>https://doldamjeju.com/posts/2026-12-06.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-06.html</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>주말에 뭐 할지 고르다가 달고나 만들기를 찍었다. 딸이 “그거 해 보자”고 해서 갔다. 설탕 한 숟가락 녹여서 모양 찍는 게 뭐가 그렇게 재밌는지 모르겠다고 생각했다.</description>
+    </item>
+    <item>
+      <title>규태네양곱창 본점 — 직접 구워 주는 마늘 양곱창, 가격과 주차는 각오</title>
+      <link>https://doldamjeju.com/posts/2026-12-04-gyutaene.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-04-gyutaene.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>노연로 노포 분위기 속에서 다찌 테이블에 앉아 직원분이 구워 주는 양곱창모듬. 마늘 양념 덕분에 잡내가 적고 곱이 꽉 찼다. 양곱창모듬 70,000원 등 가격대와 주차 없음·웨이팅은 감안해야 한다.</description>
+    </item>
+    <item>
+      <title>내 어릴 적 오락실에 데려갔더니 “한 판만 더”는 내가 했다</title>
+      <link>https://doldamjeju.com/posts/2026-11-28.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-11-28.html</guid>
+      <pubDate>Sat, 28 Nov 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>지나가다 옛날 오락실을 봤다. 브라운관에 초록 조이스틱. 40대는 그냥 지나칠 수가 없다. “잠깐 들어가 보자” 했더니 딸이 “뭐 하는 곳이야?”라고 물었다. 그 말이 벌써 서글펐다.</description>
+    </item>
+    <item>
+      <title>제주 클린하우스 분리수거, 헷갈리는 배출 요령 정리</title>
+      <link>https://doldamjeju.com/posts/2026-11-22.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-11-22.html</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>제주 생활에서 처음 제일 헷갈리는 게 클린하우스 요일별 배출제다. 가연성(종량제 봉투)은 매일 나오는데 플라스틱·종이·캔·유리병·비닐 같은 재활용품은 요일이 정해져 있다. 같은 제주라도 읍·면·동마다 지정 요일이 조금씩 달라서 이웃한테 물어보기보다 집 앞 클린하우스 안내판을 직접 보는 게 제일 정확하다.</description>
+    </item>
+    <item>
+      <title>국시트멍 제주고기국수 본점 — 담백한 뽀얀 국물, 호불호는 고기 두께</title>
+      <link>https://doldamjeju.com/posts/2026-11-20-guksiteumeong.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-11-20-guksiteumeong.html</guid>
+      <pubDate>Fri, 20 Nov 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>평일 9시에 여는 노형동 국시트멍. 담백한 뽀얀 고기국수에 서비스 공기밥까지 나와 만 원 한 장이면 든든하다. 얇게 썰린 수육과 가벼운 스타일은 취향이 갈릴 수 있다.</description>
+    </item>
+    <item>
+      <title>캠핑카는 배로, 모녀는 비행기로. 근데 남이섬에서 또 배를 탔다</title>
+      <link>https://doldamjeju.com/posts/2026-11-15.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-11-15.html</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>육지에 갈 일이 있으면 우리는 캠핑카를 배에 실어 보낸다. 내가 캠핑카랑 배, 아내와 딸은 비행기. 이게 우리 집 공식이다. 딸이 “아빠는 평생 배만 타고 다니는 것 같다”고 했다.</description>
+    </item>
+    <item>
+      <title>갱이네보말칼국수 — 보말이 씹히는 시원한 스타일, 응대가 무뚝뚝해도 한 그릇은 좋다</title>
+      <link>https://doldamjeju.com/posts/2026-11-11-gaengine.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-11-11-gaengine.html</guid>
+      <pubDate>Wed, 11 Nov 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>보말을 갈지 않고 시원하게 낸 이도이동 갱이네보말칼국수. 보말 알갱이가 뽀득하게 씹히고 보말죽·항아리 김치도 좋다. 응대가 무뚝뚝하고 영업시간이 짧은 건 감수해야 한다.</description>
+    </item>
+    <item>
+      <title>마당에 화로 하나 피웠을 뿐인데, 제주 산다는 이유가 됐다</title>
+      <link>https://doldamjeju.com/posts/2026-11-07.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-11-07.html</guid>
+      <pubDate>Sat, 07 Nov 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>아내가 인터넷에서 화로를 샀다. “마당 있으면 불멍 해야지” 한다. 11월 초 저녁이라 꽤 쌀쌀했다. 후드에 니트 가디건까지 입고 나가서 마당에 자리를 폈다.</description>
+    </item>
+    <item>
+      <title>애월 청초수물회 제주점 — 바다 보며 먹는 해전물회, 뷰와 주차는 좋고 가격·대기는 변수</title>
+      <link>https://doldamjeju.com/posts/2026-11-03-cheongchosu.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-11-03-cheongchosu.html</guid>
+      <pubDate>Tue, 03 Nov 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>11월 초 한담해안산책로 걷다가 들른 애월 청초수물회 제주점. 해삼·전복·성게알이 소복한 해전물회는 진하고 깊다. 바다뷰와 주차는 좋지만 2만 원대 가격과 점심 대기는 참고해야 한다.</description>
+    </item>
+    <item>
+      <title>신제주보말칼국수 제주본점 — 보말을 갈아 진하게 끓인 고소한 국물이 인상적</title>
+      <link>https://doldamjeju.com/posts/2026-10-30-sinjeju-bomal.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-10-30-sinjeju-bomal.html</guid>
+      <pubDate>Fri, 30 Oct 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>아침 8시에 여는 연동 신제주보말칼국수 제주본점. 보말을 곱게 갈아 묵직하고 고소한 국물이 일품이다. 갱이네와 달리 부드러운 스타일이라 강한 바다향을 찾으면 밋밋할 수 있다.</description>
+    </item>
+    <item>
+      <title>문희영해물아구찜 노형점 — 콩나물보다 아귀살 가득, 통새우 5마리 올려 포장해 먹은 해물아구찜</title>
+      <link>https://doldamjeju.com/posts/2026-10-22-moonheeyoung.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-10-22-moonheeyoung.html</guid>
+      <pubDate>Thu, 22 Oct 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>딸이 아구찜 먹고 싶다고 해서 퇴근길에 포장해 온 문희영해물아구찜 노형점. 순살많이에 통새우 5마리를 더하니 아귀살이 넉넉하고 새우도 탱탱했다. 포장이라 튀김 바삭함이 떨어지고 매장 앞 주차는 3대뿐이다.</description>
+    </item>
+    <item>
+      <title>인형 삼남매 사이에 낀 중2, 울고 웃는 사이에서 눈 감고 브이</title>
+      <link>https://doldamjeju.com/posts/2026-10-25.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-10-25.html</guid>
+      <pubDate>Sun, 25 Oct 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>10월 말이면 부산에선 단풍이 다 진다. 제주는 이제 막 산자락에 색이 올라온다. 따뜻해서 그렇다. 단풍 보러 산 쪽으로 나갔다가 인형들 앉아 있는 데를 지나쳤다.</description>
+    </item>
+    <item>
+      <title>비·강풍 오는 날 아이와 가기 좋은 제주 실내 코스</title>
+      <link>https://doldamjeju.com/posts/2026-10-18.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-10-18.html</guid>
+      <pubDate>Thu, 29 Oct 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>제주 날씨 변덕은 피할 수 없으니 비 오는 날용 실내 플랜을 서너 곳쯤 머릿속에 넣어 두면 주말이 훨씬 편하다. 동쪽은 빛의 벙커·아쿠아플라넷, 서남쪽은 전시 공간이 넓은 항공우주박물관, 제주시 도심은 국립제주박물관·민속자연사박물관처럼 관람 동선이 넉넉한 곳이 무난하다. 서귀포에는 이중섭미술관·소암기념관처럼 천천히 걷기 좋은 실내 공간도 많고.</description>
+    </item>
+    <item>
+      <title>김재훈고사리육개장 — 걸쭉하고 속 편한 제주식 해장국, 이른 아침에 가기 좋다</title>
+      <link>https://doldamjeju.com/posts/2026-10-12-gosari.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-10-12-gosari.html</guid>
+      <pubDate>Mon, 12 Oct 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>토요일에 갔다가 헛걸음한 뒤 일요일 아침에 다시 간 이도이동 김재훈고사리육개장. 메밀가루로 걸쭉하게 끓인 국물이 속을 편하게 해 준다. 넓고 깔끔한 매장, 무료주차, 토요일 휴무·3시 마감은 미리 확인하자.</description>
+    </item>
+    <item>
+      <title>스누피 옆에 앉은 딸, “중3 되면 안 온다”고 해서 사진부터 찍었다</title>
+      <link>https://doldamjeju.com/posts/2026-10-09.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-10-09.html</guid>
+      <pubDate>Fri, 09 Oct 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>제주에 스누피가든이 있어서 한 번 가 봤다. 10월인데 해가 좋았다. 딸한테 “스누피 좋아하냐”고 물었더니 “그냥 귀엽다고” 했다. 그냥 귀엽다면 잘 온 거지.</description>
+    </item>
+    <item>
+      <title>올래국수 본점 — 두툼한 고기와 맑고 진한 사골 국물, 웨이팅·주차는 각오</title>
+      <link>https://doldamjeju.com/posts/2026-10-03-ollae.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-10-03-ollae.html</guid>
+      <pubDate>Sat, 03 Oct 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>1998년부터 고기국수 한 가지만 파는 연동 올래국수 본점. 맑고 진한 사골 국물에 두툼한 수육이 푸짐하다. 점심엔 수기 명부 대기가 길고, 전용 주차장이 없어 인근 유료주차장(1,000원 공제)을 써야 한다.</description>
+    </item>
+    <item>
+      <title>바로족발보쌈 (노형동) — 잡내 없는 쫀득한 족발, 순두부찌개는 서비스</title>
+      <link>https://doldamjeju.com/posts/2026-09-26-barojokbal.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-09-26-barojokbal.html</guid>
+      <pubDate>Sat, 26 Sep 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>하루 6번 삶는 제주산 생족을 쓰는 노형동 바로족발보쌈. 잡내 없는 쫀득한 족발에 칼칼한 순두부찌개가 기본으로 나온다. 저녁 웨이팅과 시끌벅적한 분위기, 불족발 식감은 아쉽다.</description>
+    </item>
+    <item>
+      <title>53초 남은 라면, 딸이 세상에서 제일 진지해 보인 3분</title>
+      <link>https://doldamjeju.com/posts/2026-09-20.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-09-20.html</guid>
+      <pubDate>Sun, 20 Sep 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>즉석 라면을 끓이는 기계가 있어서 해 보자고 했다. 라면 하나 사서 기계 앞에 세웠더니 화면에 남은 시간이 53초쯤 남아 있었다.</description>
+    </item>
+    <item>
+      <title>꼬신김밥 노형점 — 직접 담근 무절임과 오이·유부, 담백하게 먹는 한 줄</title>
+      <link>https://doldamjeju.com/posts/2026-09-16-kkosin.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-09-16-kkosin.html</guid>
+      <pubDate>Wed, 16 Sep 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>딸 학교 보내고 들른 노형동 꼬신김밥. 직접 담근 무절임과 유부·오이·당근을 넣어 주문 즉시 말아 주는 깔끔하고 담백한 김밥이다. 꼬신김밥 3,500원, 셀프라면·국물떡볶이와 곁들이기 좋다.</description>
+    </item>
+    <item>
+      <title>제주공항 주차·픽업 혼잡 시간대 피하는 현실 팁</title>
+      <link>https://doldamjeju.com/posts/2026-09-12.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-09-12.html</guid>
+      <pubDate>Wed, 23 Sep 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>주말이나 성수기 오후에 제주공항 진입 도로랑 주차장이 금세 붐빈다. 주차 자리 찾기 어렵다고 느낄 때는 출발 전에 공항 홈페이지 실시간 주차 가능 대수를 한 번 확인하고 가는 것만으로 시간을 크게 아낀다. 제주공항은 시내와 가깝지만 탑승 수속이랑 수하물 위탁 줄까지 생각하면 시간이 금방 가니, 출발 항공편 기준으로 넉넉하게 움직이는 게 마음 편하다.</description>
+    </item>
+    <item>
+      <title>노랑해바라기김밥 — 새벽 5시에 여는 평화로 초입 김밥과 따뜻한 어묵</title>
+      <link>https://doldamjeju.com/posts/2026-09-05-sunflower.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-09-05-sunflower.html</guid>
+      <pubDate>Sat, 05 Sep 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>새벽 5시에 여는 평화로 초입 노랑해바라기김밥. 유부 튀김이 들어간 고소한 김밥에 700원 따뜻한 어묵, 무료 주차까지 좋다. 다만 매운 어묵 한줄은 꽤 맵고, 늦게 가면 조기 소진될 수 있다.</description>
+    </item>
+    <item>
+      <title>여름 끝자락 캠핑카 바다, 노을이 모기를 이겼다</title>
+      <link>https://doldamjeju.com/posts/2026-08-29.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-08-29.html</guid>
+      <pubDate>Sat, 29 Aug 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>8월 마지막 주말, 캠핑카에 짐 다 싣고 바다 쪽으로 갔다. 여름 끝이라 물놀이는 포기하고 저녁 노을이나 보자고 했다. 딸은 “바다 가서 뭐 해” 하면서도 폰 충전기는 챙겨 나왔다.</description>
+    </item>
+    <item>
+      <title>제주 여름 태풍·강풍 대비 집·차량 관리 체크리스트</title>
+      <link>https://doldamjeju.com/posts/2026-08-20.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-08-20.html</guid>
+      <pubDate>Mon, 31 Aug 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>제주는 여름부터 초가을까지 태풍 영향권에 들기 쉬워서 평소에 간단한 점검 루틴을 익혀 두면 든든하다. 마당 화분·접이식 의자·파라솔 같은 가벼운 물건은 바람에 날아가기 전에 실내로 미리 들여놓는 게 기본이고, 창문틀·방충망·배수구를 점검해 두고 창문과 현관문은 빗물이 스며들 틈을 막아 둔다.</description>
+    </item>
+    <item>
+      <title>함덕 한라갈비 본점 — 600g·1kg 가성비 갈비와 넓은 주차장, 골목 위치는 체크</title>
+      <link>https://doldamjeju.com/posts/2026-08-22-hallagalbi.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-08-22-hallagalbi.html</guid>
+      <pubDate>Sat, 22 Aug 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>8월 함덕 물놀이 뒤 들른 한라갈비 함덕본점. 제주 생갈비 600g 36,000원, 48숙성 양념갈비 1kg 35,000원에 전용 주차장이 20대 넘는다. 다만 주유소 옆 골목 안쪽이라 초행길엔 간판을 잘 봐야 한다.</description>
+    </item>
+    <item>
+      <title>제주 서문수산 — 서문시장 속 예약제 숙성회 오마카세</title>
+      <link>https://doldamjeju.com/posts/2026-08-15-seomun.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-08-15-seomun.html</guid>
+      <pubDate>Sat, 15 Aug 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>서문공설시장 안쪽 제주서문수산은 전화 예약제 숙성회 오마카세. 숙성회를 그대로 먹거나 샤리에 올려 셀프 초밥으로 즐길 수 있다. 빠른 코스 진행과 예약금 선입금, 헷갈리는 시장 입구는 알아 두자.</description>
+    </item>
+    <item>
+      <title>제주 동문시장 vs 서귀포 올레시장, 방문 전 비교 팁</title>
+      <link>https://doldamjeju.com/posts/2026-08-03.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-08-03.html</guid>
+      <pubDate>Sun, 09 Aug 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>제주시 쪽에서 공항 이동 전후로 들르기 좋은 곳이 동문시장이면, 서귀포 남쪽 숙소나 관광 동선과 묶기 편한 곳은 서귀포 올레시장이다. 두 곳 다 저녁 시간대 먹거리 줄이 길어지니 한적하게 둘러보고 싶으면 평일 오후 이른 시간이 낫다.</description>
+    </item>
+    <item>
+      <title>제주시 노형동 늘봄흑돼지 — 참숯 흑돼지와 멜젓, 주차는 넓고 숯불은 센 편</title>
+      <link>https://doldamjeju.com/posts/2026-08-04-neulbom.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-08-04-neulbom.html</guid>
+      <pubDate>Tue, 04 Aug 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>8월 초 공항 쪽 일 끝나고 들른 노형동 늘봄흑돼지. 참숯에 구운 흑돼지와 멜젓, 껍데기까지 맛있다. 1인분 22,000~26,000원과 센 숯불 화력, 붐비는 홀, 셀프 구이 방식은 미리 알고 가자.</description>
+    </item>
+    <item>
+      <title>구좌 해녀촌 — 바다 보며 먹는 매콤새콤 회국수, 오션뷰와 넓은 주차가 좋다</title>
+      <link>https://doldamjeju.com/posts/2026-07-18-haenyeochon.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-07-18-haenyeochon.html</guid>
+      <pubDate>Sat, 18 Jul 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>7월 중순 구좌 드라이브하다 들른 동복리 해녀촌. 해녀회가 운영하는 집이라 회가 신선하고, 회국수 13,000원에 굵은 면과 매콤새콤 양념, 회와 채소가 어우러진다. 점심 웨이팅과 북적이는 홀은 참고하자.</description>
+    </item>
+    <item>
+      <title>숙성도 제주본점 — 두툼한 숙성 흑돼지와 그릴링, 웨이팅·출차 시간은 체크</title>
+      <link>https://doldamjeju.com/posts/2026-07-12-suksungdo.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-07-12-suksungdo.html</guid>
+      <pubDate>Sun, 12 Jul 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>7월 육지에서 온 지인과 간 숙성도 제주본점. 960 숙성 뼈등심·뼈목살을 직원이 직접 구워 준다. 대기와 높은 가격대, 주차 후 15분 내 출차 규정은 미리 알고 가야 한다.</description>
+    </item>
+    <item>
+      <title>성산일출봉 앞에서 사진 찍던 날, 딸은 “빨리 찍고 가자” 했다</title>
+      <link>https://doldamjeju.com/posts/2026-07-26.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-07-26.html</guid>
+      <pubDate>Sun, 26 Jul 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>여름 캠핑카 여행으로 동쪽 끝까지 갔다. 성산일출봉을 보러 갔는데 뭉게구름이 봉우리를 반쯤 덮고 있었다. 구름이 산보다 큰 날이었다.</description>
+    </item>
+    <item>
+      <title>제주 해수욕장 물놀이 전 꼭 챙기는 현실 체크리스트</title>
+      <link>https://doldamjeju.com/posts/2026-07-18.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-07-18.html</guid>
+      <pubDate>Tue, 28 Jul 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>여름 제주 바다는 물빛이 예쁜데 조수간만이랑 파도 세기가 해변마다 크게 다르다. 출발 전에 그날 개장 여부랑 물때를 가볍게 확인하고, 발 보호용 아쿠아슈즈랑 여벌 수건을 넉넉히 챙기는 게 기본. 해수욕장 개장 시기는 해마다·해변마다 조금씩 다르니 제주시·서귀포시 안내를 봐 두면 헛걸음을 줄인다.</description>
+    </item>
+    <item>
+      <title>제주 여름 자외선·습도 대비 옷차림과 에어컨 관리</title>
+      <link>https://doldamjeju.com/posts/2026-07-04.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-07-04.html</guid>
+      <pubDate>Fri, 03 Jul 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>제주 여름은 해안 바닷바람 덕에 덜 뜨겁게 느껴져도 자외선이 무척 강하고 실내외 습도 차가 크다. 반팔 차림이라도 얇은 린넨 셔츠나 모자, 선글라스를 챙겨야 하루가 편하고. 자외선 차단제는 외출 20~30분 전에 바르고, 땀을 많이 흘리거나 물놀이한 뒤에는 꼭 덧바른다.</description>
+    </item>
+    <item>
+      <title>우진해장국 — 녹진한 고사리육개장의 원조격, 아침엔 줄 설 각오는 해야 한다</title>
+      <link>https://doldamjeju.com/posts/2026-06-28-woojin.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-06-28-woojin.html</guid>
+      <pubDate>Sun, 28 Jun 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>전날 술 다음 날 아침 해장하러 간 서사로 우진해장국. 고사리와 돼지고기를 오래 끓인 녹진한 고사리육개장(11,000원)이 간판이다. 아침부터 줄이 길고, 피크엔 주차장 입구가 밀리기도 한다.</description>
+    </item>
+    <item>
+      <title>제주 살이 택배·도서산간 추가 배송비 아끼는 요령</title>
+      <link>https://doldamjeju.com/posts/2026-06-21.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-06-21.html</guid>
+      <pubDate>Sat, 27 Jun 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>육지에서 살 때보다 제주에서 가장 먼저 체감하는 게 도서산간 추가 배송비(3,000~5,000원)다. 자주 사는 생필품은 한 번에 묶음 배송하거나 무료 배송 조건이 있는 공식 멤버십·제주 직배송 상품을 쓰면 체감 차이가 크다. 같은 상품이라도 판매처에 따라 제주 추가비를 받는 곳과 안 받는 곳이 있으니 결제 전 최종 금액을 꼭 확인하는 습관이 필요하다.</description>
+    </item>
+    <item>
+      <title>사진첩 속 바다 앞 작은 손, 이제는 손 잡으라면 도망간다</title>
+      <link>https://doldamjeju.com/posts/2026-06-14.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-06-14.html</guid>
+      <pubDate>Sun, 14 Jun 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>오래된 사진첩을 뒤지다가 한 장을 찾았다. 파란 제주 바다 앞에서 내 손을 꼭 잡고 있는 딸. 빨간 체크 치마에 흰 가디건. 몇 살 때인지 기억도 안 난다. 이사 오기 전에 놀러 왔을 때였을 수도 있고, 온 다음 해일 수도 있다.</description>
+    </item>
+    <item>
+      <title>제주 렌터카·자차 운전할 때 헷갈리는 도로 특징 4가지</title>
+      <link>https://doldamjeju.com/posts/2026-06-06.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-06-06.html</guid>
+      <pubDate>Thu, 04 Jun 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>제주는 회전교차로가 정말 많고, 1100도로·중산간 도로는 안개랑 급커브가 잦다. 회전교차로에서는 먼저 진입해 도는 차가 우선이고, 비나 안개가 끼면 전조등이랑 안개등을 일찍 켜는 습관이 안전하다. 렌터카든 자차든 제주에서 처음 운전한다면 이 네 가지만 기억해도 훨씬 수월하다.</description>
+    </item>
+    <item>
+      <title>제주 도민 할인 제대로 챙기는 법 (관광지·공영시설)</title>
+      <link>https://doldamjeju.com/posts/2026-05-23.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-05-23.html</guid>
+      <pubDate>Fri, 29 May 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>제주에 살면 신분증(등본·도민증 포함) 한 장으로 공영 관광지, 박물관, 휴양림, 일부 체험시설에서 도민 할인을 받을 수 있다. 매표 전에 온라인 예매가 더 싼지 도민 현장 할인이 나은지 한 번만 비교해도 은근히 쏠쏠하다. 제주도가 직접 운영하는 자연유산·공영 관광지는 대체로 도민 할인을 하지만 시설마다 할인율이랑 조건이 달라서 공식 안내를 보는 게 정확하다.</description>
+    </item>
+    <item>
+      <title>자매국수 — 공항 근처 깔끔한 고기국수·비빔국수, 주차장이 넓어졌다</title>
+      <link>https://doldamjeju.com/posts/2026-05-17-jamae.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-05-17-jamae.html</guid>
+      <pubDate>Sun, 17 May 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>5월 공항 마중 가는 길에 들른 자매국수. 담백하고 진한 고기국수와 매콤달콤한 비빔국수, 36개월 이하 아기국수 무료까지. 넓어진 전용 주차장이 좋지만 점심 피크 웨이팅은 감안해야 한다.</description>
+    </item>
+    <item>
+      <title>봄·초여름 제주 오름 산책 전 챙겨야 할 복장 팁</title>
+      <link>https://doldamjeju.com/posts/2026-05-09.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-05-09.html</guid>
+      <pubDate>Tue, 05 May 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>낮고 완만해 보이는 오름이라도 정상 부근은 바람이 강하고 진흙이나 화산송이 길이 미끄럽다. 얇은 운동화보다 접지력 있는 신발, 가벼운 바람막이, 작은 물 한 병이 있으면 훨씬 편하다. 아침에는 안개가 자주 끼고 해안보다 기온이 몇 도 낮으니 반팔 위에 얇은 긴팔 하나 더 걸치는 게 좋다.</description>
+    </item>
+    <item>
+      <title>제주 카페 고를 때 실패 줄이는 3가지 기준</title>
+      <link>https://doldamjeju.com/posts/2026-04-25.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-04-25.html</guid>
+      <pubDate>Wed, 22 Apr 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>사진이 예쁜 카페는 많은데 막상 가 보면 주차가 어렵거나 대기만 길어서 지칠 때도 있다. 주말에 가족이랑 움직일 때는 ① 자체 주차장 유무 ② 실내 좌석 여유 ③ 영업시간·정기휴무(화·수 휴무 많은 편) 이 세 가지만 미리 봐도 만족도가 확 올라간다.</description>
+    </item>
+    <item>
+      <title>제주 타운하우스·단독주택 살기 전 꼭 볼 3가지</title>
+      <link>https://doldamjeju.com/posts/2026-04-11.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-04-11.html</guid>
+      <pubDate>Mon, 06 Apr 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>마당 있는 집의 로망은 크지만 실제 살아 보면 체크할 게 있다. ① 해안·중산간별 습도랑 단열 상태 ② 보일러·도시가스 vs LPG·전기난방 방식 ③ 태풍 때 물 빠짐이랑 배수 상태. 이 세 가지는 낮뿐 아니라 비 온 다음 날 한 번 더 확인하면 좋다.</description>
+    </item>
+    <item>
+      <title>녹산로 벚꽃 일주일, 구름이랑 네 식구가 그 한 주를 맞혔다</title>
+      <link>https://doldamjeju.com/posts/2026-04-04.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-04-04.html</guid>
+      <pubDate>Sat, 04 Apr 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>4월 첫 주말, 녹산로 벚꽃이 하얗게 폈다. 길가에는 유채까지 노랗게 깔렸다. 제주 봄은 짧고 바람이 세서 벚꽃을 한 주 못 버틴다. 그 한 주를 맞히면 이기고, 놓치면 내년을 기다려야 한다. 올해는 맞혔다.</description>
+    </item>
+    <item>
+      <title>제주 벚꽃·유채꽃 시즌, 정체 피해서 보는 시간대</title>
+      <link>https://doldamjeju.com/posts/2026-03-28.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-03-28.html</guid>
+      <pubDate>Tue, 31 Mar 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>3월 말~4월 초 녹산로·전농로·삼성혈 일대는 한낮에 차가 길게 늘어선다. 꽃길 사진을 한적하게 남기고 싶으면 오전 9시 전후 이른 시간이 제일 좋고, 갓길 불법 정차 대신 지정 주차 구역을 쓰는 게 안전하다. 개화 시기는 해마다 날씨에 따라 달라지니 출발 전 제주 관광·기상 안내에서 개화 상황을 확인하면 헛걸음을 줄인다.</description>
+    </item>
+    <item>
+      <title>제주 동쪽 vs 서쪽, 주말 하루 나들이 동선 잡는 법</title>
+      <link>https://doldamjeju.com/posts/2026-03-14.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-03-14.html</guid>
+      <pubDate>Mon, 09 Mar 2026 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>한라산을 사이에 두고 제주 동쪽과 서쪽은 분위기가 꽤 다르다. 조용한 숲이랑 오름, 성산 쪽 바다를 보고 싶으면 동쪽, 탁 트인 노을이랑 협재·애월 해안 드라이브를 즐기고 싶으면 서쪽 코스가 잘 맞는다. 같은 제주라도 하루에 동쪽이랑 서쪽을 오가면 차 안에서 보내는 시간이 길어지니 오늘 기분과 날씨에 맞춰 한쪽을 고르는 게 좋다.</description>
+    </item>
+  </channel>
+</rss>
