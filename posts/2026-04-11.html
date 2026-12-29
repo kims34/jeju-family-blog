@@ -225,8 +225,8 @@
     </article>
 
     <div class="share-bar" aria-label="공유">
+      <button type="button" class="share-btn share-native" data-url="https://doldamjeju.com/posts/2026-04-11.html" data-title="제주 타운하우스·단독주택 살기 전 꼭 볼 3가지" data-copied="링크를 복사했어요">📤 공유하기</button>
       <button type="button" class="share-btn share-copy" data-url="https://doldamjeju.com/posts/2026-04-11.html" data-copied="링크를 복사했어요">🔗 링크 복사</button>
-      <a class="share-btn line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdoldamjeju.com%2Fposts%2F2026-04-11.html" target="_blank" rel="noopener noreferrer">LINE으로 공유</a>
     </div>
     <div class="share-toast" id="shareToast" role="status" aria-live="polite"></div>
   </main>
@@ -284,14 +284,35 @@
     }
     document.body.removeChild(ta);
   }
+  function copyUrl(url, msg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { showToast(msg); }, function () { copyFallback(url, msg); });
+    } else {
+      copyFallback(url, msg);
+    }
+  }
   Array.prototype.forEach.call(document.querySelectorAll('.share-copy'), function (btn) {
     btn.addEventListener('click', function () {
       var url = btn.getAttribute('data-url') || window.location.href;
       var msg = btn.getAttribute('data-copied') || 'Copied';
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(function () { showToast(msg); }, function () { copyFallback(url, msg); });
+      copyUrl(url, msg);
+    });
+  });
+  // Native share (KO): opens the phone's share sheet (KakaoTalk, Messages, Instagram DM …).
+  // Browsers without the Web Share API (most desktops) copy the link instead and show the toast.
+  Array.prototype.forEach.call(document.querySelectorAll('.share-native'), function (btn) {
+    btn.addEventListener('click', function () {
+      var url = btn.getAttribute('data-url') || window.location.href;
+      var title = btn.getAttribute('data-title') || document.title;
+      var text = btn.getAttribute('data-text') || title;
+      var msg = btn.getAttribute('data-copied') || '링크를 복사했어요';
+      if (navigator.share) {
+        navigator.share({ title: title, text: text, url: url }).catch(function (err) {
+          if (err && err.name === 'AbortError') return;
+          copyUrl(url, msg);
+        });
       } else {
-        copyFallback(url, msg);
+        copyUrl(url, msg);
       }
     });
   });
