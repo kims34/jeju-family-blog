@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 08:26:03 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:52:30 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -184,6 +184,14 @@
       <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 일상</category>
       <description>딸이 역사 시험에서 또 틀렸다고 했다. 어느 독립운동가가 어디서 뭐 했는지가 자꾸 헷갈린다고 한다. 그럼 가서 보자 했다. 아내는 “추운데 웬 날벽락이냐” 했고, 딸은 “아빠 진짜 최악”이라고 했다. 그래도 갔다. 요즘 사춘기라 아빠랑 붙어 다니기 싫어하면서도, “가자”고 하면 짜증부터 내고 따라나와 준다.</description>
+    </item>
+    <item>
+      <title>제주 남원 범일분식 — 이름은 분식집인데 순대만 판다, 들깨 듬뿍 걸쭉한 순댓국에 막창 찹쌀순대</title>
+      <link>https://doldamjeju.com/posts/2026-12-20-beomil.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-20-beomil.html</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>일요일 아침 남원포구 쪽 볼일을 보고 들렀다. 이름은 분식집인데 떡볶이도 김밥도 없이 순대백반과 막창 찹쌀순대만 나온다. 들깨가루가 듬뿍 들어간 뚝배기 국물은 추어탕처럼 걸쭉하고 구수하다. 깻잎지에 순대를 싸 먹으면 딱이고, 가게가 작아 점심 무렵엔 기다릴 때가 있다.</description>
     </item>
     <item>
       <title>연동 돈떵이 — 연탄불 향 진한 근고기, 주차는 포기하는 셈 치자</title>

@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 08:26:03 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:52:30 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -184,6 +184,14 @@
       <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州日常</category>
       <description>女儿历史考试又错了，说总记不住谁在哪儿干了什么。我说那就去看看。老婆说大冷天折腾什么，女儿说爸爸最烦人。最后还是去了。</description>
+    </item>
+    <item>
+      <title>济州南原 범일분식 — 名字叫小吃店却只卖米肠，紫苏满锅的浓稠米肠汤配牛肠糯米米肠</title>
+      <link>https://doldamjeju.com/zh/posts/2026-12-20-beomil.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-20-beomil.html</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
+      <category>济州一餐</category>
+      <description>周日早上在南原浦附近办完事顺路进来。名字叫小吃店，却没有炒年糕也没有紫菜包饭，只卖米肠套餐和牛肠糯米米肠。紫苏粉放得足，砂锅汤像泥鳅汤一样浓稠又香。用芝麻叶酱菜包米肠吃正合适；店小，中午前后可能要等。</description>
     </item>
     <item>
       <title>新济州 연동 돈떵이 — 炭火香浓的근고기，停车就别想了</title>
