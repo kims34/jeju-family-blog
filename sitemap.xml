@@ -250,6 +250,18 @@
     </image:image>
   </url>
   <url>
+    <loc>https://doldamjeju.com/posts/2026-12-30-matna.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-30-matna.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-30-matna.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/food-2026-12-30-matna.jpg</image:loc>
+      <image:title>제주 성산 맛나식당 — 아침 8시 반에 문 여는 갈치조림 노포, 달달칼칼 양념에 밥 다 비웠다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://doldamjeju.com/posts/2026-12-29-oneunjeong.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29-oneunjeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29-oneunjeong.html"/>
@@ -1099,6 +1111,18 @@
     <image:image>
       <image:loc>https://doldamjeju.com/cafe-2026-12-24-haemu.jpg</image:loc>
       <image:title>해무 — 咸德石仓库咖啡店，每半小时涌起一次海雾的长桌前喝一杯롱 블랙</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://doldamjeju.com/zh/posts/2026-12-30-matna.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-30-matna.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-30-matna.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/food-2026-12-30-matna.jpg</image:loc>
+      <image:title>济州城山 맛나식당 — 早上8点半开门的炖带鱼老店，甜辣酱汁拌饭全吃光</image:title>
     </image:image>
   </url>
   <url>

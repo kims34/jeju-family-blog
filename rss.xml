@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 07:56:22 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:26:03 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -136,6 +136,14 @@
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 카페</category>
       <description>목요일 점심 지나서 함덕 골목 안 돌창고를 그대로 고친 카페에 갔다. 안에 들어서면 긴 타일 테이블 중앙에 물결 영상이 흐르고, 정각과 30분마다 바닥에서 안개가 차오른다. 롱 블랙 6,000원에 바스크 치즈케이크 6,000원. 마당에는 차 세 대 남짓 들어가고, 화요일은 쉬는 날이라 확인하고 가야 한다.</description>
+    </item>
+    <item>
+      <title>제주 성산 맛나식당 — 아침 8시 반에 문 여는 갈치조림 노포, 달달칼칼 양념에 밥 다 비웠다</title>
+      <link>https://doldamjeju.com/posts/2026-12-30-matna.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-30-matna.html</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>평일 아침 성산 쪽 볼일이 있어 8시 반 오픈에 맞춰 들렀다. 갈치조림 한 접시에 겨울 무가 큼직하게 들었고 양념은 달달하면서 칼칼하다. 갈치 살이 야들야들해 뼈에서 잘 발린다. 다만 가게가 작아 오픈 직후에도 줄이 길고, 재료 떨어지면 일찍 닫는다.</description>
     </item>
     <item>
       <title>서귀포 오는정김밥 — 튀긴 유부가 들어간 한 줄, 전화 예약해 포장해 왔다</title>

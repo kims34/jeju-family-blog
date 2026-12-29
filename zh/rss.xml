@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 07:56:22 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:26:03 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -136,6 +136,14 @@
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州咖啡馆</category>
       <description>周四过了午饭，躲风钻进咸德巷子里的石仓库咖啡店。进去后长条瓷砖桌中央流着海浪影像，每到整点和半点地面会涌起白雾。롱 블랙 6,000韩元、바스크 치즈케이크 6,000韩元。院子里只能停三辆左右的车，周二休息，去之前最好确认。</description>
+    </item>
+    <item>
+      <title>济州城山 맛나식당 — 早上8点半开门的炖带鱼老店，甜辣酱汁拌饭全吃光</title>
+      <link>https://doldamjeju.com/zh/posts/2026-12-30-matna.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-30-matna.html</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <category>济州一餐</category>
+      <description>工作日早上在城山办完事，正好赶上8点半开门进去。一盘炖带鱼里大块萝卜，酱汁又甜又辣。带鱼肉软嫩，一拨就离骨。只是店小，开门后也很快排起队，材料卖完就提前关门。</description>
     </item>
     <item>
       <title>西归浦 오는정김밥 — 里面包着炸油豆腐的一卷，先打电话预约再打包</title>
