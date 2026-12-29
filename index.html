@@ -7,6 +7,15 @@
 <title>제주 돌담집</title>
 <meta name="description" content="제주에서 살아가는 엄마, 아빠, 중2 딸, 강아지 네 식구의 소소한 하루 이야기. 제주 돌담집의 제주 일상 기록.">
 <link rel="canonical" href="https://doldamjeju.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "제주 돌담집",
+  "alternateName": ["doldamjeju", "돌담 너머 네 식구", "Jeju Stone Wall House"],
+  "url": "https://doldamjeju.com/"
+}
+</script>
 <link rel="alternate" hreflang="ko" href="https://doldamjeju.com/">
 <link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/index.html">
 <link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/index.html">
@@ -794,6 +803,8 @@
   .score-badge .sb-taste { color: var(--sea); background: var(--sea-soft); border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
   .score-badge .sb-lbl { font-style: normal; font-size: 10.5px; font-weight: 800; opacity: .92; margin-right: 2px; }
   .score-sep { color: var(--ink-muted); font-weight: 700; }
+  /* 2026-12-29 detail layout (user): the score badge stays on list cards only — hidden in detail */
+  .feed.detail-mode .post-meta .score-badge { display: none; }
   /* MINI_MAP_CSS_START */
   /* Single-pin read-only mini map on food detail (2026-12-29) — never traps page scroll */
   .mini-map-card { margin: 14px 14px 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--surface-soft); }
@@ -932,6 +943,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.4</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-29-gohyang.html">제주 노형 고향숯불막창 제주본점 — 월요일 밤 초벌 막창, 부추 양념장에 싹 비벼 먹었다</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.2 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">월요일 저녁 아내가 막창이 땡긴다고 해서 노형까지 나갔다. 초벌해서 나오는 돼지막창은 잡내 없이 쫄깃하고 부추 양념장에 싸 먹으면 술이 술술 넘어간다. 다만 주말 저녁엔 대기가 길고 자리가 좁은 편, 막창은 외국산이고 제주산은 오겹살·항정살·가브리살이다.</p>
         <div class="post-text">
           <p>월요일 저녁, 아내가 막창이 땡긴다고 해서 노형까지 나갔다. 노형오거리 근처 월랑로4길 골목, <strong>고향숯불막창 제주본점</strong>이다. 검은 간판에 빨간 ‘숯불’ 글씨, 아래로 파란 차양막이 딱 눈에 띈다. 간판 밑에 ‘이야기가 있는 막창 전문점’이라는 문구가 붙어 있는데, 오래된 골목 가게 냄새가 났음.</p>
@@ -942,19 +966,6 @@
           <p>메뉴판을 보니 돼지막창 15,000원 외에 소막창 22,000원, 오겹살 20,000원, 생갈비 25,000원, 항정살 22,000원, 가브리살 22,000원. 원산지는 돼지막창·소막창이 캐나다산·미국산 혼합이고 오겹살·항정살·가브리살만 제주산이다. 막창 좋아하면 소막창도 괜찮겠지만 가격이 7,000원 차이라, 다음엔 돼지막창으로 갈 것 같아.</p>
           <p>아쉬운 건 대기랑 자리 간격. 주말 저녁에는 밖에서 줄 서야 할 만큼 사람이 많고, 테이블 간격이 좁아 옆자리 목소리가 다 들린다. 일요일은 휴무고 오후 4시에나 문을 연다. 주차는 건물 뒤쪽에 전용 주차장이 있어서 차 가져가면 편하다. 노형오거리에서 가까워서 버스 타고 가기도 어렵지 않다.</p>
           <p>노형에서 막창 먹을 일 있으면 고향숯불막창 쪽으로 가면 된다. 둘이 돼지막창 2인분에 국수 하나 곁들이면 33,000원. 월요일부터 토요일까지 오후 4시부터 자정까지 하고, 일요일은 쉰다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.2 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -1017,6 +1028,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">분위기</i>3.9</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-29-slowmatcha.html">슬로우 말차 — WE호텔 제주 2층 말차 전문점, 정원 뷰 통창 앞에서 마신 말차 라떼</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 3.9 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">화요일 오전, 1100로변 WE호텔 제주 2층에 있는 말차 전문 카페에 들렀다. 통창 밖으로 정원과 숲이 펼치지고, 말차 라떼는 마일드·딥그린·스모키 세 가지 중에 고른다. 슬로우 말차 라떼 6,500원, 말차 유자 몽블랑 11,000원, 소프트 베이크 타르트 4,900원. 호텔 주차장을 그대로 써서 주차도 편하다.</p>
         <div class="post-text">
           <p>화요일 오전, 서귀포 쪽 일찍 나갈 일이 있어서 1100로를 타고 내려가다 WE호텔 제주에 들렀다. 2층에 <strong>슬로우 말차</strong>가 있다. 호텔에 묵지 않아도 이용할 수 있고, 호텔 주차장에 차를 대면 무료다. 에스컬레이터를 타고 올라가면 통짜 유리창 앞에 카페가 나온다.</p>
@@ -1027,19 +1051,6 @@
           <p>아쉬운 점은 가격이다. 말차 라떼 6,500원에 몽블랑 11,000원이면 둘이 음료 두 잔에 디저트 하나에 2만 원이 넘는다. 시럽을 안 넣으면 덜 달아서 달달한 쪽을 좋아하면 시럽을 달라고 해야 한다. 창가에 해가 많이 들어서 오후에는 쇼케이스에 빛 반사가 세다. 호텔 안에 있어서 입구를 찾기까지 살짝 헤맬 수 있다.</p>
           <p>영업시간은 매일 08:30~18:00, 라스트오더는 17:20이다. 전화는 064-730-1281, 064-730-1271. 주차는 WE호텔 주차장을 이용하면 되고 투숙객이 아니어도 무료다. 아침 8시 반부터 열어서 일찍 움직이는 날에 들르기 좋다.</p>
           <p>서귀포 1100로 지나갈 일 있으면 한번 들러도 좋다. 숲을 보며 말차 한 잔 마시고 싶은 날 가면 된다. 슬로우 말차 라떼는 스모키가 향이 좋고, 유자 몽블랑은 유자 맛이 강한 편이다. 호텔 주차장을 그대로 쓸 수 있어서 차로 가기 편하다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 3.9 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -1163,6 +1174,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>3.7</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-28-dokkaebi.html">제주 도깨비갈비찜 — 도깨비도로 지나다 먹은 갈비탕 한 그릇, 갈비찜은 다음에</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 3.9 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">월요일 점심, 도깨비도로 쪽 볼일 보고 들른 노형 도깨비갈비찜에서 갈비탕을 먹었다. 맑은 국물에 고기도 부드럽지만 간이 살짝 짠 편, 기본찬은 정갈하고 김치는 신김치 위주다. 갈비찜은 1인 20,000~26,000원에 공기밥이 별도라 체감 단가는 조금 높은 편.</p>
         <div class="post-text">
           <p>월요일 점심, 도깨비도로 쪽 볼일 보고 돌아오는 길에 밥 한 그릇 하자고 들어간 집이 <strong>도깨비갈비찜</strong>이다. 노형동 1100로 2933-20, 회색 벽돌 건물에 도깨비 얼굴 그려진 검은 간판이 딱 붙어 있다. 큰 통창으로 안이 훤히 보이고 매장도 넓어서 혼자 들어가도 별로 어색하지 않더라.</p>
@@ -1171,19 +1195,6 @@
           <p>메뉴판을 보니 주인공은 역시 갈비찜이다. 소갈비찜(간장맛·매운맛) 1인 26,000원, 돼지갈비찜(매운맛·간장맛) 1인 20,000원. 갈비탕 15,000원에 고기추가 5,000원, 김치찌개·된장찌개 10,000원, 평양식 물냉면·비빔냉면 12,000원, 만두 7,000~8,000원. 공기밥은 별도다. 혼자면 갈비탕이나 찌개, 둘 이상이면 갈비찜에 냉면 곁들이는 조합이 나을 듯. 다음엔 소갈비찜 간장맛 먹어보려고.</p>
           <p>아쉬운 건 가격하고 위치. 갈비찜이 1인 26,000원인 데 공기밥까지 따로라 둘이 먹으면 5만 원은 훌쩍 넘는다. 소고기는 미국산 초이스고, 제주산은 돼지고기뿐. 1100로 변이라 차 없이 대중교통으로 오기는 좀 애매하다. 이날은 건물 주차장에 차를 대고 들어가니 편했다. 매장이 넓고 룸(20명)·단체석(50명)도 있어서 가족 모임이나 회식 자리로도 괜찮겠더라.</p>
           <p>도깨비도로 드라이브하다 점심 한 그릇이면 갈비탕으로 충분하다. 여유 있으면 소갈비찜 간장맛까지. 영업은 매일 오전 11시부터 오후 10시까지, 갈비찜은 간장맛·매운맛 골라서 주문하면 된다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 3.9 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -1241,6 +1252,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.1</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.5</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-27-jeilsusan.html">서귀포 제일수산횟집 — 활 고등어회 한 상, 가격과 주차는 미리 보자</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.1 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.4</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">일요일 저녁 서귀포 올레시장 근처 제일수산횟집에서 활 고등어회를 먹었다. 비린 맛 없이 고소한 회에 상차림도 푸짐. 대신 6만~12만 원대 가격, 저녁 대기, 5시 이후에만 열리는 주차는 알고 가야 한다.</p>
         <div class="post-text">
           <p>일요일 오후, 아내랑 서귀포 올레시장 구경하러 갔다가 저녁은 고등어회로 정했다. 올레시장에서 걸어서 금방 닿는 중앙로79번길 골목, <strong>제일수산횟집</strong>이다. 오후 4시에 열어서 저녁 장사만 하는 집. 일찍 가서 자리 잡고 기다렸다. 주문하니 수조에서 고등어를 바로 잡아 손질하기 시작했고, 회는 20~30분쯤 뒤에 나왔다. 그사이 홍합탕, 물만두, 백김치, 콘치즈, 고등어초밥이 차례로 나와서 그렇게 지루하진 않았음.</p>
@@ -1248,19 +1272,6 @@
           <p>가격은 소 60,000원, 중 70,000원, 대 90,000원, 특대 120,000원. 중자부터 얼큰한 고등어조림이 같이 나오고 특대엔 고등어구이까지 붙는다. 둘이 배부르게 먹으려면 중자(70,000원)가 현실적인 출발선이고, 소자는 조림이 빠진다.</p>
           <p>아쉬운 건 몇 가지. 일단 가격. 소자에 조림이 없어서 회만 먹기엔 6만 원이 가볍진 않다. 주차도 그렇다. 바로 옆 중앙공영주차장을 쓸 수 있는 게 오후 5시 이후랑 토요일·공휴일이라 평일 이른 저녁에 가면 골목 사정을 봐야 함. 저녁 시간엔 현지 손님으로 금세 자리가 차는 것도 미리 알아 두자. 화요일은 쉬고 4시에 열어서 점심엔 못 먹는다.</p>
           <p>서귀포에서 활 고등어회 제대로 먹고 싶으면 여기다. 중자부터, 주차는 5시 이후. 이 정도만 기억하면 된다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.1 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.4</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -1342,6 +1353,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.3</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">분위기</i>4.5</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-27-seureureuk.html">제주카페 스르륵 — 강정 해안도로 끝, 핑크슈페너 들고 2층 통창 오션뷰를 봤다</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.3 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">일요일 오후, 서귀포 강정 해안도로가 딱 끝나는 자리까지 내려갔다. 도로 끝에 외딴 카페가 하나 있다. 2층 통창 밖으로 파도가 바로 보이고, 사람이 많지 않아 조용했다. 핑크슈페너 7,500원, 스콘 4,000원. 10세 이하 노키즈존에 1인 1메뉴 필수, 월요일은 쉰다. 겨울 바람은 차가웠지만 그만큼 자리는 넉넉했다.</p>
         <div class="post-text">
           <p>일요일 오후, 아내랑 둘이 강정 쪽 볼 일을 보고 바람 쐴 겸 해안도로 끝까지 내려갔다. 말질로가 바다 앞에서 딱 끝나는 지점, 막다른 길 위에 <strong>제주카페 스르륵</strong>이 있다. 돌담 위 하얀 간판에 새겨진 ‘제주카페 스르륵’, 옆에 분홍색 우체통이 작게 서 있다. 간판이 크지 않아서 빠르게 지나치면 놓치기 쉽다.</p>
@@ -1352,19 +1376,6 @@
           <p>아쉬운 점도 있다. 우선 10세 이하 노키즈존이라 어린아이를 데리고 가기는 어렵다. 1인 1메뉴가 필수인데 음료가 6,500~8,500원대여서 가격이 만만하지 않다. 2층 계단이 가파르고 화장실 가는 동선이 긴 편이라 어르신이나 무릎이 불편한 사람에게는 힘들 수 있다. 앞바다라 바람이 세게 부는 날이 있고, 월요일은 정기휴무다.</p>
           <p>영업시간은 화요일부터 일요일까지 11시부터 21시까지, 라스트오더는 20시 20분이다. 월요일이 공휴일이면 정상 영업한다. 주차는 카페 앞 도로변에 무료로 할 수 있고, 자리가 없으면 바로 옆 올레7코스 방향으로 들어가서 걸어오면 된다. 21시까지 하니까 겨울 해 질 무렵 노을 보러 가기에도 좋겠다.</p>
           <p>겨울 해안도로 드라이브하다가 잠깐 멈추기 딱 좋은 곳이다. 조용히 바다 보고 오래 앉아 있고 싶은 날 가면 된다. 핑크슈페너는 크림이 달지 않고 커피가 진한 편, 스콘은 따뜻하게 나온다. 월요일은 닫으니 헛걸음하지 말고 가자.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.3 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -1450,25 +1461,25 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.3</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-26-mrsdudley.html">서귀포 미세스더들리 스테이크하우스 — 장점과 아쉬운 점, 있는 그대로</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.2 <span style="font-size:12.5px;font-weight:600;color:var(--ink-muted);">/ 5.0</span></span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.4</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+          </div>
+        </div>
                 <p class="post-excerpt">금요일 저녁 가족끼리 양식 먹자고 포장해 온 서귀포 미세스더들리. 고기는 부드럽고 공간도 넓다. 안심 39,000원·2인 세트 6만~10만 원대라 자주 가긴 부담스럽다.</p>
 <div class="post-text">
           <p>금요일 저녁. 한 해 마무리 기분도 낼 겸 가족끼리 양식 먹자고 정했다. 구름이도 있고 해서 밖에서 오래 앉아 있기보다는 포장해 와 집에서 먹는 쪽으로. 서귀포 동홍동 주민센터 맞은편, 동홍로99번길 <strong>미세스더들리스테이크하우스</strong>다. 메뉴를 꽤 푸짐하게 담아 왔다.</p>
           <p>고기는 괜찮았다. 황칠숙성 안심 스테이크는 퍽퍽하지 않고 부드러웠고, 바비큐 폭립도 양념이 과하게 자극적이지 않으면서 살이 잘 발렸다. 딱새우 크림파스타, 청귤청 폭립처럼 제주 재료를 양식에 녹인 메뉴도 눈에 띄었고.</p>
           <p>가격은 안심 싱글(180g) 39,000원, 폭립 39,900원, 2인 세트 6만~10만 원대. 가볍게 들르기엔 좀 부담스럽다. 고기 본연의 맛은 깔끔하고 좋았는데, 포장이라 감자튀김 바삭함이랑 크림파스타 온기·농도는 매장보다 확실히 떨어졌다. 메뉴도 많아서 처음 고를 때 살짝 번거롭다.</p>
           <p>그래도 1·2층으로 넓고 유아의자까지 있어서 가족 외식 자리로는 편하다. 와인 콜키지는 1병 무료. 다음에는 와인 한 병 챙겨서 매장에서 먹어 보고 싶다. 매일 먹는 가성비 식사보다는 기념일이나 가족 저녁 쪽이 어울리는 집.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.2 <span style="font-size:12.5px;font-weight:600;color:var(--ink-muted);">/ 5.0</span></span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.4</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -1544,6 +1555,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.3</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.5</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-29-panpogeuttae.html">한경 판포그때그집 제주협재판포점 — 바다 보며 먹는 흑돼지, 그때그집 여러 지점 중에 여기가 제일 낫더라</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.3 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">판포포구 바다가 창밖으로 보이는 흑돼지집. 흑돼지 반반 세트 500g 59,000원에 새우·소시지·고사리·김치찌개·멜젓까지 세트 구성이 알차고, 초벌한 고기를 직원이 불판에 올려 준다. 다만 흑돼지 세트가 5만~8만 원대라 가볍지 않고, 화요일은 쉬며 지금은 연말 휴무 안내가 걸려 있어 방문 전 확인이 먼저다.</p>
         <div class="post-text">
           <p>협재 쪽 나들이 다녀오는 길에 저녁을 어디서 먹을까 하다가 판포포구 쪽으로 내려갔다. 한경면 판포1길 44-1, 바다 바로 앞은 아니고 포구가 내려다보이는 자리다. 창가에 앉으면 판포포구랑 풍차, 멀리 바다까지 한 번에 보인다. 해 질 무렵에 앉으면 그게 이 집 반이다.</p>
@@ -1554,19 +1578,6 @@
           <p>메뉴는 흑돼지 오겹살 250g 27,500원, 백돼지 오겹살 250g 22,500원이고, 한 인분만 주문해서 포장해 갈 수도 있다. 낮에는 ‘제주도 1등 김치찌개’ 무한리필이 10,000원이다. 오후 3시까지 한 사람 한 주문에 계란프라이·떡사리·라면사리·공깃밥까지 무한리필이라는 거. 세트 750g은 흑돼지 88,000원, 백돼지 75,000원이고 500g 백돼지는 51,000원이다.</p>
           <p>아쉬운 건 가격이랑 휴무. 흑돼지 세트가 500g에 59,000원, 750g은 88,000원이라 둘이 먹고 마시면 7만~8만 원은 든다. 가볍게 먹기엔 부담스러운 값이다. 주말 저녁이나 성수기엔 예약하고 가는 게 좋다. 화요일은 쉰다. 가게에 걸린 안내로는 12월 29일부터 1월 4일까지 휴무라고 되어 있으니 연말에 갈 거면 미리 전화해 보는 게 맞다. 주차는 가게 앞에서 무료로 되고 발렛도 무료다.</p>
           <p>판포포구 바다 보면서 흑돼지 먹고 싶으면 여기. 500g 반반 세트에 김치찌개까지 있어서 둘이 딱 좋다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.3 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -1629,6 +1640,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.4</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">분위기</i>4.8</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-24-haemu.html">해무 — 함덕 돌창고 카페, 30분마다 안개가 차오르는 긴 테이블 앞에서 롱 블랙 한 잔</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.4 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★★<span class="rating-num">4.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">목요일 점심 지나서 함덕 골목 안 돌창고를 그대로 고친 카페에 갔다. 안에 들어서면 긴 타일 테이블 중앙에 물결 영상이 흐르고, 정각과 30분마다 바닥에서 안개가 차오른다. 롱 블랙 6,000원에 바스크 치즈케이크 6,000원. 마당에는 차 세 대 남짓 들어가고, 화요일은 쉬는 날이라 확인하고 가야 한다.</p>
         <div class="post-text">
           <p>목요일 점심을 먹고 바람을 피할 겸 함덕 골목 안으로 들어갔다. 함덕해수욕장에서 멀지 않은 함덕남4길, 돌담 사이에 낮은 돌창고 건물이 하나 있다. 문 위에 ‘해무’라고 작게 붙어 있어서 그냥 지나치면 모를 수 있다. 밖에서는 그냥 오래된 돌 창고인데, 안에 들어가면 분위기가 완전히 달라진다.</p>
@@ -1638,19 +1662,6 @@
           <p>아쉬운 점은 주차와 좌석 수다. 마당에는 차가 3대 정도밖에 못 들어가고, 그날도 자리가 없어서 건물 맞은편 갓길에 돌담에 붙여 댔다. 실내가 크지 않아서 사람이 많으면 오래 앉아 있기 어렵다. 안개는 30분에 한 번 나와서 그 사이에는 그냥 조용한 카페다. 겨울에는 18시에 닫아서 저녁 늦게는 못 간다.</p>
           <p>화요일이 쉬는 날이라고 알려져 있는데 계절이나 사정에 따라 휴무가 바뀔 수 있으니 방문 전에 전화나 인스타그램으로 확인하는 게 안전하다. 전화는 0507-1426-2067. 반려견은 야외 자리만 가능하고, 야외에도 테이블이 조금 있다.</p>
           <p>함덕에서 바다 말고 다른 풍경을 보고 싶을 때 가면 된다. 안개 나오는 시간에 맞춰 가면 사진도 잘 나온다. 롱 블랙 6,000원, 바스크 치즈케이크 6,000원. 마당 주차는 3대, 나머지는 건물 맞은편 갓길에 대야 한다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.4 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★★<span class="rating-num">4.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -1707,6 +1718,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★3.8</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.5</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-29-oneunjeong.html">서귀포 오는정김밥 — 튀긴 유부가 들어간 한 줄, 전화 예약해 포장해 왔다</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 3.8 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.4</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★☆☆☆<span class="rating-num">2.4</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">서귀포 올레시장 근처 오는정김밥. 밥 사이에 박힌 튀긴 유부가 바삭 고소하고 밥 간이 세지 않아 계속 손이 간다. 오는정김밥 4,500원, 치즈·깻잎 5,500원, 참치·떡갈비 6,000원. 다만 포장만 되고 두 줄부터 예약을 받으며 주차할 곳이 없다는 건 알고 가야 한다.</p>
         <div class="post-text">
           <p>서귀포 올레시장 쪽 볼 일이 있어서 아침 일찍 내려간 날이었다. 아내가 예전부터 오는정김밥 얘기를 해 둬서, 전날 미리 전화를 돌려 예약을 넣어 뒀다. 서귀포 동문로터리에서 올레시장 가는 길 초입, 동문동로 2 1층. 건물 모서리에 파란 네온 간판이 걸려 있어서 찾기는 어렵지 않다.</p>
@@ -1717,19 +1741,6 @@
           <p>아쉬운 건 몇 가지. 일단 전화가 잘 안 받힌다. 문 여는 시간에 맞춰 걸어도 통화 중이 길어서 한참 돌려야 한다. 포장만 되니까 바로 앉아서 먹을 수 없는 것도 그렇고, 주차장이 아예 없다. 매장 앞에 11시부터 1시 반까지 잠깐 세울 수 있고 그 외엔 10분 정도만 된대서, 우리는 조금 떨어진 공영주차장에 차를 대고 걸어왔다. 일요일은 쉬고 1시부터 2시 반까지 브레이크타임이 있다.</p>
           <p>잘라 놓은 김밥은 바로 옆 카페에서 라면이랑 같이 먹을 수 있다고 적혀 있어서, 아내랑 나는 라면 하나 끓여 놓고 나눠 먹었다. 올레시장에서 회 떼어다 김밥이랑 곁들여 먹는 사람도 있다. 서귀포 구도심 구경하면서 간식 겸 한 끼로 딱이다.</p>
           <p>서귀포 간김에 오는정김밥 먹어 보겠다면, 하루 전에 전화부터 걸어 두고 동선 짜는 게 좋다. 두 줄부터, 주차는 공영주차장, 일요일은 쉰다. 이 세 가지만 기억하면 헛걸음은 안 한다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 3.8 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.4</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★☆☆☆<span class="rating-num">2.4</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -1795,6 +1806,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.3</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-22-kimchijjigae.html">제주 노형 얼큰시원 생고기 김치찌개 노형점 — 화요일 점심 7,900원 냄비 김치찌개, 물·반찬은 셀프인 가성비 집</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.2 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">화요일 점심, 노형에서 볼일 보고 들어간 김치찌개집. 냄비째 끓여 나오는 생고기 김치찌개가 얼큰하고 시원한 국물 쪽이고, 떡과 고기가 넉넉히 들어간다. 7,900원에 공기밥 1,000원, 물과 추가 반찬은 셀프다. 손님 대접하는 고급 식당은 아니고 가성비로 밥 한 끼 먹는 동네 집. 간판의 24시는 가려져 있고, 문에는 아침 9시부터 밤 11시 20분까지라고 적혀 있다.</p>
         <div class="post-text">
           <p>화요일 점심, 노형 쪽 볼일을 마치고 나오니 속이 허했다. 김치찌개나 먹고 가자고 들어간 집이 <strong>얼큰시원 생고기 김치찌개전문점 노형점</strong>이다. 노형오거리에서 수덕5길로 조금 들어가다 보면 오른쪽 건물 1층, 제주시 수덕5길 5. 검은 간판에 빨간 네모로 ‘얼큰시원’이 박혀 있고, 노란 글씨로 ‘김치찌개 전문점’, 옆에 ‘수제돈까스·제육볶음’, 끝에는 빨간 바탕에 ‘예약/포장 064-711-7076’이 큼직하게 붙어 있다.</p>
@@ -1806,19 +1830,6 @@
           <p>손님 대접하는 고급 식당은 아니다. 물도 셀프고 반찬도 셀프고, 테이블은 기본 식당 느낌이다. 가성비로 간단히 밥 한 끼 먹으러 오는 동네 집이다. 늦은 저녁에 술자리 손님이 붐비면 좀 시끌벅적할 수 있다. 반대로 아침 9시부터 여니까 이른 아침 해장하러 오기 좋고, 콩나물해장국 5,900원도 있다.</p>
           <p>메뉴판을 보니 수제돈까스 9,000원, 제육볶음 9,000원, 영양비빔밥 7,900원, 콩나물해장국 5,900원, 오징어한마리 13,000원, 아강발 15,000원, 메밀전병 9,000원, 갈비만두 7,000원, 찐만두 6,000원. 소주·맥주 5,000원, 막걸리 3,500원, 음료수 2,000원. 모든 메뉴 포장 가능하고, 전화로 예약·포장 미리 걸어 두는 것도 된다. 다음에 오면 제육볶음이나 수제돈까스도 먹어봐야지.</p>
           <p>노형에서 가성비로 김치찌개 한 냄비 먹을 일 있으면 여기. 7,900원, 물·반찬 셀프, 가게 앞 주차는 금지라 옆·뒤편 작은 주차 자리를 찾아야 한다. 아침 9시에 문을 열고 밤 11시 20분에 닫는다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.2 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -1882,6 +1893,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>3.9</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-21-dongbaek.html">동백국수 서귀포점 — 월요일 점심, 흑돼지 뼈 육수 고기국수에 얼큰한 동백국수</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 3.9 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">월요일 점심에 안덕면 상창리까지 내려갔다. 돌담 정원이 있는 국수집인데 고기국수 12,000원, 동백국수 13,000원, 비빔국수 13,000원, 돔베고기 19,000원이다. 흑돼지 뼈를 오래 우린 육수라 진하고 깔끔하다. 가게 맞은편 주차장이 넉넉하고 테이블 간격도 넓다. 다만 화장실이 야외에 있고 고기 식감이 날마다 조금씩 다르다.</p>
         <div class="post-text">
           <p>월요일 점심, 안덕 쪽 볼 일이 있어서 겸사겸사 내려갔다. 한창로110번길을 들어가면 돌담 건물 앞으로 정원이 나온다. <strong>동백국수 서귀포점</strong>이다. 가게 맞은편에 주차장이 넓게 있어서 차 대는 데 스트레스가 없다. 정원에 작은 연못도 있고 산책길이 있어서 들어가기 전부터 마음이 차분해진다.</p>
@@ -1892,19 +1916,6 @@
           <p>아쉬운 점은 화장실이 건물 안이 아니라 밖에 있다는 것, 그리고 가격이 예전보다 올랐다는 점이다. 예전에는 만 원도 안 했는데 지금은 고기국수 12,000원이다. 점심 12시가 넘으면 사람이 많아진다. 재료가 소진되면 일찍 닫을 수 있고 오후 5시까지라 저녁에는 못 먹는다.</p>
           <p>영업시간은 매일 09:00~17:00, 라스트오더는 16:00이다. 전화는 0507-1402-3614. 안덕 상창리 쪽이라 카멜리아힐·뽀로로테마파크·신화월드에서 차로 몇 분 거리다.</p>
           <p>서귀포 서쪽에서 국수 먹을 일 있으면 가면 된다. 고기국수는 깔끔한 편, 동백국수는 얼큰한 편이다. 맞은편 주차장이 넉넉해서 차로 오기 편하다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 3.9 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -1964,6 +1975,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.4</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">분위기</i>4.7</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-20-bisugi.html">비수기애호가 — 구좌 한동리 해녀작업장 2층, 삼면이 바다인 창가에서 당근주스 한 잔</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.4 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★★<span class="rating-num">4.7</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">일요일 오전, 구좌 한동리 해녀작업장 건물 2층에 있는 카페에 갔다. 창문마다 바다가 액자처럼 걸린 삼면 오션뷰다. 구좌당근주스 8,500원은 설탕 없이 그대로 짜낸 맛이고 구좌당근케이크 8,500원은 담백하고 달지 않다. 건물 앞이나 맞은편 공터에 무료로 댈 수 있는데, 해녀들이 나오는 날엔 건물 앞 주차가 막힌다.</p>
         <div class="post-text">
           <p>일요일 아침, 구좌 쪽으로 드라이브 겸 나갔다. 한동리 해안도로변 해녀작업장 건물 2층이 <strong>비수기애호가</strong>다. 1층은 해녀들이 물질하고 작업하는 공간이라 오토바이가 많이 서 있는 날이면 해녀들이 나오는 날이다. 건물 외관은 조금 허름해서 처음엔 여기가 맞나 싶다. 계단으로 2층 올라가면 생각이 바뀐다.</p>
@@ -1973,19 +1997,6 @@
           <p>아쉬운 점은 주차와 자리다. 인기 있는 집이라 바다 쪽 좋은 자리는 금방 찬다. 그날도 잠깐 기다렸다가 자리를 잡았다. 주차는 건물 앞에 몇 대, 아니면 맞은편 공터에 대는데 해녀들이 나오는 날엔 건물 앞 주차가 안 된다. 해변으로 내려가는 바위가 미끄러우니 발밑도 조심해야 한다. 18시에 닫아서 해 질 무렵 여유 있게 있으려면 일찍 가야 한다.</p>
           <p>1층 해녀작업장 앞 해변이나 근처 월정리·세화 해변까지 차로 10분 안쪽이다. 영업시간은 매일 10:00~18:00, 라스트오더는 17:30이다. 전화는 064-782-4217.</p>
           <p>구좌에서 바다 보면서 조용히 앉아 있고 싶은 날 가면 된다. 당근주스는 안 달고 깔끔한 편, 케이크는 달지 않다. 삼면 오션뷰 창가 자리를 잡을 생각으로 시간을 두고 가면 좋다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.4 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★★<span class="rating-num">4.7</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -2065,25 +2076,25 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.3</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-18-dontteongi.html">연동 돈떵이 — 연탄불 향 진한 근고기, 주차는 포기하는 셈 치자</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 3.9 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★☆☆<span class="rating-num">2.5</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">신제주 연동 골목의 연탄 초벌 근고기 집. 근고기 600g 45,000원에 불향 제대로 난 목살·오겹살에 멜젓이 좋다. 주차가 정말 어렵고, 추가 고기가 1인분 단위라 소량 추가가 애매한 건 아쉽다.</p>
         <div class="post-text">
           <p>퇴근길에 연동에서 저녁 먹기로 하고, 줄 서는 관광지 흑돼지집 대신 골목 안쪽 <strong>돈떵이</strong>로 갔다. 들어서자마자 동네 손님들로 왁자지껄한 노포 분위기. 이런 데가 편하다.</p>
           <p>고기는 안쪽에서 한 번 초벌해서 나온다. 자리에선 겉만 노릇하게 익혀 먹으면 된다. 목살은 결이 탄탄하고 살코기·비계 비율이 알맞음. 오겹살은 쫀득하고. 불판 한쪽에서 보글보글 끓는 멜젓에 청양고추를 풀어 찍어 먹으면 비린 맛 없이 감칠맛이 확 올라온다. 파채에 콩나물 섞어 곁들이는 것도 잘 어울림. 백돼지 근고기 600g이 45,000원이니 신제주 중심가 치고 부담이 덜하다.</p>
           <p>불편한 건 주차. 별도 주차장이 없고 연동 중심 골목이라 차를 대기가 정말 어렵다. 술 한잔 곁들이는 저녁이면 걸어서 오거나 택시 타는 게 마음 편해. 추가 고기가 1인분 단위로 나뉘기 애매한 것도 아쉽다. 추가 목살 30,000원, 추가 오겹살 15,000원. 그리고 연탄불 화력이 줄어든 뒤에 두꺼운 살코기를 오래 올려 두면 퍽퍽해지니 굽는 타이밍은 신경 써야 한다.</p>
           <p>바쁜 저녁 시간엔 10~15분 정도 기다릴 각오는 해야 한다. 김치찌개(6,000원)는 달달한지 짠지 취향이 갈림. 차 없이 신제주에서 편하게 연탄불 근고기 먹고 싶을 때 꺼내 볼 집이다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 3.9 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★☆☆<span class="rating-num">2.5</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -2144,6 +2155,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.0</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-16-maji.html">마지 — 함덕 수요일 점심, 사골 육수 차돌 쌀국수와 연두부튀김 분짜</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 3.9 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">수요일 점심에 함덕 골목 안 쌀국수집에 갔다. 차돌 쌀국수 12,000원, 연두부튀김 분짜 15,000원, 갈비 쌀국수 16,000원, 반미 14,000원. 사골 육수가 깔끔하고 차돌박이와 숙주가 듬뿍이다. 줄 서서 주문하는 셀프 시스템에 공기밥은 무료다. 러너 할인 1,000원도 있다. 브레이크가 14:30~17:30이고 일·월은 쉰다.</p>
         <div class="post-text">
           <p>수요일 점심, 함덕해수욕장 근처에 볼 일이 있어서 골목 안으로 들어갔다. 함덕14길 16, 1층에 <strong>마지</strong>가 있다. 간판이 크지 않아서 그냥 지나치기 쉽다. 가게 앞에는 러너 할인 1,000원 안내가 붙어 있다. 최근 3일 안에 3km 이상 달린 기록이 있으면 할인해 준다고 한다.</p>
@@ -2153,19 +2177,6 @@
           <p>아쉬운 점은 가격과 양이다. 함덕 물가라 그런지 쌀국수 한 그릇에 12,000~16,000원이다. 남성 기준으로는 국수만으로 배가 살짝 부족할 수 있어서 공기밥을 꼭 챙겨야 한다. 브레이크 타임이 14:30~17:30으로 길어서 오후엔 문을 닫는다. 일요일과 월요일은 정기휴무다.</p>
           <p>주차는 가게 앞에 자리가 많지 않다. 주변 골목에 대거나 함덕해수욕장 쪽 공영주차장에 대고 걸어오면 된다. 영업시간은 화~토 11:00~22:00, 점심 라스트오더 14:00, 저녁 라스트오더 21:30이다. 전화는 0507-1443-0937. 유아 의자가 있고 반려동물은 야외만 된다.</p>
           <p>함덕에서 쌀국수 먹고 싶으면 가면 된다. 차돌 쌀국수는 깔끔한 편, 갈비 쌀국수는 고기가 부드럽다. 공기밥이 무료니 꼭 챙기고, 일요일·월요일은 쉰다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 3.9 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -2253,23 +2264,23 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.3</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.5</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-14-ilpum.html">일품순두부 제주노형점 — 제주 지점 중 내 입맛엔 여기가 제일, 24시간 연중무휴</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.3 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">제주에 일품순두부 지점이 많아도 맛은 다 같지 않다. 여러 군데 다녀 본 기준으로는 노형점이 제일 낫다. 24시간이라 아침 일찍 가기 좋고, 점심 웨이팅과 주차 만차만 피하면 된다.</p>
         <div class="post-text">
           <p>제주에 일품순두부 지점이 워낙 많아서 아내랑 ‘오늘은 어디 가냐’ 하고 고르기도 하는데, 여러 곳 다녀 보면 맛이 다 똑같진 않다. 그중 내 입맛에 제일 맞는 데가 노형동 <strong>일품순두부 제주노형점</strong>이다. 스스로 매니아라 할 만큼 안 가 본 지점이 거의 없는데, 여기는 순두부가 몽글하고 국물이 깊고 칼칼하다. 갓 지어 나오는 돌솥밥에 구수한 숭늉까지, 언제 가도 한결같음.</p>
           <p>아침 일찍 일정 있는 날도, 늦게 퇴근한 밤도 24시간 연중무휴라 시간 안 가리고 갈 수 있는 게 제일 좋다. 셀프바 반찬도 알차서 밥 한 공기 금방 비운다. 다만 점심 피크(12시 전후)엔 대기가 꽤 길고, 건물 뒤편 주차장도 금방 차고. 반찬이 좀 짭짤하게 느껴질 날도 있다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.3 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -2344,6 +2355,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.3</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-11-samhwa.html">삼화수산 — 금요일 저녁 도련동 회 포장집, 한우육회+탕탕이에 멍게회 한 접시</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.2 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">금요일 저녁, 도련일동 수산물 포장집에 다녀왔다. 한우육회+탕탕이 26,800원, 멍게회 한 접시 15,000원, 모듬회 32,000원. 집에서 먹으려면 이만한 데가 없다. 회전율이 빠른 편이라 회가 신선하고 사장님이 친절하다. 건물 뒤 주차는 2~3대뿐이고 월요일은 쉰다.</p>
         <div class="post-text">
           <p>금요일 저녁, 집에서 회 먹자고 해서 도련일동까지 나갔다. 건주로6길 52 1층 <strong>삼화수산</strong>이다. 수산물 포장 전문이라 안에서 먹는 자리는 없고, 사서 들고 나오는 가게다. 건물 앞 물탱크에 바다 그림이 크게 그려져 있어서 간판이 없어도 찾기 쉽다.</p>
@@ -2353,19 +2377,6 @@
           <p>아쉬운 점은 주차와 대기다. 건물 뒤에 2~3대 정도만 댈 수 있어서 그날도 겨우 한 자리에 댔다. 주변 도로변에 대야 하는 경우가 있다. 저녁 피크에는 손님이 몰려서 잠깐 기다려야 한다. 포장 전문이라 매장에서 바로 먹을 수 없고, 집에 가서 접시에 담아 먹어야 한다.</p>
           <p>영업시간은 화~일 10:00~22:00, 월요일 휴무다. 전화는 064-900-5080. 인스타그램에 그날 들어온 품목을 올리니까 보고 가면 좋다. 명절 전이나 주말엔 품절이 빠르니 미리 전화로 예약하는 게 낫다.</p>
           <p>도련동 쪽에서 회나 해산물 포장할 일 있으면 가면 된다. 한우육회+탕탕이 26,800원, 멍게회 15,000원. 건물 뒤 주차는 2~3대, 월요일은 쉰다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.2 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -2420,25 +2431,25 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.0</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.2</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-09-mangangchon.html">노형 만강촌옛날칼국수 — 보리밥·면사리 무한리필, 가성비 확실한 도민 한 그릇</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.0 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★★<span class="rating-num">4.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.0</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">공항 쪽 볼일 끝나고 들른 노형 만강촌옛날칼국수. 큼직한 닭다리가 올라간 닭반마리 칼국수(9,900원)에 보리밥·면사리 무한리필. 뒤편 주차장이 2~3칸뿐이고 피크엔 15~20분 대기하는 건 아쉽다.</p>
         <div class="post-text">
           <p>지난주 평일 점심, 공항 쪽 볼일 있다가 돌아오는 길에 요기하려고 노형동 월랑로 <strong>만강촌옛날칼국수</strong>에 들렀다. 제주 물가에 매뉴판 볼 때마다 마음이 편해지는 집이다.</p>
           <p>앉으면 먼저 작은 보리밥이 나온다. 셀프바 무생채랑 열무김치에 초고추장 슥슥 비벼 먹다 보면 메인이 나옴. 이날은 <strong>닭반마리 칼국수(9,900원)</strong>. 큼직한 닭다리가 그릇 밖으로 삐죽 나와 있다. 국물은 담백하면서 진하고. 1인 1메뉴 주문하면 보리밥·쌀밥·칼국수 면사리가 무한리필이라 양 걱정은 없다. 옛날통닭(11,000원) 곁들이는 테이블도 많더라.</p>
           <p>아쉬운 건 주차. 가게 뒤편 전용주차장이 2~3칸뿐이라 거의 늘 만차다. 걸어서 1~2분 거리 인근 공영주차장(저녁 6시 이후 무료) 쓰는 게 훨씬 편하다. 점심·저녁 피크엔 15~20분 대기하고 매장이 시끌벅적함. 닭반마리 살코기 부위는 좀 질기게 느껴질 수 있고, 진한 한방 삼계탕을 기대하면 국물이 가볍다. 기본 닭칼국수(8,500원)는 살이 발라져 나와 먹기 편하다.</p>
           <p>브레이크타임 없고 공항에서 차로 10~15분이라 애매한 시간에 한 끼 해결하기 좋다. 주차만 공영주차장으로 잡으면 만족도는 높은 집.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.0 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★★<span class="rating-num">4.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.0</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -2513,24 +2524,24 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.3</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-04-gyutaene.html">규태네양곱창 본점 — 직접 구워 주는 마늘 양곱창, 가격과 주차는 각오</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 3.9 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.2</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">노연로 노포 분위기 속에서 다찌 테이블에 앉아 직원분이 구워 주는 양곱창모듬. 마늘 양념 덕분에 잡내가 적고 곱이 꽉 찼다. 양곱창모듬 70,000원 등 가격대와 주차 없음·웨이팅은 감안해야 한다.</p>
         <div class="post-text">
           <p>한 주 마무리한 금요일 저녁, 아내랑 노연로까지 나가 양곱창을 먹기로 했다. <strong>규태네양곱창 본점</strong>은 오래된 동네 노포 분위기가 물씬 난다. 실내가 아담하고 주방을 마주 보는 다찌 테이블 구조라, 앉아 있으면 차돌박이부터 양·곱창·대창·막창까지 직원분이 처음부터 끝까지 알맞은 굽기로 구워 준다. 굽는 걸 신경 안 써도 된다는 게 이 집 제일 큰 장점.</p>
           <p>마늘 양념 덕분에 누린내가 거의 잡혀 있다. 빨리 익는 차돌박이로 입맛을 돋우고, 노릇하게 익은 특양이랑 곱이 꽉 찬 곱창을 특제 소스·상추겉절이에 곁들이면 저녁 한 끼로도 술안주로도 충분하다. 배춧국도 잘 어울리고.</p>
           <p>아쉬운 건 가격과 주차. 양곱창모듬이 70,000원, 특양 80,000원이라 소량 추가가 부담스럽다. 별도 주차장이 없어 인근 공영·유료주차장을 써야 하고, 저녁 피크엔 웨이팅·기름 냄새·단체석 부족이 있을 수 있다. 이모님 응대가 무뚝뚝하게 느껴질 때가 있는 것도 각오하자. 일요일은 쉰다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 3.9 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.2</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -2638,23 +2649,23 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.3</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.6</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-11-20-guksiteumeong.html">국시트멍 제주고기국수 본점 — 담백한 뽀얀 국물, 호불호는 고기 두께</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.3 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">평일 9시에 여는 노형동 국시트멍. 담백한 뽀얀 고기국수에 서비스 공기밥까지 나와 만 원 한 장이면 든든하다. 얇게 썰린 수육과 가벼운 스타일은 취향이 갈릴 수 있다.</p>
         <div class="post-text">
           <p>평일 아침 일찍 노형에서 볼일 있어 나갔다가, 9시에 문을 여는 <strong>국시트멍</strong>을 찾았다. 제주제일고 근처 진군길의 깔끔한 가게다. 뽀얀 고기국수 한 그릇에 파·당근채·유부·얇은 수육이 정갈하게 올라온다. 국물이 생각보다 기름지지 않고 담백해서 끝까지 부담 없이 넘어갔다.</p>
           <p>테이블 위 김가루·고춧가루를 넣거나 다진고추·마라소스를 요청해 취향껏 바꿔 먹을 수 있다. 서비스 공기밥까지 말아 먹으면 만 원 한 장이면 꽤 든든함. 다만 두툼한 수육이 올라간 묵직한 고기국수를 생각하고 가면 고기 두께나 유부 조합이 가볍게 느껴질 수 있다. 점심 피크엔 웨이팅이 있고, 원노형 푸른 제3공영주차장은 30분만 무료라 그것도 살짝 아쉽다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.3 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -2727,23 +2738,23 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.5</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-11-11-gaengine.html">갱이네보말칼국수 — 보말이 씹히는 시원한 스타일, 응대가 무뚝뚝해도 한 그릇은 좋다</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 3.9 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.4</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.0</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">보말을 갈지 않고 시원하게 낸 이도이동 갱이네보말칼국수. 보말 알갱이가 뽀득하게 씹히고 보말죽·항아리 김치도 좋다. 응대가 무뚝뚝하고 영업시간이 짧은 건 감수해야 한다.</p>
         <div class="post-text">
           <p>평일 점심, 이도이동에 일이 있어 들른 김에 <strong>갱이네보말칼국수</strong>로 갔다. 조용한 골목 안에 있고 점심시간에만 짧게 여는 집이다. 신제주보말칼국수가 보말을 곱게 갈아 국물이 묵직한 스타일이면, 여기는 국물이 비교적 연하고 맑은 미역국처럼 시원하다. 대신 보말 알갱이가 곳곳에서 뽀득하게 씹힌다.</p>
           <p>칼국수를 시키면 입가심용 보말죽이 조금 나오고, 항아리에서 덜어 먹는 김치와 쫄깃한 면발도 잘 어울린다. 솔직히 사장님 응대는 무뚝뚝하고 단호한 편이라 호불호가 갈린다. 매장도 아담해서 점심엔 웨이팅과 주차 불편이 따름. 그래도 한 그릇 비우고 나면 ‘맛 때문에 한 번 더 오겠다’는 생각이 드는 집이다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 3.9 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.4</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.0</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -2815,6 +2826,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.4</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.6</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-11-03-cheongchosu.html">애월 청초수물회 제주점 — 바다 보며 먹는 해전물회, 뷰와 주차는 좋고 가격·대기는 변수</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.4 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">11월 초 한담해안산책로 걷다가 들른 애월 청초수물회 제주점. 해삼·전복·성게알이 소복한 해전물회는 진하고 깊다. 바다뷰와 주차는 좋지만 2만 원대 가격과 점심 대기는 참고해야 한다.</p>
         <div class="post-text">
           <p>11월 초 주말, 아내랑 애월 한담해안산책로 걷다가 점심으로 물회 먹으러 <strong>청초수물회 제주점</strong>에 들어갔다. 곽지해수욕장이랑 한담해안산책로 사이, 한담공원에서 걸어서 5분 거리다. 통창 너머로 애월 바다가 펼쳐져 있어서 앉자마자 기분이 좋아졌다.</p>
@@ -2822,19 +2846,6 @@
           <p>가격은 물회 19,000원, 한치물회 20,000원, 해전물회 27,000원(2인분 48,000원), 전복물회 27,000원. 전복수제비·전복죽(각 16,000원), 성게알비빔밥(22,000원), 오징어순대튀김(17,000원) 같은 따뜻한 메뉴도 있어서 가족이 와도 고르기 좋다. 주차는 매장 앞이 약 12대, 조금 떨어진 제2주차장까지 있어 해안도로 식당 치고는 편하다.</p>
           <p>아쉬운 건 가격과 양. 여럿이 나눠 먹으면 1인당 2만~3만 원대 부담이 있고, 양이 아주 많은 편은 아니라 어른은 밥·소면까지 곁들여야 배가 찬다. 주말 점심과 여름 성수기엔 대기가 생기고 홀이 북적임. 라스트오더가 19:50이라 저녁은 서둘러야 한다. 제2주차장은 도보 2분 30초 거리라 걸기 싫으면 앞 주차장 12자리를 먼저 노려야 함. 양념이 살짝 매콤해서 맵찔이는 밥이나 물을 곁들여야 한다.</p>
           <p>애월 바다 보며 진한 물회 한 그릇. 가격과 대기만 챙기면 가족 식사로도 괜찮다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.4 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -2888,23 +2899,23 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.4</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.7</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-10-30-sinjeju-bomal.html">신제주보말칼국수 제주본점 — 보말을 갈아 진하게 끓인 고소한 국물이 인상적</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.4 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.7</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">아침 8시에 여는 연동 신제주보말칼국수 제주본점. 보말을 곱게 갈아 묵직하고 고소한 국물이 일품이다. 갱이네와 달리 부드러운 스타일이라 강한 바다향을 찾으면 밋밋할 수 있다.</p>
         <div class="post-text">
           <p>아침 8시에 문을 여는 집이라 이른 약속 있는 날 아침 겸으로 들르기 좋다. 연동 골목 <strong>신제주보말칼국수 제주본점</strong>. 보말을 아낌없이 갈아 넣고 걸쭉하고 고소하게 끓인 국물이 대표 메뉴다. 얼마 전 이도이동 갱이네를 다녀왔는데, 그쪽은 국물이 연하고 보말 알갱이가 씹히는 스타일이고 여기는 훨씬 진하고 묵직함.</p>
           <p>미역과 파래를 갈아 직접 뽑은 면은 쫄깃하고, 매콤한 겉절이랑 양파절임·멸치볶음도 깔끔하다. 캐치테이블로 줄을 서고 옆 공영주차장이 30분 무료라 접근성도 괜찮음. 다만 강한 바다향을 기대하면 부드러운 미역국·전복죽에 가까운 풍미라 호불호가 갈릴 수 있다. 1인 1메뉴 필수이고 오후 3시에 닫는다(라스트오더 14:30). 흑돼지 손만두 같은 사이드는 칼국수만큼 눈에 띄지 않았다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.4 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.7</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -2954,6 +2965,19 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.1</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.2</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-10-22-moonheeyoung.html">문희영해물아구찜 노형점 — 콩나물보다 아귀살 가득, 통새우 5마리 올려 포장해 먹은 해물아구찜</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.1 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">딸이 아구찜 먹고 싶다고 해서 퇴근길에 포장해 온 문희영해물아구찜 노형점. 순살많이에 통새우 5마리를 더하니 아귀살이 넉넉하고 새우도 탱탱했다. 포장이라 튀김 바삭함이 떨어지고 매장 앞 주차는 3대뿐이다.</p>
         <div class="post-text">
           <p>딸이 아구찜을 먹고 싶다고 해서 퇴근길에 노형동 월랑로4길 <strong>문희영해물아구찜 노형점</strong>에 들러 포장했다. 천마빌딩 1층이라 찾기 쉽다. 1인 메뉴인 순살많이에 통새우 5마리 추가를 넣었는데, 뚜껑을 열자 붉고 윤기 도는 양념에 콩나물과 아귀살이 가득하고 위로 통새우 다섯 마리가 올라와 있었다. 종이 용기에 담겨 와서 그릇째 식탁에 놓고 먹기 편했다.</p>
@@ -2961,19 +2985,6 @@
           <p>새우 5마리 추가는 잘한 선택이었다. 양념에 버무려진 통새우는 살이 탱탱하고 머리 쪽 양념을 빨아먹는 재미가 있다. 아귀찜만 시키면 심심할 수 있는데 새우가 들어가니 한 그릇이 훨씬 풍성해짐.</p>
           <p>포장의 한계도 있다. 양념이 식으면 겉이 살짝 굳고, 튀김이나 전복버터구이 같은 곁들임은 매장에서 바로 먹는 것보다 바삭함이 떨어진다. 가격은 아구찜 소 35,000원·중 45,000원·대 55,000원, 해물아구찜 중 55,000원·대 65,000원. 둘이 든든하게 먹기엔 괜찮지만 혼자 가볍게 먹기엔 나가는 편. 매장 앞 주차는 3대뿐이고 매주 수요일은 쉰다.</p>
           <p>다음에는 매장에서 해물아구찜 중에 미더덕·낙지·갑오징어까지 넣고 볶음밥(3,000원)으로 마무리하고 싶다. 매장 주문에는 전복버터구이·동치미·튀김이 기본으로 나온다니 그 맛도 궁금하고.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.1 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -3081,24 +3092,24 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.3</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.6</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-10-12-gosari.html">김재훈고사리육개장 — 걸쭉하고 속 편한 제주식 해장국, 이른 아침에 가기 좋다</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.3 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">토요일에 갔다가 헛걸음한 뒤 일요일 아침에 다시 간 이도이동 김재훈고사리육개장. 메밀가루로 걸쭉하게 끓인 국물이 속을 편하게 해 준다. 넓고 깔끔한 매장, 무료주차, 토요일 휴무·3시 마감은 미리 확인하자.</p>
         <div class="post-text">
           <p>지난주 토요일 아침 해장하러 갔다가 문 닫혀 있어서 헛걸음했다. 알고 보니 매주 토요일이 휴무. 다음 날인 일요일 아침에 다시 갔다. 이도이동 주택가 안 <strong>김재훈고사리육개장</strong>, 오전 8시부터 연다.</p>
           <p>메밀가루랑 잘게 푼 고사리·고기를 오래 끓인 걸쭉한 국물이 첫입부터 부드럽고 속이 편하다. 오징어젓갈·콩나물무침·김치 곁들이면 밥 한 공기 금방 비워짐. 그날은 운 좋게 바로 들어갔는데, 점심 피크엔 대기가 길어질 때도 있어서 미리 캐치테이블로 줄을 걸어 두는 게 낫다. 매장은 넓고 깔끔하고, 셀프바에 태블릿 주문까지 있어서 편하다.</p>
           <p>아쉬운 점은 걸쭉한 질감이 무겁게 느껴지는 날이 있고 간이 살짝 세다는 것. 몸국 등 일부 메뉴는 취향이 갈린다. 매장 앞 무료주차장은 약 8대라 피크엔 금방 차고, 오후 3시 마감(재료 소진 시 조기 마감)에 토요일 휴무라 시간 맞춰 가야 한다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.3 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -3172,23 +3183,23 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.0</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.5</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-10-03-ollae.html">올래국수 본점 — 두툼한 고기와 맑고 진한 사골 국물, 웨이팅·주차는 각오</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.0 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★☆☆<span class="rating-num">2.9</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">1998년부터 고기국수 한 가지만 파는 연동 올래국수 본점. 맑고 진한 사골 국물에 두툼한 수육이 푸짐하다. 점심엔 수기 명부 대기가 길고, 전용 주차장이 없어 인근 유료주차장(1,000원 공제)을 써야 한다.</p>
         <div class="post-text">
           <p>1998년부터 고기국수 한 가지만 파는 연동 골목 <strong>올래국수 본점</strong>. 아침 8시에 열어서 공항 가는 길에 들르기 좋다. 국물은 뽀얗게 걸쭉한 스타일이 아니라, 고기를 따로 삶아 올려 기름기를 뺀 맑고 진한 곰탕 같은 사골 국물이다. 두툼한 수육이 마지막 한 젓가락까지 넉넉하게 들어 있다.</p>
           <p>직접 담근 김치에 청양고추·쌈장 곁들이면 국물이 더 깔끔하게 넘어간다. 단일 메뉴라 회전이 빠른데도 점심엔 수기 명부 대기가 길어지고 실내는 조금 정신없다. 전용 주차장이 없어 인근 유료주차장을 써야 하는데 계산할 때 1,000원을 공제해 준다. 일요일은 쉰다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.0 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★☆☆<span class="rating-num">2.9</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -3239,24 +3250,24 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.4</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-09-26-barojokbal.html">바로족발보쌈 (노형동) — 잡내 없는 쫀득한 족발, 순두부찌개는 서비스</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.2 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">하루 6번 삶는 제주산 생족을 쓰는 노형동 바로족발보쌈. 잡내 없는 쫀득한 족발에 칼칼한 순두부찌개가 기본으로 나온다. 저녁 웨이팅과 시끌벅적한 분위기, 불족발 식감은 아쉽다.</p>
         <div class="post-text">
           <p>저녁 메뉴를 놓고 고민하다 결국 족발로 정했다. 노형동 제일고 맞은편 <strong>바로족발보쌈</strong>은 저녁 시간이면 본관·별관이 늘 붐빈다. 하루 6번 나눠 삶는 제주산 생족이라 잡내가 거의 없고 껍질은 쫀득하면서 살코기는 촉촉하다. 메인을 시키면 칼칼한 순두부찌개가 기본으로 나와 느끼함을 잡아 준다.</p>
           <p>이날은 가래떡이 큼직하게 올라간 족발·불족발 반반(중 42,000원)으로 먹었다. 개인적으로는 매운 불족발보다 기본 족발의 부드러움이 낫다. 불족발은 고기가 조금 뻣뻣하게 느껴질 때가 있다. 막국수(소 7,000원)랑 주먹밥(3,000원) 곁들이면 든든하고.</p>
           <p>저녁 피크엔 웨이팅이 있고 매장이 시끌벅적하다. 별관 앞 자리는 몇 대 안 돼서 근처 공영주차장을 쓰면 된다. 넓은 공영주차장이 두 곳이나 있어 자리 찾기는 어렵지 않았다. 포장·배달·단체석이 다 돼서 집에서 먹거나 모임으로 쓰기엔 편하다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.2 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -3328,23 +3339,23 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.0</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-09-16-kkosin.html">꼬신김밥 노형점 — 직접 담근 무절임과 오이·유부, 담백하게 먹는 한 줄</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 3.9 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">딸 학교 보내고 들른 노형동 꼬신김밥. 직접 담근 무절임과 유부·오이·당근을 넣어 주문 즉시 말아 주는 깔끔하고 담백한 김밥이다. 꼬신김밥 3,500원, 셀프라면·국물떡볶이와 곁들이기 좋다.</p>
         <div class="post-text">
           <p>딸 학교 보내고 출근하기 전, 아침 시간이 조금 비어서 노형동 골목 <strong>꼬신김밥 노형점</strong>에 들렀다. 일반 단무지 대신 직접 담근 무절임과 유부, 오이, 당근, 달걀을 넣고 주문 즉시 말아 준다. 밥 간이 세지 않아 담백한 맛이 먼저 올라온다.</p>
           <p>국물떡볶이(5,500원)나 셀프라면(3,500원)과 곁들이면 균형이 잘 맞음. 반대로 햄·맛살 듬뿍 진한 분식 김밥이나 새콤한 단무지 맛을 기대하면 심심하게 느껴질 수 있다. 오이랑 초대리한 밥 조합도 호불호가 갈림. 포장 위주라 국물이나 반찬은 따로 안 나오고 전용 주차장도 없다. 일요일은 쉬고 화·금요일은 9시부터 3시까지다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 3.9 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -3428,23 +3439,23 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.0</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-09-05-sunflower.html">노랑해바라기김밥 — 새벽 5시에 여는 평화로 초입 김밥과 따뜻한 어묵</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 3.9 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">새벽 5시에 여는 평화로 초입 노랑해바라기김밥. 유부 튀김이 들어간 고소한 김밥에 700원 따뜻한 어묵, 무료 주차까지 좋다. 다만 매운 어묵 한줄은 꽤 맵고, 늦게 가면 조기 소진될 수 있다.</p>
         <div class="post-text">
           <p>공항이나 서귀포로 넘어가는 평화로 초입에 있는 <strong>노랑해바라기김밥</strong>. 새벽 5시에 문을 연다. 이른 아침 공항 갈 일 있는 날 아침 겸 들르기 딱 좋다. 김밥은 기본 정성 한줄(3,500원)부터 제주 톳·유부·키토 한줄(각 4,500원)까지 구성이 알차다. 700원짜리 따뜻한 어묵도 꼭 곁들여야 한다. 국물이 얼큰해서 해장에 좋다.</p>
           <p>튀긴 유부가 들어가 은근히 고소하고, 무료 주차가 되는 게 큰 장점. 다만 매운 어묵 한줄(4,000원)은 생각보다 꽤 맵다. 매운 걸 잘 못 먹으면 주의해야 한다. 매장이 아담해서 피크엔 포장이 편하고, 오후 늦게 가면 재료가 소진돼 원하는 김밥이 없을 수 있음. 수요일은 쉰다. 시간대에 따라 응대가 무뚝뚝하게 느껴질 때가 있다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 3.9 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -3550,24 +3561,24 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.2</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-08-22-hallagalbi.html">함덕 한라갈비 본점 — 600g·1kg 가성비 갈비와 넓은 주차장, 골목 위치는 체크</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.2 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">8월 함덕 물놀이 뒤 들른 한라갈비 함덕본점. 제주 생갈비 600g 36,000원, 48숙성 양념갈비 1kg 35,000원에 전용 주차장이 20대 넘는다. 다만 주유소 옆 골목 안쪽이라 초행길엔 간판을 잘 봐야 한다.</p>
         <div class="post-text">
           <p>8월, 딸 방학 때 함덕해수욕장에서 물놀이하고 나서 저녁으로 들른 <strong>한라갈비 함덕본점</strong>이다. 2026년 3월에 문을 연 신생 매장인데 건물 안팎으로 전용 주차장이 20대 넘게 있어서 차로 가기 편했다.</p>
           <p>제주 생갈비(600g) 36,000원, 48숙성 양념갈비(1kg) 35,000원으로 둘 다 3만 원대 중반. 함덕 기준으로 양 대비 가격이 괜찮다. 고사리가 들어간 흑돼지 김치찌개(8,000원)랑 명태 비빔 회냉면(8,000원) 같은 사이드도 잘 어울림. 룸·단체석·셀프바·유아의자까지 있어 가족 외식에 무난하다.</p>
           <p>다만 해변 바로 앞 메인 거리가 아니라 라마다·스위트캐슬 호텔 사이 GS칼텍스 주유소 골목 안쪽이라 처음 가면 헷갈린다. 오래된 노포 감성보다 깔끔한 대형 식당 분위기이고, 성수기·주말 저녁엔 꽤 붐빈다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.2 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -3617,24 +3628,24 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.0</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.2</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-08-15-seomun.html">제주 서문수산 — 서문시장 속 예약제 숙성회 오마카세</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.0 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">서문공설시장 안쪽 제주서문수산은 전화 예약제 숙성회 오마카세. 숙성회를 그대로 먹거나 샤리에 올려 셀프 초밥으로 즐길 수 있다. 빠른 코스 진행과 예약금 선입금, 헷갈리는 시장 입구는 알아 두자.</p>
         <div class="post-text">
           <p>아내랑 둘이 조용히 저녁 한 끼 하자고 미리 전화로 예약한 곳이다. 서문공설시장 안쪽 서문로4길, <strong>제주서문수산</strong>. 테이블이 대여섯 개 남짓한 아담한 공간에서 제철 숙성회와 해산물 코스를 낸다. 1부 17:00, 2부 19:00 예약제로 돌아간다. 인원이 늘수록 1인당 단가가 내려가서 모임으로 와도 부담이 덜하다.</p>
           <p>좋았던 건 부드럽고 쫄깃한 숙성회를 그대로 먹거나, 따로 나오는 샤리에 올려 셀프 초밥으로 즐길 수 있다는 점. 딱새우장이랑 보말죽, 꽃게볶음우동, 볶음밥에 맑은 국물까지 이어져 배가 든든하게 찬다.</p>
           <p>아쉬운 건 속도와 동선이다. 자리에 앉자마자 코스가 꽤 빠르게 나온다. 술 한 잔 곁들여 천천히 먹고 싶으면 조금 분주할 수 있음. 요리 비중이 커서 회 양만 기대하면 아담하게 느껴지고, 시장 안 입구가 처음엔 헷갈리며 전화 예약금 선입금이 필요하다. 주차는 서문공설시장 지하·인근 공영주차장을 이용한다. 화요일은 쉰다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.0 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -3720,25 +3731,25 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.1</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.3</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-08-04-neulbom.html">제주시 노형동 늘봄흑돼지 — 참숯 흑돼지와 멜젓, 주차는 넓고 숯불은 센 편</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.1 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★★<span class="rating-num">4.8</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">8월 초 공항 쪽 일 끝나고 들른 노형동 늘봄흑돼지. 참숯에 구운 흑돼지와 멜젓, 껍데기까지 맛있다. 1인분 22,000~26,000원과 센 숯불 화력, 붐비는 홀, 셀프 구이 방식은 미리 알고 가자.</p>
         <div class="post-text">
           <p>8월 초 저녁, 공항 쪽에 볼일이 끝나고 그대로 노형동으로 넘어가 저녁을 먹었다. 한라대학로 큰길가의 <strong>늘봄흑돼지</strong>. 한라대입구 사거리에서 한라대 쪽으로 조금 들어가면 나오는 2층 단독 건물이라 밤에는 간판 불빛이 멀리서도 보인다. 건물 앞뒤로 주차장이 넓어 차로 가기 편하다.</p>
           <p>앉자마자 참숯을 담은 화로에 석쇠가 올라오고, 칼집이 촘촘히 들어간 흑돼지 생고기랑 새송이버섯이 나온다. 숯불 화력이 세서 고기는 금방 익는다. 한눈을 팔면 가장자리가 금세 타니 뒤집는 타이밍을 놓치면 안 됨. 껍데기(5,000원)를 석쇠 가장자리에 올려 노릇하게 구워 먹으면 쫀득한 식감이 별미다. 고기는 멜젓에 찍어 양파절임·파절이랑 함께 먹으면 느끼함이 확 잡힌다. 기본 반찬으로 나오는 양념게장이랑 연두부, 열무김치도 밥을 부른다.</p>
           <p>가격은 삼겹살·목살·항정살·가브리살·갈매기살·양념구이 각 22,000원, 생갈비 26,000원. 1인분이 2만 원대다. 늘봄정식(15,000원)이랑 두부된장찌개(8,000원), 김치뚝배기(9,000원), 냉면(8,000원), 돌솥밥(3,000원) 같은 곁들임이 알차다. 점심엔 흑돼지 100g에 돌솥밥·된장찌개·비빔밥 채소가 나오는 늘봄정식(15,000원)도 있다.</p>
           <p>아쉬운 점은 가격과 소음. 네 식구가 고기만 배부르게 먹으면 8만~10만 원대라 가볍지 않다. 매장이 크고 손님이 많아 저녁·주말 피크엔 대기가 생기고 홀이 북적이며 구이 연기가 퍼짐. 직원이 다 구워 주지 않고 직접 구워야 해서 굽는 데 익숙하지 않으면 푸석해지기 쉽다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.1 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★★<span class="rating-num">4.8</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -3792,25 +3803,25 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.0</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.0</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-07-18-haenyeochon.html">구좌 해녀촌 — 바다 보며 먹는 매콤새콤 회국수, 오션뷰와 넓은 주차가 좋다</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.0 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">7월 중순 구좌 드라이브하다 들른 동복리 해녀촌. 해녀회가 운영하는 집이라 회가 신선하고, 회국수 13,000원에 굵은 면과 매콤새콤 양념, 회와 채소가 어우러진다. 점심 웨이팅과 북적이는 홀은 참고하자.</p>
         <div class="post-text">
           <p>7월 중순, 구좌 쪽으로 드라이브 삼아 나갔다가 점심으로 들른 동복리 해녀촌이다. 바다가 바로 앞에 보이는 자리. 동복리 해녀회에서 직접 운영하는 집이라 해녀들이 잡은 횟감을 계절에 따라 회국수로 낸다. 매장 앞에 넓은 무료 주차장이 있어 차로 가기 편하다.</p>
           <p>회국수(13,000원)는 커다란 접시에 굵은 중면을 깔고 새콤매콤한 양념장을 듬뿍 끼얹은 뒤 회랑 상추·채소를 넉넉하게 올려 낸다. 면은 쫄면처럼 쫄깃하고 양념은 자극적이기보다 감칠맛이 살아 있다. 회는 쫀득하고 비린 맛 없음. 아삭한 채소랑 비벼 먹으니 한여름에도 입맛이 살아났다.</p>
           <p>국수가 12,000~15,000원이라 부담이 적다. 성게국수(15,000원), 소라국수(13,000원), 전복국수(12,000원), 모듬물회(18,000원), 회덮밥(14,000원), 고등어조림(17,000원), 갈치조림(25,000원)까지 곁들일 메뉴도 많고. 오전 9시에 열어 저녁 7시까지(라스트오더 18:20)라 아침 겸 점심으로도 좋다.</p>
           <p>아쉬운 건 붐비는 점. 점심엔 관광객이랑 가족 단위 손님이 몰려 대기가 생기고 홀도 북적임. 회가 아주 넉넉한 편은 아니라 회를 더 좋아하면 추가 주문이 필요할 수 있다. 양념이 매콤새콤해서 단짠을 싫어하면 호불호가 갈린다. 화요일은 쉰다. 바쁜 시간대엔 응대가 빠르게 지나간다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.0 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -3863,24 +3874,24 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.4</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.8</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-07-12-suksungdo.html">숙성도 제주본점 — 두툼한 숙성 흑돼지와 그릴링, 웨이팅·출차 시간은 체크</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.4 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">7월 육지에서 온 지인과 간 숙성도 제주본점. 960 숙성 뼈등심·뼈목살을 직원이 직접 구워 준다. 대기와 높은 가격대, 주차 후 15분 내 출차 규정은 미리 알고 가야 한다.</p>
         <div class="post-text">
           <p>7월, 육지에서 지인이 놀러 와서 저녁으로 제주 흑돼지를 보여 주려고 <strong>숙성도 제주본점</strong>에 갔다. 블루리본 서베이 2026에도 오른 인기 집이다. 캐치테이블로 미리 줄을 서고 갔는데도 대기는 꽤 길었다.</p>
           <p>대표 메뉴는 960시간 숙성한 뼈등심(350g 39,000원)과 뼈목살(350g 38,000원). 두툼한 두께에 육즙이 살아 있고, 직원이 처음부터 끝까지 알맞게 구워 줘서 굽는 스트레스가 없다. 명란젓·갈치속젓 곁들임이랑 동백 들기름 막국수(10,000원), 갈치속젓볶음밥(8,000원) 조합도 잘 어울림.</p>
           <p>아쉬운 건 가격과 주차. 350g에 38,000~39,000원이라 가성비를 우선하면 부담스럽다. 1층 필로티 주차장은 만차가 잦고, 식사 후 15분 안에 출차하지 않으면 주차요금이 붙는다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.4 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -4017,24 +4028,24 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.6</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-06-28-woojin.html">우진해장국 — 녹진한 고사리육개장의 원조격, 아침엔 줄 설 각오는 해야 한다</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.2 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">전날 술 다음 날 아침 해장하러 간 서사로 우진해장국. 고사리와 돼지고기를 오래 끓인 녹진한 고사리육개장(11,000원)이 간판이다. 아침부터 줄이 길고, 피크엔 주차장 입구가 밀리기도 한다.</p>
         <div class="post-text">
           <p>전날 저녁 술을 조금 마신 다음 날 아침, 해장하러 구도심 서사로의 <strong>우진해장국</strong>으로 갔다. 새벽 6시에 문을 여니 이른 시간에도 손님이 꽤 있다. 간판 메뉴는 고사리육개장(11,000원)이다.</p>
           <p>일반적인 맑은 육개장과 달리 고사리랑 잘게 찢은 돼지고기를 오래 끓여 죽처럼 걸쭉하고 녹진하다. 처음 먹으면 꽤 놀랄 수 있는 식감. 바삭한 녹두빈대떡(17,000원)이랑 몸국(11,000원)도 같이 시켜 먹기 좋다.</p>
           <p>아쉬운 건 대기. 아침·점심 피크엔 줄이 길고 실내가 분주하다. 주차는 바로 앞 병문천 공영주차장을 쓰면 되는데, 최초 30분 무료에 식사하면 추가 지원도 받는다. 자리가 넉넉한 편이지만 식사 시간엔 입구에 차 줄이 생기기도 한다. 걸쭉한 식감이 호불호가 갈린다는 점도 미리 알아 두면 좋다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.2 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>
@@ -4203,24 +4214,24 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.2</span></span>
         </div>
         <h2 class="post-title"><a class="post-title-link" href="posts/2026-05-17-jamae.html">자매국수 — 공항 근처 깔끔한 고기국수·비빔국수, 주차장이 넓어졌다</a></h2>
+        <div class="rating-card">
+          <div class="rating-head">
+            <strong>한눈에 별점</strong>
+            <span class="rating-total">★ 4.2 / 5.0</span>
+          </div>
+          <div class="rating-rows">
+            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
+            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
+            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
+          </div>
+        </div>
         <p class="post-excerpt">5월 공항 마중 가는 길에 들른 자매국수. 담백하고 진한 고기국수와 매콤달콤한 비빔국수, 36개월 이하 아기국수 무료까지. 넓어진 전용 주차장이 좋지만 점심 피크 웨이팅은 감안해야 한다.</p>
         <div class="post-text">
           <p>5월 중순, 공항으로 손님 마중 나간 길에 점심을 먹으려고 <strong>자매국수</strong>에 들렀다. 이호이동으로 이전한 뒤 매장과 주차장이 훨씬 넓어졌다. 공항에서 가까워 제주 일정의 시작이나 마무리에 들르기 좋은 자리다.</p>
           <p>고기국수(10,000원)는 담백하면서도 진한 육수. 비빔국수(10,000원)는 매콤달콤하고, 야들야들한 돔베고기(소 19,000원) 곁들이면 좋다. 36개월 이하 아기국수는 무료라서 아이 데리고 오기 좋다.</p>
           <p>다만 워낙 유명해서 점심 피크엔 대기 공간이 붐빈다. 국물이 정통 노포보다 깔끔하게 다듬어진 대중적인 맛이라 묵직한 로컬 국수를 기대하면 조금 심심할 수 있다.</p>
-          <div class="rating-card">
-            <div class="rating-head">
-              <strong>한눈에 별점</strong>
-              <span class="rating-total">★ 4.2 / 5.0</span>
-            </div>
-            <div class="rating-rows">
-              <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div>
-              <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-              <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-            </div>
-          </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>좋았던 점</h3>

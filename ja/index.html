@@ -471,6 +471,18 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "済州 石垣の家",
+  "alternateName": [
+    "제주 돌담집",
+    "doldamjeju"
+  ],
+  "url": "https://doldamjeju.com/ja/"
+}
+</script>
 <style>
   /*
    * Look: Jeju basalt stone wall & tangerine postcard journal
@@ -1234,6 +1246,8 @@
   .score-badge .sb-taste { color: var(--sea); background: var(--sea-soft); border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
   .score-badge .sb-lbl { font-style: normal; font-size: 10.5px; font-weight: 800; opacity: .92; margin-right: 2px; }
   .score-sep { color: var(--ink-muted); font-weight: 700; }
+  /* 2026-12-29 detail layout (user): the score badge stays on list cards only — hidden in detail */
+  .feed.detail-mode .post-meta .score-badge { display: none; }
   /* MINI_MAP_CSS_START */
   /* Single-pin read-only mini map on food detail (2026-12-29) — never traps page scroll */
   .mini-map-card { margin: 14px 14px 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--surface-soft); }
@@ -1377,6 +1391,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.4</span></span>
         </div>
         <h2 class="post-title">済州・老衡 コヒャン炭火マクチャン 済州本店 — 月曜の夜、下焼きマクチャンをニラだれにたっぷり絡めて</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div></div>
+        </div>
         <p class="post-excerpt">月曜の夜、妻がマクチャン（豚のホルモン）を食べたいと言うので老衡まで出た。下焼きして出てくる豚マクチャンは臭みがなくコリコリで、ニラだれに絡めて食べるとお酒がどんどん進む。ただ週末の夜は待ちが長く席も狭め。マクチャンは外国産で、済州産はオギョプサル・ハンジョンサル・ガブリサルだけ。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">제주 노형 고향숯불막창 제주본점</strong></p>
@@ -1388,10 +1406,6 @@
 <p>メニューを見ると、豚マクチャン15,000ウォンのほかに牛マクチャン22,000ウォン、オギョプサル20,000ウォン、サエンカルビ（生カルビ）25,000ウォン、ハンジョンサル22,000ウォン、ガブリサル22,000ウォン。原産地は豚マクチャン・牛マクチャンがカナダ産・アメリカ産の混合で、済州産はオギョプサル・ハンジョンサル・ガブリサルだけ。マクチャンが好きなら牛マクチャンもよさそうだが、値段が7,000ウォン違うので、次は豚マクチャンにすると思う。</p>
 <p>惜しいのは待ちと席の間隔。週末の夜は外で並ぶほど人が多く、テーブルの間隔が狭いので隣の話し声が全部聞こえる。日曜日は定休で、午後4時にようやく開く。駐車は建物の裏に専用駐車場があるので車で行くと楽だ。老衡五通りから近く、バスで行くのも難しくない。</p>
 <p>老衡でマクチャンを食べるなら、コヒャン炭火マクチャンの方へ行けばいい。二人で豚マクチャン2人前に麺を一つ添えて33,000ウォン。月曜から土曜まで午後4時から真夜中まで営業し、日曜は休み。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -1448,6 +1462,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">雰囲気</i>3.9</span></span>
         </div>
         <h2 class="post-title">スロウマッチャ — WEホテル済州2階の抹茶専門店、庭園ビューの一枚窓の前で抹茶ラテを</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div></div>
+        </div>
         <p class="post-excerpt">火曜の午前、1100路沿いのWEホテル済州2階にある抹茶専門カフェに寄った。一枚窓の外は庭園と森で、抹茶ラテはマイルド・ディープグリーン・スモーキーの3種から選ぶ。スロウマッチャラテ 6,500ウォン、抹茶ユズモンブラン 11,000ウォン、ソフトベイクタルト 4,900ウォン。ホテルの駐車場をそのまま使えて駐車も楽だ。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">슬로우 말차</strong></p>
@@ -1459,10 +1477,6 @@
 <p>惜しいのは値段だ。ラテ 6,500ウォンにモンブラン 11,000ウォンだと、二人でドリンク2杯にデザート1つで2万ウォンを超える。シロップを入れないと甘くないので、甘いほうが好きならシロップを頼むといい。窓から日がよく入り、午後はショーケースの反射が強い。ホテルの中なので入口を見つけるまで少し迷うかもしれない。</p>
 <p>営業時間は毎日 08:30〜18:00、ラストオーダーは17:20。電話は 064-730-1281、064-730-1271。駐車はWEホテルの駐車場を使えばよく、宿泊客でなくても無料だ。朝8時半から開くので、早く動く日に寄るといい。</p>
 <p>西帰浦の1100路を通る用事があれば一度寄ってみてもいい。森を見ながら抹茶を一杯飲みたい日にどうぞ。スロウマッチャラテはスモーキーが香りよく、ユズモンブランはユズの味が強め。ホテルの駐車場をそのまま使えるので車で行きやすい。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -1554,6 +1568,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>3.7</span></span>
         </div>
         <h2 class="post-title">済州 トッケビカルビチム — 鬼怪道路の帰りにカルビタン一杯、カルビチムは次回に</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div></div>
+        </div>
         <p class="post-excerpt">月曜の昼、鬼怪道路（トッケビ道）方面の用事の帰りに老衡のトッケビカルビチムでカルビタンを食べた。澄んだスープに肉もやわらかいが塩味はやや強め、基本のおかずは丁寧でキムチは熟成した辛奇中心。カルビチムは1人前20,000〜26,000ウォンにご飯は別会計なので、実質単価は少し高め。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">제주 도깨비갈비찜</strong></p>
@@ -1563,10 +1581,6 @@
 <p>メニューを見ると主役はやはりカルビチム。牛カルビチム（醤油味・辛口）1人前26,000ウォン、豚カルビチム（辛口・醤油味）1人前20,000ウォン。カルビタン15,000ウォンに肉追加5,000ウォン、キムチチゲ・テンジャンチゲ10,000ウォン、平壌式水冷麺・ビビン冷麺12,000ウォン、餃子7,000〜8,000ウォン。ご飯は別だ。一人ならカルビタンかチゲ、二人以上ならカルビチムに冷麺を添える組み合わせがよさそう。次は牛カルビチムの醤油味を食べたい。</p>
 <p>惜しいのは値段と場所。カルビチムが1人前26,000ウォンでご飯まで別なので、二人で食べると5万ウォンを軽く超える。牛肉はアメリカ産チョイスで、済州産は豚肉だけ。1100路沿いなので、車なしで公共交通で行くのはちょっと難しい。この日は建物の駐車場に車を止めて入ったので楽だった。店内は広く、個室（20人）・団体席（50人）もあるので、家族の集まりや宴会にもよさそうだ。</p>
 <p>鬼怪道路をドライブして昼に一膳なら、カルビタンで十分。余裕があれば牛カルビチムの醤油味まで。営業は毎日午前11時から午後10時まで、カルビチムは醤油味・辛口を選んで注文すればいい。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -1622,6 +1636,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.1</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.5</span></span>
         </div>
         <h2 class="post-title">西帰浦 第一水産フェ屋 — 活サバ刺身の一膳、値段と駐車場は先に押さえる</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.1 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.4</span></span></div></div>
+        </div>
         <p class="post-excerpt">日曜の夜、西帰浦オルレ市場近くの第一水産フェ屋で活サバ刺身を食べた。生臭みがなく脂ののった刺身に、おかずの数もたっぷり。ただし6万〜12万ウォンの値段、夜の待ち、5時以降しか使えない駐車場は知ってから行きたい。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">서귀포 제일수산횟집</strong></p>
@@ -1630,10 +1648,6 @@
 <p>値段は小60,000ウォン、中70,000ウォン、大90,000ウォン、特大120,000ウォン。中からはピリ辛のサバ煮付けが付き、特大にはサバ焼きまで付く。二人でお腹いっぱい食べるなら中（70,000ウォン）が現実的な出発点で、小には煮付けが付かない。</p>
 <p>惜しい点がいくつか。まず値段。小に煮付けがないので、刺身だけなら6万ウォンは軽くない。駐車もそうだ。すぐ隣の中央公営駐車場が使えるのは午後5時以降と土曜・祝日なので、平日の早い夕方に行くと路地の状況を見るしかない。夕方には地元客ですぐ席が埋まるのも知っておきたい。火曜は休みで4時開店なので、昼は食べられない。</p>
 <p>西帰浦で活サバ刺身をちゃんと食べたいならここだ。中から、駐車は5時以降。これだけ覚えておけばいい。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.1 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.4</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -1704,6 +1718,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.3</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">雰囲気</i>4.5</span></span>
         </div>
         <h2 class="post-title">済州カフェ スルルク — 江汀海岸道路の突き当たり、ピンクアインシュペナーと2階の一枚窓の海</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.3 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div></div>
+        </div>
         <p class="post-excerpt">日曜の午後、西帰浦・江汀の海岸道路がちょうど終わる場所まで下った。道の突き当たりにポツンとカフェがある。2階の窓の外はすぐ波で、客も多くなく静かだった。ピンクアインシュペナー 7,500ウォン、スコーン 4,000ウォン。10歳以下は入店不可、1人1注文、月曜定休。冬の風は冷たかったが、そのぶん席はゆったりしていた。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">제주카페 스르륵</strong></p>
@@ -1715,10 +1733,6 @@
 <p>惜しい点もある。まず10歳以下は入店できないので小さな子ども連れは難しい。1人1注文が必須で、ドリンクが6,500〜8,500ウォン台なので値ごろとは言えない。2階の階段が急でトイレまでの動線も長く、ご年配の方や膝が悪い人にはきついかもしれない。海の前なので風の強い日があり、月曜は定休日だ。</p>
 <p>営業時間は火曜から日曜の11時から21時まで、ラストオーダーは20時20分。月曜が祝日なら通常営業する。駐車は店の前の道路わきに無料で停められ、空いていなければすぐ隣のオルレ7コース方面へ入って歩いてくればいい。21時までやっているので、冬の日の入りに夕焼けを見に行くのもいい。</p>
 <p>冬の海岸道路ドライブの途中で少し止まるのにちょうどいい店だ。静かに海を見て長く座っていたい日にどうぞ。ピンクアインシュペナーはクリームが甘すぎずコーヒーが濃いほう、スコーンは温かい。月曜は閉まるので空振りに注意。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.3 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -1792,6 +1806,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.3</span></span>
         </div>
         <h2 class="post-title">西帰浦 ミセス・ドゥドリー ステーキハウス — 良い点も惜しい点も、そのまま</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.4</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div></div>
+        </div>
         <p class="post-excerpt">金曜の夜、家族で洋食を食べようとテイクアウトしてきた西帰浦のミセス・ドゥドリー。肉はやわらかく店も広い。ヒレ39,000ウォン、2人セット6万〜10万ウォン台なので気軽に通うには負担。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">서귀포 미세스더들리 스테이크하우스</strong></p>
@@ -1799,10 +1817,6 @@
 <p>肉はよかった。ファンチル熟成のヒレステーキはパサつかずやわらかく、バーベキュー・ポクリブも味付けが過剰に刺激的ではなく、肉がよく骨から外れた。赤ウチワエビのクリームパスタや青みかんシロップのポクリブのように、済州の素材を洋食に溶け込ませたメニューも目を引いた。</p>
 <p>値段はヒレシングル（180g）39,000ウォン、ポクリブ39,900ウォン、2人セット6万〜10万ウォン台。軽く寄るには少し負担だ。肉本来の味はすっきりしてよかったが、テイクアウトなのでポテトフライのサクサク感とクリームパスタの温かさ・濃さは店で食べるより明らかに落ちた。メニューも多く、最初に選ぶときは少し面倒だ。</p>
 <p>それでも1・2階で広く、子ども用の椅子もあるので家族の外食の席としては楽だ。ワインの持ち込みは1本無料。次はワインを1本持って店で食べてみたい。毎日のコスパ飯というより、記念日や家族の夕食に向いた店。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.4</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -1871,6 +1885,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.3</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.5</span></span>
         </div>
         <h2 class="post-title">翰京 パンポクテグジプ 済州ヒョプチェパンポ店 — 海を見ながら食べる黒豚、クテグジプの支店の中でここが一番いい</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.3 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div></div>
+        </div>
         <p class="post-excerpt">板浦浦口の海が窓の外に見える黒豚の店。黒豚ハーフ＆ハーフセット500g 59,000ウォンにエビ・ソーセージ・ワラビ・キムチチゲ・メルジョッまで付いてセットが充実し、下焼きした肉は店の人が網にのせてくれる。ただ黒豚セットは5万〜8万ウォン台で軽くはなく、火曜は休み、いまは年末休業の案内が出ているので訪問前の確認が先。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">한경 판포그때그집 제주협재판포점</strong></p>
@@ -1882,10 +1900,6 @@
 <p>メニューは黒豚オギョプサル250g 27,500ウォン、白豚オギョプサル250g 22,500ウォンで、1人前だけ注文して持ち帰りもできる。昼は「済州1位キムチチゲ」食べ放題が10,000ウォン。午後3時まで、1人1注文で目玉焼き・餅・ラーメン・ご飯まで食べ放題だという。セット750gは黒豚88,000ウォン、白豚75,000ウォン、500gの白豚は51,000ウォン。</p>
 <p>惜しいのは値段と休み。黒豚セットは500gで59,000ウォン、750gで88,000ウォンなので、二人で飲み食いすると7万〜8万ウォンはかかる。軽く食べるには負担な値段だ。週末の夜や繁忙期は予約して行くのがいい。火曜は休み。店の案内では12月29日から1月4日まで休業と書いてあるので、年末に行くなら先に電話して確認したほうがいい。駐車は店の前で無料、バレーパーキングも無料だ。</p>
 <p>板浦浦口の海を見ながら黒豚を食べたくなったらここ。500gのハーフ＆ハーフセットにキムチチゲまで付いて、二人にちょうどいい。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.3 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -1941,6 +1955,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.4</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">雰囲気</i>4.8</span></span>
         </div>
         <h2 class="post-title">ヘム — 咸徳の石倉カフェ、30分ごとに霧が立ち込める長いテーブルの前でロングブラックを一杯</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.4 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★★<span class="rating-num">4.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div></div>
+        </div>
         <p class="post-excerpt">木曜の昼過ぎ、風を避けて咸徳の路地にある石倉をそのまま改装したカフェに入った。中に入ると長いタイルのテーブルの真ん中に波の映像が流れ、毎時0分と30分に床から白い霧が立ち込める。ロングブラック 6,000ウォン、バスクチーズケーキ 6,000ウォン。庭には車が3台ほど、火曜は休みなので確認してから行きたい。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">해무</strong></p>
@@ -1951,10 +1969,6 @@
 <p>惜しいのは駐車と席数だ。庭には車が3台ほどしか入らず、その日も空きがなくて建物の向かいの路肩に石垣に寄せて停めた。店内は広くないので、人が多いと長居はしにくい。霧は30分に一度なので、その間はただの静かなカフェだ。冬は18時に閉まるので夜遅くは行けない。</p>
 <p>火曜が休みと聞いているが、季節や事情で休みが変わることもあるので、行く前に電話かインスタグラムで確認するのが安全だ。電話は 0507-1426-2067。犬は外の席のみ可能で、外にもテーブルが少しある。</p>
 <p>咸徳で海以外の景色を見たいときにどうぞ。霧の時間に合わせて行けば写真もよく撮れる。ロングブラック 6,000ウォン、バスクチーズケーキ 6,000ウォン。庭の駐車は3台、残りは向かいの路肩に停める。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.4 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★★<span class="rating-num">4.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2010,6 +2024,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★3.8</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.5</span></span>
         </div>
         <h2 class="post-title">西帰浦 オヌンジョンキムバプ — 中に揚げ油揚げが入った一本、電話で予約して持ち帰った</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.8 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.4</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★☆☆☆<span class="rating-num">2.4</span></span></div></div>
+        </div>
         <p class="post-excerpt">西帰浦オルレ市場近くのオヌンジョンキムバプ。ご飯の間に挟まった揚げ油揚げがサクサク香ばしく、ご飯の味付けも濃くないので手が止まらない。オヌンジョンキムバプ 4,500ウォン、チーズ・エゴマの葉 5,500ウォン、ツナ・トッカルビ 6,000ウォン。ただしテイクアウトのみ、2本から予約、駐車するところがないのは先に知っておきたい。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">서귀포 오는정김밥</strong></p>
@@ -2021,10 +2039,6 @@
 <p>残念なところがいくつか。まず電話がなかなか繋がらない。開店時間に合わせてかけても通話中が長く、しばらく回し続けなければならない。テイクアウトのみで座ってすぐ食べられないのもそうだし、駐車場がまったくない。店の前は11時から1時半まで少し停められ、それ以外は10分ほどだけだというので、私たちは少し離れた公営駐車場に車を置いて歩いて来た。日曜は休みで、1時から2時半までブレイクタイムがある。</p>
 <p>切ったキムバプはすぐ隣のカフェでラーメンと一緒に食べられると書いてあるので、妻と私はラーメンを一杯茹でて分けて食べた。オルレ市場で刺身を買ってきてキムバプと合わせる人もいる。西帰浦の旧市街を歩きながら軽食にも食事にもちょうどいい。</p>
 <p>西帰浦に来たついでにオヌンジョンキムバプを食べてみるなら、前日にまず電話を入れて動線を組むのがいい。2本から、駐車は公営駐車場、日曜は休み。この三つだけ覚えていれば無駄足にはならない。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.8 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.4</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★☆☆☆<span class="rating-num">2.4</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2082,6 +2096,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.3</span></span>
         </div>
         <h2 class="post-title">済州 老衡 オルクンシウォン 生肉キムチチゲ 老衡店 — 火曜の昼、7,900ウォンの鍋キムチチゲ、水もおかずもセルフのコスパ店</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div></div>
+        </div>
         <p class="post-excerpt">火曜の昼、老衡で用事を済ませて入ったキムチチゲの店。鍋ごと火にかけて出てくる生肉キムチチゲは、辛くてすっきりしたスープ寄りで、餅と豚肉がたっぷり。7,900ウォン、ご飯1,000ウォン、水と追加のおかずはセルフ。接待向けの高級店ではなく、コスパよく一食食べる町の店。看板の「24시」は覆われていて、扉には朝9時から夜11時20分までと書いてある。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">제주 노형 얼큰시원 생고기 김치찌개 노형점</strong></p>
@@ -2094,10 +2112,6 @@
 <p>接待に使う高級店ではない。水もおかずもセルフで、テーブルも普通の食堂の感じ。コスパよく手軽に一食食べる町の店だ。夜遅く酒を飲む客で混むと少し騒がしいこともある。逆に朝9時から開いているので、朝の酔い覚ましにもいい。もやしの酔い覚ましスープ 5,900ウォンもある。</p>
 <p>メニューを見ると、手作り豚カツ 9,000ウォン、豚肉の辛味炒め 9,000ウォン、栄養ビビンバ 7,900ウォン、もやし酔い覚ましスープ 5,900ウォン、イカ丸ごと 13,000ウォン、アガンバル（済州風豚足）15,000ウォン、そばチヂミ 9,000ウォン、カルビ餃子 7,000ウォン、蒸し餃子 6,000ウォン。焼酎・ビール 5,000ウォン、マッコリ 3,500ウォン、飲み物 2,000ウォン。すべての料理がお持ち帰り可能で、電話で予約・持ち帰りもできる。次に来たら豚肉の辛味炒めか豚カツを食べてみよう。</p>
 <p>老衡でコスパよくキムチチゲの鍋を食べたいならここ。7,900ウォン、水・おかずはセルフ、店の前は駐車禁止なので横か裏の小さな駐車スペースを探すこと。朝9時に開いて夜11時20分に閉まる。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2155,6 +2169,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>3.9</span></span>
         </div>
         <h2 class="post-title">トンベクククス 西帰浦店 — 月曜の昼、黒豚骨スープのコギククスと辛いトンベクククス</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div></div>
+        </div>
         <p class="post-excerpt">月曜の昼、安德面の上倉里まで下った。石垣の庭のある麺屋で、コギククス 12,000ウォン、トンベクククス 13,000ウォン、ビビムククス 13,000ウォン、トムベコギ 19,000ウォン。黒豚の骨を長く煮たスープは深くてすっきり。向かいの駐車場は広く、テーブルの間隔も広い。ただトイレは屋外で、肉の食感は日によって少し違う。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">동백국수 서귀포점</strong></p>
@@ -2166,10 +2184,6 @@
 <p>惜しいのはトイレが建物の中ではなく外にあること、それから値段が以前より上がったことだ。以前は1万ウォンもしなかったのが、今はコギククス 12,000ウォンだ。昼12時を過ぎると人が増える。材料がなくなると早く閉めることがあり、午後5時までなので夜は食べられない。</p>
 <p>営業時間は毎日 09:00〜17:00、ラストオーダーは16:00。電話は 0507-1402-3614。安德・上倉里のあたりなので、カメリアヒル・ポロロテーマパーク・神話ワールドから車で数分だ。</p>
 <p>西帰浦の西で麺を食べる用事があれば行けばいい。コギククスはすっきり系、トンベクククスは辛い系だ。向かいの駐車場が広いので車で行きやすい。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2224,6 +2238,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.4</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">雰囲気</i>4.7</span></span>
         </div>
         <h2 class="post-title">ピスギエホガ — 旧左・漢東里の海女作業場2階、三方が海の窓辺でにんじんジュースを一杯</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.4 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★★<span class="rating-num">4.7</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div></div>
+        </div>
         <p class="post-excerpt">日曜の午前、旧左へドライブがてら出かけた。漢東里の海岸道路沿い、海女作業場の建物2階が비수기애호가だ。窓ごとに海が額縁のように掛かる三方オーシャンビュー。구좌당근주스 8,500ウォンは砂糖を入れずそのまま搾った味で、구좌당근케이크 8,500ウォンは淡白で甘くない。建物の前や向かいの空き地に無料で停められるが、海女が出る日は建物の前には停められない。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">비수기애호가</strong></p>
@@ -2234,10 +2252,6 @@
 <p>惜しいのは駐車と席だ。人気の店なので海側のいい席はすぐ埋まる。その日も少し待ってから席に着いた。駐車は建物の前に数台、それか向かいの空き地に停めるが、海女が出る日は建物の前には停められない。海へ下りる岩が滑るので足元も注意したい。18時に閉まるので、日の入りごろまでゆっくりいたいなら早めに行くといい。</p>
 <p>1階の海女作業場の前の海や、近くの月汀里・細花の海辺まで車で10分以内だ。営業時間は毎日 10:00〜18:00、ラストオーダーは17:30。電話は 064-782-4217。</p>
 <p>旧左で海を見ながら静かに座っていたい日にどうぞ。にんじんジュースは甘くなくすっきり、ケーキも甘くない。三方オーシャンビューの窓際を取るつもりで時間に余裕を持って行くといい。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.4 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★★<span class="rating-num">4.7</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2311,6 +2325,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.3</span></span>
         </div>
         <h2 class="post-title">ヨンドン ドントンイ — 練炭の香りが濃い近江肉、駐車場はあきらめるつもりで</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★☆☆<span class="rating-num">2.5</span></span></div></div>
+        </div>
         <p class="post-excerpt">新済州ヨンドンの路地にある練炭下焼きの近江肉（厚切り肉）の店。近江肉600g45,000ウォンで、しっかり練炭香のついた肩ロースとオギョプサルにメルジョッ（塩辛ダレ）がよく合う。駐車が本当に難しく、追加肉が1人前単位で少量追加がしにくいのは惜しい。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">연동 돈떵이</strong></p>
@@ -2318,10 +2336,6 @@
 <p>肉は奥で一度下焼きして出てくる。席では表面をこんがり焼くだけ。肩ロースは筋がしっかりしていて、赤身と脂の割合がちょうどいい。オギョプサルはプリッとしている。鉄板の片隅でぐつぐつ煮えているメルジョッに青唐辛子を溶いてつけて食べると、生臭みがなく旨味がぐっと上がる。ネギの千切りにもやしを混ぜて添えるのもよく合う。白豚の近江肉600gが45,000ウォンなので、新済州の中心としては負担が少ない。</p>
 <p>不便なのは駐車。専用の駐車場がなく、ヨンドンの中心の路地なので車を止めるのが本当に難しい。一杯酌む夕食なら歩いて来るかタクシーの方が気が楽だ。追加肉が1人前単位で分けられて少量追加がしにくいのも惜しい。追加肩ロース30,000ウォン、追加オギョプサル15,000ウォン。それに練炭の火力が落ちた後に厚い赤身を長くのせておくとパサつくので、焼くタイミングは気をつけないといけない。</p>
 <p>忙しい夕食時は10〜15分ほど待つ覚悟がいる。キムチチゲ（6,000ウォン）は甘いのか塩辛いのか好みが分かれる。車なしで新済州で気軽に練炭の近江肉を食べたいときに思い出す店だ。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★☆☆<span class="rating-num">2.5</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2374,6 +2388,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.0</span></span>
         </div>
         <h2 class="post-title">マジ（咸徳）— 水曜の昼、牛骨スープのチャドルフォーと揚げ湯豆腐のブンチャー</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div></div>
+        </div>
         <p class="post-excerpt">水曜の昼、咸徳の路地にあるフォーの店に行った。チャドルフォー 12,000ウォン、揚げ湯豆腐のブンチャー 15,000ウォン、カルビフォー 16,000ウォン、バインミー 14,000ウォン。牛骨スープはすっきりしていて、炙った牛バラとモヤシがたっぷり。先に並んで注文するセルフ式で、ご飯は無料。ランナー割引1,000ウォンもある。休憩は14:30〜17:30、日曜・月曜は休み。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">마지</strong></p>
@@ -2384,10 +2402,6 @@
 <p>惜しいのは値段と量だ。咸徳の物価なのか、フォー一杯が 12,000〜16,000ウォンする。男性だと麺だけでは少し足りないことがあるので、無料のご飯は必ず取ったほうがいい。休憩が 14:30〜17:30 と長く、午後は閉まっている。日曜と月曜は定休日だ。</p>
 <p>駐車は店の前にあまり止められない。近くの路地か、咸徳海水浴場の公営駐車場に停めて歩いてくればいい。営業時間は火〜土 11:00〜22:00、昼のラストオーダー14:00、夜のラストオーダー21:30。電話は 0507-1443-0937。子ども椅子があり、犬は外席のみ。</p>
 <p>咸徳でフォーが食べたくなったら行けばいい。チャドルフォーはすっきり系、カルビフォーは肉がやわらかい。ご飯は無料なので忘れずに、日曜・月曜は休み。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2459,15 +2473,15 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.3</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.5</span></span>
         </div>
         <h2 class="post-title">一品スンドゥブ 済州老衡店 — 済州の支店の中で私の口に一番合う店、24時間年中無休</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.3 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div></div>
+        </div>
         <p class="post-excerpt">済州には一品スンドゥブの支店がたくさんあっても味は同じではない。いくつか回った中では老衡店が一番いい。24時間なので朝早くにも行きやすく、昼の待ちと駐車場満車だけ避ければいい。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">일품순두부 제주노형점</strong></p>
           <p>済州は一品スンドゥブの支店がとても多いので、妻と「今日はどこにする」と選ぶこともあるが、何軒か回ってみると味は全部同じではない。その中で私の口に一番合うのが老衡洞の<strong>一品スンドゥブ 済州老衡店</strong>だ。自分でマニアと言えるほど行っていない支店はほとんどないが、ここはスンドゥブがふわふわでスープが深くピリッと辛い。炊きたての石鍋ご飯に香ばしいおこげ湯まで、いつ行っても変わらない。</p>
 <p>朝早く用事がある日も、帰りが遅い夜も、24時間年中無休で時間を選ばず行けるのが一番いい。セルフバーのおかずも充実しているので、ご飯一膳はすぐになくなる。ただ昼のピーク（12時前後）は待ちがかなり長く、建物裏の駐車場もすぐ満車になる。おかずが少し塩辛く感じる日もある。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.3 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2533,6 +2547,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.3</span></span>
         </div>
         <h2 class="post-title">サムファスサン — 金曜の夜、道蓮洞の刺身テイクアウト店で韓牛ユッケ+タンタンイとホヤ一皿</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div></div>
+        </div>
         <p class="post-excerpt">金曜の夜、道蓮一洞の海産物テイクアウト店に行った。韓牛ユッケ+タンタンイ 26,800ウォン、ホヤ一皿 15,000ウォン、盛り合わせ刺身 32,000ウォン。家で食べるならこれ以上の店はない。回転が速くて鮮度がよく、店主も親切だ。建物の裏の駐車は2〜3台だけで、月曜は休み。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">삼화수산</strong></p>
@@ -2543,10 +2561,6 @@
 <p>惜しいのは駐車と待ち時間だ。建物の裏に2〜3台しか停められず、その日もやっと一枠に停めた。近くの路肩に停めることもある。夜のピークは客が集中して少し待つ。テイクアウト専門なので店で食べられず、家で皿に盛って食べる必要がある。</p>
 <p>営業時間は火〜日 10:00〜22:00、月曜定休。電話は 064-900-5080。インスタグラムにその日の入荷を載せるので見てから行くといい。連休前や週末は品切れが早いので電話予約がおすすめだ。</p>
 <p>道蓮洞あたりで刺身や海産物をテイクアウトする用事があれば行けばいい。韓牛ユッケ+タンタンイ 26,800ウォン、ホヤ 15,000ウォン。建物の裏の駐車は2〜3台、月曜は休み。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2600,6 +2614,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.0</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.2</span></span>
         </div>
         <h2 class="post-title">老衡 万江村 昔カルグクス — 麦飯・麺のおかわり自由、コスパ抜群の道民の一杯</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.0 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★★<span class="rating-num">4.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.0</span></span></div></div>
+        </div>
         <p class="post-excerpt">空港方面の用事の帰りに寄った老衡の万江村昔カルグクス。大きな鶏ももがのった半羽鶏カルグクス（9,900ウォン）に麦飯・麺のおかわり自由。裏の駐車場が2〜3台だけで、ピークは15〜20分待つのは惜しい。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">노형 만강촌옛날칼국수</strong></p>
@@ -2607,10 +2625,6 @@
 <p>座るとまず小さな麦飯が出てくる。セルフバーの大根の甘酢和えと若大根キムチに酢コチュジャンをさっと絡めて食べていると、メインが出てくる。この日は<strong>半羽鶏カルグクス（9,900ウォン）</strong>。大きな鶏ももが器からぴょこっと出ている。スープはあっさりしていてコクがある。1人1メニューを頼めば麦飯・白ご飯・カルグクスの麺のおかわりが自由なので、量の心配はない。昔ながらの丸揚げ鶏（11,000ウォン）を添えている席も多かった。</p>
 <p>惜しいのは駐車。店の裏の専用駐車場が2〜3台ほどで、ほぼいつも満車だ。歩いて1〜2分の近くの公営駐車場（夕方6時以降は無料）を使う方がずっと楽だ。昼・夕方のピークは15〜20分待ち、店内もにぎやかだ。半羽鶏の赤身の部分は少し硬く感じることがあり、濃い漢方サムゲタンを期待するとスープが軽い。基本の鶏カルグクス（8,500ウォン）は肉がほぐして出てくるので食べやすい。</p>
 <p>休憩時間がなく、空港から車で10〜15分なので、中途半端な時間に一食済ませるのにいい。駐車だけ公営駐車場にすれば満足度は高い店だ。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.0 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★★<span class="rating-num">4.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.0</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2679,16 +2693,16 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.3</span></span>
         </div>
         <h2 class="post-title">ギュテネ ヤンコプチャン 本店 — 店の人が焼いてくれるニンニクのヤンコプチャン、値段と駐車は覚悟</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.2</span></span></div></div>
+        </div>
         <p class="post-excerpt">ノヨン路の老舗の雰囲気のカウンター席で、店の人が焼いてくれるヤンコプチャンの盛り合わせ。ニンニクだれのおかげで臭みが少なく、コプがぎっしり詰まっている。ヤンコプチャンの盛り合わせ70,000ウォンなど値段、駐車場なし・待ちは覚悟がいる。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">규태네양곱창 본점</strong></p>
           <p>一週間を締めくくる金曜の夜、妻とノヨン路まで出てヤンコプチャンを食べることにした。<strong>ギュテネ ヤンコプチャン 本店</strong>は古い町の老舗の雰囲気が色濃く残っている。店内はこぢんまりして厨房に向かい合うカウンター席の作りなので、座っていると牛カルビの薄切りからヤン・コプチャン・大腸・マクチャンまで、店の人が最初から最後までほどよい焼き加減で焼いてくれる。焼くことを気にしなくていいのがこの店の一番の長所だ。</p>
 <p>ニンニクだれのおかげで獣臭はほとんど抑えられている。すぐ火が通る牛カルビの薄切りで食欲を起こし、こんがり焼けた特ヤンとコプがぎっしり詰まったコプチャンを特製だれ・サンチュの甘酢和えと一緒に食べれば、夕食にも酒のつまみにも十分だ。白菜スープもよく合う。</p>
 <p>惜しいのは値段と駐車。ヤンコプチャンの盛り合わせが70,000ウォン、特ヤンが80,000ウォンなので少量追加は負担だ。専用駐車場がなく近くの公営・有料駐車場を使わないといけないし、夕方のピークは待ち・油のにおい・団体席不足があるかもしれない。店の方が素っ気なく感じるときがあるのも覚悟しよう。日曜は休みだ。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.2</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2775,15 +2789,15 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.3</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.6</span></span>
         </div>
         <h2 class="post-title">ククシトゥモン 済州ポッククス 本店 — あっさり白濁スープ、好みが分かれる肉の厚さ</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.3 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div></div>
+        </div>
         <p class="post-excerpt">平日9時に開く老衡洞のククシトゥモン。あっさり白濁のポッククスにサービスご飯まで付いて1万ウォンで満足。薄切りのゆで肉と軽いスタイルは好みが分かれるかもしれない。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">국시트멍 제주고기국수 본점</strong></p>
           <p>平日の朝早く老衡で用事があって出た帰りに、9時に開く<strong>ククシトゥモン</strong>を探して行った。済州第一高校近く、ジングン路の清潔な店だ。白濁したポッククス一椀に、ネギ・にんじんの千切り・揚げ厚揚げ・薄いゆで肉がきれいにのっている。スープは思ったより油っこくなくあっさりしていて、最後まで負担なく飲めた。</p>
 <p>テーブルの海苔の粉・唐辛子粉を入れたり、刻み唐辛子・マラソースを頼んで好みに変えて食べられる。サービスのご飯まで入れて食べれば、1万ウォンでかなり満足だ。ただ、厚いゆで肉がのった重厚なポッククスを想像して行くと、肉の厚さや厚揚げの組み合わせが軽く感じられるかも。昼のピークは待ちがあり、元老衡プルン第3公営駐車場は30分だけ無料なのも少し惜しい。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.3 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2851,15 +2865,15 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.5</span></span>
         </div>
         <h2 class="post-title">ケンイネ ボマルカルグクス — ボマルが歯ごたえよく残るすっきりした一杯、応対が素っ気なくても一杯はいい</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.4</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.0</span></span></div></div>
+        </div>
         <p class="post-excerpt">ボマルをすりつぶさずすっきり出した梨道二洞のケンイネ ボマルカルグクス。ボマルの粒がプチッと歯に当たり、ボマル粥・壺キムチもいい。応対が素っ気なく営業時間が短いのは我慢する。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">갱이네보말칼국수</strong></p>
           <p>平日の昼、梨道二洞に用事があって寄ったついでに<strong>ケンイネ ボマルカルグクス</strong>に行った。静かな路地の中にあって、昼どきに少しだけ開く店だ。新済州ボマルカルグクスがボマルを細かくすりつぶしてスープが重いスタイルなら、ここはスープが比較的さらっとしていて、澄んだワカメスープのようにすっきりしている。代わりにボマルの粒がところどころでプチッと歯に当たる。</p>
 <p>カルグクスを頼むと口直し用のボマル粥が少し出て、壺から取って食べるキムチとコシのある麺もよく合う。正直、店主の応対は素っ気なくはっきりした方なので好みが分かれる。店もこぢんまりしていて、昼は待ちと駐車の不便がついてくる。それでも一杯食べ終わると「味のせいでもう一度来よう」と思える店だ。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.4</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★☆☆<span class="rating-num">3.0</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2926,6 +2940,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.4</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.6</span></span>
         </div>
         <h2 class="post-title">涯月 チョンチョスムルフェ 済州店 — 海を見ながら食べるヘジョン・ムルフェ、眺めと駐車はいいが値段・待ちは変数</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.4 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div></div>
+        </div>
         <p class="post-excerpt">11月初め、ハンダム海岸散策路を歩いてから入った涯月のチョンチョスムルフェ 済州店。ナマコ・アワビ・ウニの卵がたっぷりのヘジョン・ムルフェは濃く深い。海の眺めと駐車はいいが、2万ウォン台の値段と昼の待ちは知っておきたい。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">애월 청초수물회 제주점</strong></p>
@@ -2934,10 +2952,6 @@
 <p>値段はムルフェ19,000ウォン、イカムルフェ20,000ウォン、ヘジョン・ムルフェ27,000ウォン（2人前48,000ウォン）、アワビムルフェ27,000ウォン。アワビのすいとん・アワビ粥（各16,000ウォン）、ウニの卵ビビンバ（22,000ウォン）、イカのスンデ揚げ（17,000ウォン）など温かいメニューもあるので、家族で来ても選びやすい。駐車は店の前が約12台、少し離れた第2駐車場まであるので、海岸道路の店にしては便利だ。</p>
 <p>惜しいのは値段と量。何人かで分けると1人2万〜3万ウォン台の負担があり、量がとても多い方ではないので、大人はご飯・素麺まで添えてやっとお腹が満ちる。週末の昼と夏の最盛期は待ちが出て、店内も混み合う。ラストオーダーが19:50なので夕食は急がないといけない。第2駐車場は徒歩2分30秒なので、歩くのが嫌なら前の12台を先に狙おう。たれが少し辛いので、辛いのが苦手な人はご飯か水を添えないといけない。</p>
 <p>涯月の海を見ながら濃いムルフェを一椀。値段と待ちさえ押さえておけば、家族の食事にも悪くない。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.4 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -2989,15 +3003,15 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.4</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.7</span></span>
         </div>
         <h2 class="post-title">新済州ボマルカルグクス 済州本店 — ボマルをすりつぶして濃く煮た香ばしいスープが印象的</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.4 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.7</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div></div>
+        </div>
         <p class="post-excerpt">朝8時に開くヨンドンの新済州ボマルカルグクス 済州本店。ボマルを細かくすりつぶした重厚で香ばしいスープが絶品。ケンイネと違ってまろやかなスタイルなので、強い海の香りを探すと物足りなく感じるかも。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">신제주보말칼국수 제주본점</strong></p>
           <p>朝8時に開く店なので、早い約束がある日の朝食がてらに寄るのにいい。ヨンドンの路地にある<strong>新済州ボマルカルグクス 済州本店</strong>。ボマルを惜しみなくすりつぶして入れて、とろりと香ばしく煮たスープが看板メニューだ。先日、梨道二洞のケンイネに行ったが、あちらはスープがさらっとしていてボマルの粒が歯に当たるスタイル、こちらははるかに濃く重厚だ。</p>
 <p>ワカメとアオサを混ぜて練り、自ら製麺した麺はコシがあり、ピリ辛の甘酢和えに玉ねぎの漬物・炒り子の甘辛煮もすっきりしている。キャッチテーブルで並び、隣の公営駐車場が30分無料なので行きやすさも悪くない。ただ、強い海の香りを期待すると、やさしいワカメスープ・アワビ粥に近い風味なので好みが分かれるかも。1人1メニューが必須で、午後3時に閉まる（ラストオーダー14:30）。黒豚の手包み餃子のようなサイドはポッククスほど目立たなかった。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.4 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.7</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -3046,6 +3060,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.1</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.2</span></span>
         </div>
         <h2 class="post-title">ムンヒヨン海鮮アンコウチム 老衡店 — 豆もやしよりアンコウの身たっぷり、丸エビ5匹をのせて持ち帰った海鮮アンコウチム</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.1 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div></div>
+        </div>
         <p class="post-excerpt">娘がアンコウチムを食べたいと言うので、退勤の道に持ち帰ったムンヒヨン海鮮アンコウチム 老衡店。骨なし身多めに丸エビ5匹を加えるとアンコウの身がたっぷりで、エビもプリッとしていた。持ち帰りなので揚げ物のサクサク感が落ち、店前の駐車は3台だけ。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">문희영해물아구찜 노형점</strong></p>
@@ -3054,10 +3072,6 @@
 <p>エビ5匹の追加はいい選択だった。たれに絡まった丸エビは身がプリッとしていて、頭のたれを吸うのも楽しい。アンコウチムだけだと物足りなく感じることがあるが、エビが入ると一皿がずっと豊かになる。</p>
 <p>持ち帰りの限界もある。たれが冷めると表面が少し固くなり、揚げ物やアワビのバター焼きのような添え物は、店で食べるよりサクサク感が落ちる。値段はアンコウチム小35,000ウォン・中45,000ウォン・大55,000ウォン、海鮮アンコウチム中55,000ウォン・大65,000ウォン。二人でしっかり食べるにはいいが、一人で軽く食べるには出費がかさむ方。店前の駐車は3台だけで、毎週水曜は休みだ。</p>
 <p>次は店で、海鮮アンコウチムの中にミドク・タコ・コウイカまで入れて、チャーハン（3,000ウォン）で締めたい。店内注文にはアワビのバター焼き・トンチミ・揚げ物が基本で付いてくるというので、その味も気になる。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.1 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -3144,16 +3158,16 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.3</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.6</span></span>
         </div>
         <h2 class="post-title">キム・ジェフン ワラビユッケジャン — とろりと胃にやさしい済州式酔い覚ましスープ、朝早くに行くといい</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.3 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div></div>
+        </div>
         <p class="post-excerpt">土曜に行って空振りし、日曜の朝にまた行った梨道二洞のキム・ジェフン ワラビユッケジャン。そば粉でとろりと煮たスープが胃にやさしい。広く清潔な店内、無料駐車、土曜定休・3時閉店は先に確認しよう。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">김재훈고사리육개장</strong></p>
           <p>先週の土曜の朝、酔い覚ましに行ったら閉まっていて空振りした。調べてみると毎週土曜が定休。その翌日の日曜の朝にまた行った。梨道二洞の住宅街の中にある<strong>キム・ジェフン ワラビユッケジャン</strong>、午前8時から開く。</p>
 <p>そば粉と細かくほぐしたワラビ・肉を長く煮たとろりとしたスープは、一口目からやさしく胃に楽だ。イカの塩辛・もやしの和え物・キムチを添えるとご飯一膳はすぐになくなる。この日は運よくすぐ入れたが、昼のピークは待ちが長くなるときもあるので、先にキャッチテーブルで順番を取っておく方がいい。店内は広く清潔で、セルフバーにタブレット注文もあって便利だ。</p>
 <p>惜しいのは、とろりとした食感が重く感じる日があることと、味付けが少し強いこと。モムグクなど一部のメニューは好みが分かれる。店前の無料駐車場は約8台なのでピークはすぐ埋まり、午後3時閉店（食材切れで早めに閉めることも）に土曜定休なので、時間を合わせて行かないといけない。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.3 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -3222,15 +3236,15 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.0</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.5</span></span>
         </div>
         <h2 class="post-title">オルレククス 本店 — 分厚い肉と澄んだ濃い牛骨スープ、待ち・駐車は覚悟</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.0 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★☆☆<span class="rating-num">2.9</span></span></div></div>
+        </div>
         <p class="post-excerpt">1998年からポッククス一種類だけを売るヨンドンのオルレククス 本店。澄んで濃い牛骨スープに分厚いゆで肉がたっぷり。昼は手書きの順番待ちが長く、専用駐車場がなく近くの有料駐車場（1,000ウォン割引）を使う。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">올래국수 본점</strong></p>
           <p>1998年からポッククス一種類だけを売るヨンドンの路地の<strong>オルレククス 本店</strong>。朝8時に開くので空港へ行く道に寄るのにいい。スープは白濁してとろりとしたスタイルではなく、肉を別に煮てのせて脂を落とした、澄んで濃いコムタンのような牛骨スープだ。分厚いゆで肉が最後の一口までたっぷり入っている。</p>
 <p>手作りのキムチに青唐辛子・サムジャンを添えると、スープがさらにすっきりと入る。単一メニューなので回転は速いのに、昼は手書きの順番待ちが長くなり、店内も少し落ち着かない。専用駐車場がなく近くの有料駐車場を使うが、会計のときに1,000ウォンを割り引いてくれる。日曜は休みだ。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.0 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★☆☆<span class="rating-num">2.9</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -3280,16 +3294,16 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.4</span></span>
         </div>
         <h2 class="post-title">パロチョッパル・ポッサム（老衡洞） — 臭みのないプリプリのチョッパル、スンドゥブチゲはサービス</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div></div>
+        </div>
         <p class="post-excerpt">1日6回煮る済州産の生足を使う老衡洞のパロチョッパル・ポッサム。臭みのないプリプリのチョッパルにピリ辛のスンドゥブチゲが基本で付く。夜の待ちとにぎやかな雰囲気、辛いチョッパルの食感は惜しい。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">바로족발보쌈 (노형동)</strong></p>
           <p>夕食のメニューで悩んだ末、結局チョッパルに決めた。老衡洞・済州第一高校の向かいの<strong>パロチョッパル・ポッサム</strong>は、夕方になると本館・別館ともいつも混み合う。1日6回に分けて煮る済州産の生足なので臭みがほとんどなく、皮はプリプリ、赤身はしっとりしている。メインを頼むとピリ辛のスンドゥブチゲが基本で出てきて、脂のしつこさを抑えてくれる。</p>
 <p>この日は大きな餅がのったチョッパル・辛いチョッパルの半々（中42,000ウォン）を食べた。個人的には辛いプルチョッパルより、基本のチョッパルのやわらかさの方がいい。辛いチョッパルは肉が少し硬く感じるときがある。マッククス（小7,000ウォン）とおにぎり（3,000ウォン）を添えると満足だ。</p>
 <p>夜のピークは待ちがあり、店内はにぎやかだ。別館前の席は数台しかないので、近くの公営駐車場を使えばいい。広い公営駐車場が二つもあるので、場所を探すのは難しくなかった。持ち帰り・配達・団体席もできるので、家で食べるにも集まりにも使いやすい。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -3356,15 +3370,15 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.0</span></span>
         </div>
         <h2 class="post-title">コシンキンパッ 老衡店 — 手漬けの大根・きゅうり・厚揚げ、淡白に食べる一本</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div></div>
+        </div>
         <p class="post-excerpt">娘を学校に送ってから寄った老衡洞のコシンキンパッ。手漬けの大根・厚揚げ・きゅうり・にんじんを入れて注文と同時に巻く、清潔で淡白なキンパッ。コシンキンパッ3,500ウォン、セルフラーメン・スープトッポッキとよく合う。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">꼬신김밥 노형점</strong></p>
           <p>娘を学校に送って出勤する前、朝の時間が少し空いたので老衡洞の路地の<strong>コシンキンパッ 老衡店</strong>に寄った。普通のたくあんの代わりに手漬けの大根・厚揚げ・きゅうり・にんじん・卵を入れて、注文と同時に巻いてくれる。ご飯の味付けが強くなく、淡白な味が先に立つ。</p>
 <p>スープトッポッキ（5,500ウォン）やセルフラーメン（3,500ウォン）と添えるとバランスがいい。逆に、ハム・カニカマたっぷりの濃い粉食のキンパッや、酸っぱいたくあんの味を期待すると物足りなく感じるかも。きゅうりと酢めしの組み合わせも好みが分かれる。持ち帰り中心なのでスープやおかずは別に付かず、専用駐車場もない。日曜は休みで、火・金曜は9時から3時までだ。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -3432,15 +3446,15 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★3.9</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.0</span></span>
         </div>
         <h2 class="post-title">黄色ひまわりキンパッ — 明け方5時に開く平和路の入口のキンパッと温かい練り物</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div></div>
+        </div>
         <p class="post-excerpt">明け方5時に開く平和路の入口の黄色ひまわりキンパッ。油揚げが入った香ばしいキンパッに700ウォンの温かい練り物、無料駐車までいい。ただ辛い練り物一本はかなり辛く、遅く行くと早く売り切れるかも。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">노랑해바라기김밥</strong></p>
           <p>空港や西帰浦へ越えていく平和路の入口にある<strong>黄色ひまわりキンパッ</strong>。明け方5時に開く。朝早く空港へ行く用事がある日の朝食がてらにちょうどいい。キンパッは基本の「精誠一本」（3,500ウォン）から、済州ヒジキ・厚揚げ・ケト一本（各4,500ウォン）まで構成が充実している。700ウォンの温かい練り物も必ず添えたい。スープがピリ辛で酔い覚ましにいい。</p>
 <p>揚げた油揚げが入っていてひそかに香ばしく、無料駐車ができるのが大きな長所だ。ただ辛い練り物一本（4,000ウォン）は思ったよりかなり辛い。辛いのが苦手な人は気をつけた方がいい。店内はこぢんまりしているのでピークは持ち帰りが楽で、午後遅くに行くと食材が切れて欲しいキンパッがないかもしれない。水曜は休みだ。時間帯によって応対が素っ気なく感じるときがある。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 3.9 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.6</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -3526,16 +3540,16 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.2</span></span>
         </div>
         <h2 class="post-title">咸徳 ハルラカルビ 本店 — 600g・1kgのコスパカルビと広い駐車場、路地の場所はチェック</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div></div>
+        </div>
         <p class="post-excerpt">8月、咸徳で水遊びした帰りに寄ったハルラカルビ 咸徳本店。済州生カルビ600g36,000ウォン、48時間熟成の味付けカルビ1kg35,000ウォンに専用駐車場20台以上。ただガソリンスタンド横の路地の奥なので、初めての道では看板をよく見よう。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">함덕 한라갈비 본점</strong></p>
           <p>8月、娘の学校が休みのときに咸徳海水浴場で水遊びしてから、夕食に寄った<strong>ハルラカルビ 咸徳本店</strong>だ。2026年3月に開いた新しい店だが、建物の内外に専用駐車場が20台以上あるので車で行きやすかった。</p>
 <p>済州生カルビ（600g）36,000ウォン、48時間熟成の味付けカルビ（1kg）35,000ウォンで、どちらも3万ウォン台半ば。咸徳を基準にすると量に対して値段が悪くない。ワラビ入りの黒豚キムチチゲ（8,000ウォン）やスケトウダラのビビン冷麺（8,000ウォン）のようなサイドもよく合う。個室・団体席・セルフバー・子ども用の椅子まであるので、家族の外食に無難だ。</p>
 <p>ただ、海辺のすぐ前のメイン通りではなく、ラマダ・スイートキャッスルホテルの間のGSカルテックスガソリンスタンドの路地の奥なので、初めて行くと迷いやすい。古い老舗の雰囲気より清潔な大型食堂の雰囲気で、最盛期や週末の夜はかなり混み合う。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.1</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -3584,16 +3598,16 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.0</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.2</span></span>
         </div>
         <h2 class="post-title">済州 西門水産 — 西門市場の中、予約制の熟成刺身おまかせ</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.0 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div></div>
+        </div>
         <p class="post-excerpt">西門公設市場の奥にある済州西門水産は電話予約制の熟成刺身おまかせ。熟成刺身をそのまま食べても、シャリにのせてセルフ寿司にしても楽しめる。速いコース進行と予約金の先払い、分かりにくい市場の入口は知っておこう。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">제주 서문수산</strong></p>
           <p>妻と二人で静かに夕食をと、前もって電話で予約した店だ。西門公設市場の奥、西門路4キルの<strong>済州西門水産</strong>。テーブルが五、六卓ほどの小さな空間で、旬の熟成刺身と海鮮のコースを出す。1部17:00、2部19:00の予約制で回っている。人数が増えるほど1人あたりの単価が下がるので、集まりで来ても負担が少ない。</p>
 <p>よかったのは、やわらかくプリプリの熟成刺身をそのまま食べても、別に出てくるシャリにのせてセルフ寿司にしても楽しめること。赤ウチワエビの醤油漬け、ボマル粥、ワタリガニの炒めうどん、チャーハンに澄んだスープと続き、お腹がいっぱいになる。</p>
 <p>惜しいのは速さと動線。席に座るとすぐコースがかなり速いペースで出てくる。一杯酌んでゆっくり食べたいと少し慌ただしい。料理の比重が大きいので刺身の量だけを期待すると小さく感じるし、市場の中の入口は最初は分かりにくく、電話での予約金の先払いが必要だ。駐車は西門公設市場の地下・近くの公営駐車場を使う。火曜は休みだ。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.0 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -3660,6 +3674,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.1</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.3</span></span>
         </div>
         <h2 class="post-title">済州市 老衡洞 ヌルボム黒豚 — 真炭の黒豚とメルジョッ、駐車は広く炭火は強め</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.1 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★★<span class="rating-num">4.8</span></span></div></div>
+        </div>
         <p class="post-excerpt">8月初め、空港方面の用事の帰りに寄った老衡洞のヌルボム黒豚。真炭で焼く黒豚とメルジョッ、皮まで美味しい。1人前22,000〜26,000ウォンと強い炭火、混むホール、セルフ焼きの方式は先に知っておこう。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">제주시 노형동 늘봄흑돼지</strong></p>
@@ -3667,10 +3685,6 @@
 <p>座るとすぐに真炭を入れた火鉢に焼き網がのり、細かく切り込みの入った黒豚の生肉とエリンギが出てくる。炭火の火力が強く、肉はすぐ火が通る。目を離すと端がすぐ焦げるので、返すタイミングを逃してはいけない。皮（5,000ウォン）を網の端にのせてこんがり焼くと、プリプリの食感が美味しい。肉はメルジョッにつけて玉ねぎの漬物・ネギの和え物と一緒に食べると、脂のしつこさがすっと抑えられる。基本のおかずで出る味付けケジャンと柔らかい豆腐、若大根キムチもご飯が進む。</p>
 <p>値段はサムギョプサル・肩ロース・ハンジョンサル・ガブリサル・鶏のハラミ・味付け焼きが各22,000ウォン、生カルビ26,000ウォン。1人前が2万ウォン台だ。ヌルボム定食（15,000ウォン）に豆腐テンジャンチゲ（8,000ウォン）、キムチの土鍋（9,000ウォン）、冷麺（8,000ウォン）、石鍋ご飯（3,000ウォン）などの添え物が充実している。昼には黒豚100gに石鍋ご飯・テンジャンチゲ・ビビンバの野菜が付くヌルボム定食（15,000ウォン）もある。</p>
 <p>惜しいのは値段と騒がしさ。家族四人で肉だけお腹いっぱい食べると8万〜10万ウォン台なので軽くはない。店内が広く客が多いので、夕方・週末のピークは待ちが出てホールが混み合い、焼きの煙が広がる。店員が全部焼いてくれるわけではなく自分で焼かないといけないので、焼きに慣れていないとパサつきやすい。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.1 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.5</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★★<span class="rating-num">4.8</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -3722,6 +3736,10 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.0</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.0</span></span>
         </div>
         <h2 class="post-title">旧左 海女村 — 海を見ながら食べるピリ辛すっぱいフェグクス、オーシャンビューと広い駐車がいい</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.0 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div></div>
+        </div>
         <p class="post-excerpt">7月中旬、旧左をドライブして寄った東福里の海女村。海女会が運営する店なので刺身が新鮮で、フェグクス13,000ウォンは太い麺にピリ辛すっぱいたれ、刺身と野菜がよく合う。昼の待ちと混むホールは我慢しよう。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">구좌 해녀촌</strong></p>
@@ -3729,10 +3747,6 @@
 <p>フェグクス（13,000ウォン）は大きな皿に太い中麺を敷き、甘酸っぱくピリ辛いたれをたっぷりかけて、刺身とレタス・野菜をのせて出す。麺はチョルミョンのようにコシがあり、たれは刺激的というより旨味が生きている。刺身はプリッとしていて生臭みがない。シャキシャキの野菜と混ぜて食べると、真夏でも食欲がわいた。</p>
 <p>麺が12,000〜15,000ウォンなので負担が少ない。ウニ麺（15,000ウォン）、サザエ麺（13,000ウォン）、アワビ麺（12,000ウォン）、もり合わせムルフェ（18,000ウォン）、刺身丼（14,000ウォン）、サバ煮付け（17,000ウォン）、太刀魚煮付け（25,000ウォン）まで添えメニューも多い。午前9時に開いて夕方7時まで（ラストオーダー18:20）なので、朝昼兼用にもいい。</p>
 <p>惜しいのは混むこと。昼は観光客と家族連れが押し寄せて待ちが出て、ホールも混み合う。刺身がとても多い方ではないので、刺身がもっと好きなら追加注文が必要かもしれない。たれが甘酸っぱくピリ辛なので、甘辛が苦手だと好みが分かれる。火曜は休みだ。忙しい時間帯は応接が速く流れていく。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.0 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -3783,16 +3797,16 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.4</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.8</span></span>
         </div>
         <h2 class="post-title">熟成道 済州本店 — 分厚い熟成黒豚とグリル、待ち・出庫時間はチェック</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.4 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.8</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div></div>
+        </div>
         <p class="post-excerpt">7月、本土から来た知人と行った熟成道 済州本店。960時間熟成の骨付きロース・骨付き肩ロースを店の人が焼いてくれる。待ちと高い値段、駐車後15分以内の出庫規定は先に知っておきたい。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">숙성도 제주본점</strong></p>
           <p>7月、本土から知人が遊びに来たので、夕食に済州の黒豚を見せようと<strong>熟成道 済州本店</strong>に行った。ブルーリボンサーベイ2026にも載った人気店だ。キャッチテーブルで先に並んで行ったのに、待ちはかなり長かった。</p>
 <p>看板メニューは960時間熟成した骨付きロース（350g39,000ウォン）と骨付き肩ロース（350g38,000ウォン）。分厚い厚さに肉汁が生きていて、店の人が最初から最後までほどよく焼いてくれるので焼くストレスがない。スケトウダラの塩辛・太刀魚の内臓塩辛の添え物や、椿のえごま油マッククス（10,000ウォン）、太刀魚の内臓塩辛チャーハン（8,000ウォン）の組み合わせもよく合う。</p>
 <p>惜しいのは値段と駐車。350gで38,000〜39,000ウォンなので、コスパを優先すると負担だ。1階のピロティ駐車場は満車がちで、食事の後15分以内に出庫しないと駐車料金がかかる。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.4 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.8</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">3.7</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.4</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -3895,16 +3909,16 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.6</span></span>
         </div>
         <h2 class="post-title">ウジン酔い覚ましスープ（ヘジャングク） — 濃厚なワラビユッケジャンの元祖的存在、朝は並ぶ覚悟を</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div></div>
+        </div>
         <p class="post-excerpt">前の日に酒を飲んだ翌朝、酔い覚ましに行ったソサ路のウジン酔い覚ましスープ。ワラビと豚肉を長く煮た濃厚なワラビユッケジャン（11,000ウォン）が看板。朝から行列が長く、ピークは駐車場の入口が混むことも。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">우진해장국</strong></p>
           <p>前の日の夕方に少し酒を飲んだ翌朝、酔い覚ましに旧市街ソサ路の<strong>ウジン酔い覚ましスープ</strong>へ行った。明け方6時に開くので、早い時間でも客がかなりいる。看板メニューはワラビユッケジャン（11,000ウォン）だ。</p>
 <p>一般的な澄んだユッケジャンと違い、ワラビと細かく裂いた豚肉を長く煮て、お粥のようにとろりと濃厚だ。初めて食べるとかなり驚く食感かもしれない。カリッとした緑豆のチヂミ（17,000ウォン）とモムグク（11,000ウォン）も一緒に頼むといい。</p>
 <p>惜しいのは待ち。朝・昼のピークは行列が長く、店内も落ち着かない。駐車はすぐ前のビョンムンチョン公営駐車場を使えばいいが、最初の30分は無料で、食事をすると追加の補助ももらえる。席はまあまあ余裕があるが、食事時は入口に車の列ができることもある。とろりとした食感は好みが分かれる点も、先に知っておくといい。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★★<span class="rating-num">4.6</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">3.9</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
@@ -4024,16 +4038,16 @@
           <span class="score-badge"><span class="sb-all"><i class="sb-lbl">総合</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">味</i>4.2</span></span>
         </div>
         <h2 class="post-title">チャメククス — 空港近くの清潔なポッククス・ビビンククス、駐車場が広くなった</h2>
+        <div class="rating-card">
+          <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
+          <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div></div>
+        </div>
         <p class="post-excerpt">5月、空港へ迎えに行く道に寄ったチャメククス。淡白でコクのあるポッククスとピリ甘いビビンククス、36か月以下の子ども用ククス無料まで。広くなった専用駐車場はいいが、昼のピークの待ちは覚悟がいる。</p>
         <div class="post-text">
           <p class="lang-orig"><span class="pair-label">韓国語原名</span> <strong lang="ko">자매국수</strong></p>
           <p>5月中旬、空港へ客を迎えに行く道に昼食を食べようと<strong>チャメククス</strong>に寄った。梨湖二洞に移ってから店と駐車場がずっと広くなった。空港から近く、済州の日程の始めや締めくくりに寄るのにいい場所だ。</p>
 <p>ポッククス（10,000ウォン）は淡白なのにコクのあるスープ。ビビンククス（10,000ウォン）はピリ甘く、やわらかいドンベ肉（小19,000ウォン）を添えるといい。36か月以下の子ども用ククスは無料なので、子ども連れにもいい。</p>
 <p>ただ、とても有名なので昼のピークは待合スペースが混み合う。スープは正統な老舗より清潔に整えられた大衆的な味なので、重厚な地元のククスを期待すると少し物足りなく感じるかもしれない。</p>
-      <div class="rating-card">
-        <div class="rating-head"><strong>ひと目で評価</strong><span class="rating-total">★ 4.2 / 5.0</span></div>
-        <div class="rating-rows"><div class="rating-row"><span class="rating-label">味</span><span class="rating-stars">★★★★☆<span class="rating-num">4.2</span></span></div><div class="rating-row"><span class="rating-label">コスパ</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">雰囲気</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">接客</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div><div class="rating-row"><span class="rating-label">駐車場</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div></div>
-      </div>
           <div class="review-split">
             <div class="review-box pros">
               <h3>よかった点</h3>
