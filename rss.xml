@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 09:52:49 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:06:16 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -248,6 +248,14 @@
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 한 끼</category>
       <description>제주에 일품순두부 지점이 많아도 맛은 다 같지 않다. 여러 군데 다녀 본 기준으로는 노형점이 제일 낫다. 24시간이라 아침 일찍 가기 좋고, 점심 웨이팅과 주차 만차만 피하면 된다.</description>
+    </item>
+    <item>
+      <title>모슬포 부두식당 — 1964년부터 항구를 지킨 고등어회, 겨울 대방어회까지</title>
+      <link>https://doldamjeju.com/posts/2026-12-13-budu.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-13-budu.html</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>일요일 점심, 모슬포항에 들렀다가 ‘Since 1964’ 간판이 붙은 부두식당에 들어갔다. 은빛 껍질을 남긴 고등어회는 고소하고 쫄깃하다. 김에 양념밥·묵은지·양파절임을 올려 싸 먹으면 접시가 금방 빈다. 겨울 대방어회도 두툼하고 기름져 입에서 녹는다. 피크엔 웨이팅이 길고 응대가 거칠 때가 있다.</description>
     </item>
     <item>
       <title>투탕카멘과 투트모세 사이에 낀 우리 딸</title>

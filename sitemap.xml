@@ -418,6 +418,18 @@
     </image:image>
   </url>
   <url>
+    <loc>https://doldamjeju.com/posts/2026-12-13-budu.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-13-budu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-13-budu.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/food-2026-12-13-budu.jpg</image:loc>
+      <image:title>모슬포 부두식당 — 1964년부터 항구를 지킨 고등어회, 겨울 대방어회까지</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://doldamjeju.com/posts/2026-12-12.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-12.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-12.html"/>
@@ -1327,6 +1339,18 @@
     <image:image>
       <image:loc>https://doldamjeju.com/food-2026-12-14-ilpum.jpg</image:loc>
       <image:title>一品嫩豆腐 济州老衡店 — 济州分店里最合我口味的一家，24 小时营业</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://doldamjeju.com/zh/posts/2026-12-13-budu.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-13-budu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-13-budu.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/food-2026-12-13-budu.jpg</image:loc>
+      <image:title>济州摹瑟浦 부두식당 — 1964年起守着港口的青花鱼刺身，冬天还有大鰤鱼</image:title>
     </image:image>
   </url>
   <url>

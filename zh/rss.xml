@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 09:52:49 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:06:16 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -248,6 +248,14 @@
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州一餐</category>
       <description>济州的一品嫩豆腐分店不少，可味道真不一样。几乎都吃遍之后，最对我的还是老衡店。24 小时营业，早上早点去也方便，避开午饭高峰和停满车的停车场就行。</description>
+    </item>
+    <item>
+      <title>济州摹瑟浦 부두식당 — 1964年起守着港口的青花鱼刺身，冬天还有大鰤鱼</title>
+      <link>https://doldamjeju.com/zh/posts/2026-12-13-budu.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-13-budu.html</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
+      <category>济州一餐</category>
+      <description>周日午饭时顺路去了摹瑟浦港，进了挂着“Since 1964”招牌的부두식당。留着银皮的青花鱼刺身又香又糯，一点不腥。海苔上放调味饭、老泡菜、洋葱小菜包着吃，一盘很快就见底。冬天的大鰤鱼刺身厚实油润，入口即化。饭点排队久，忙的时候服务也会有点粗。</description>
     </item>
     <item>
       <title>夹在图坦卡蒙和图特摩斯中间的女儿</title>
