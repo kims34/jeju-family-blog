@@ -3,10 +3,10 @@
 > AI 검색엔진 인용용 상세 파일. 생성일 2026-12-30. 모든 내용은 doldamjeju.com 공개 글에서 추출했으며 100% 내돈내산 · 협찬 없음.
 
 ## 사이트 소개
-- 한국어: 제주에서 살아가는 엄마, 아빠, 중2 딸, 강아지 네 식구의 소소한 하루 이야기. 제주 돌담집의 제주 일상 기록.
-- 中文: 定居济州第5年的一家四口自费记录：济州岛美食真实测评、优缺点与韩文地址（可直接粘贴到Naver地图）、济州旅行实用贴士、家庭日常。无赞助。
-- English: An English feed of all 79 posts from a family of four living in Jeju — 39 self-paid restaurant posts with the full story, pros and cons, ratings, menus, hours and map links in English, plus 19 daily-life stories and 17 living tips. 100% self-paid, no sponsorships.
-- 日本語: 済州に5年住む一家のブログ全79記事の日本語フィード。自腹で食べたグルメ39軒は本文・良い点と惜しい点・評価・メニュー・営業時間・地図リンクまで日本語で全文掲載、済州の日常19話と暮らしのコツ17本も紹介。100%自腹、協賛なし。
+- 한국어: 제주 5년차 도민 가족이 직접 결제하고 기록하는 제주도 맛집·카페 솔직 후기(협찬 없음). 제주시·공항·애월·함덕·구좌·서귀포·성산 대표 메뉴 가격, 주차, 휴무, 장단점, 맛집 지도와 제주 일상·살이 팁을 정리합니다.
+- 中文: 定居济州第5年的当地一家四口自费记录（无赞助）：济州岛美食、咖啡店真实测评与优缺点，含济州机场·新济州·东门市场·咸德·涯月·旧左·西归浦·城山代表菜单价格、停车、店休、韩文地址导航，以及济州日常与生活贴士。
+- English: Jeju Island local family self-paid food guide (No Sponsorships): honest reviews with pros & cons, prices, parking, opening hours and map — covering Jeju City, Airport, Aewol, Hamdeok, Gujwa, Seogwipo and Seongsan, plus Jeju daily life and living tips.
+- 日本語: 済州島に住む5年目の現地家族による自腹グルメ・カフェ正直レビュー（協賛なし）。済州市・済州空港・涯月・咸徳・旧左・西帰浦・城山の代表メニュー価格・駐車場・定休日・メリットと注意点・マップ、済州の日常と暮らしのコツを記録。
 - 홈: https://doldamjeju.com/ · 中文: https://doldamjeju.com/zh/ · 繁體: https://doldamjeju.com/zh-tw/ · English: https://doldamjeju.com/en/index.html · 日本語: https://doldamjeju.com/ja/index.html
 - RSS: https://doldamjeju.com/rss.xml · https://doldamjeju.com/zh/rss.xml | Sitemap: https://doldamjeju.com/sitemap.xml
 
