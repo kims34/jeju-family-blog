@@ -3,13 +3,13 @@
   <channel>
     <title>济州石墙之家</title>
     <link>https://doldamjeju.com/zh/</link>
-    <description>定居济州第5年的一家四口自费记录：济州岛美食真实测评、优缺点与韩文地址、济州旅行实用贴士、家庭日常。无广告无赞助。</description>
+    <description>定居济州第5年的一家四口自费记录：济州岛美食真实测评、优缺点与韩文地址、济州旅行实用贴士、家庭日常。无赞助。</description>
     <language>zh-CN</language>
     <copyright>© 2026 济州石墙之家 (doldamjeju.com)</copyright>
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 14:03:19 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:49:07 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -71,7 +71,7 @@
       <guid isPermaLink="true">https://doldamjeju.com/zh/posts/zh-guide-2026-12-27.html</guid>
       <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州生活贴士</category>
-      <description>定居济州第5年的实在整理：从济州机场到莲洞·老衡的公交站台与票价（交通卡1,150韩元）、出租车大概费用，以及济州岛公交刷卡、济州岛打车 KakaoT、济州岛支付宝微信支付怎么用。无广自费经验。</description>
+      <description>定居济州第5年的实在整理：从济州机场到莲洞·老衡的公交站台与票价（交通卡1,150韩元）、出租车大概费用，以及济州岛公交刷卡、济州岛打车 KakaoT、济州岛支付宝微信支付怎么用。无赞助自费经验。</description>
     </item>
     <item>
       <title>济州 도깨비갈비찜 — 鬼怪道路边一碗热腾腾的排骨汤，小菜也精致</title>
