@@ -109,11 +109,15 @@
     margin-bottom: 20px;
   }
   .masthead-top {
-    display: flex;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "title avatar"
+      "map avatar"
+      "lang lang";
     align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    flex-wrap: wrap;
+    column-gap: 12px;
+    row-gap: 8px;
   }
   .blog-title {
     margin: 0;
@@ -123,11 +127,24 @@
     letter-spacing: -0.02em;
     line-height: 1.2;
   }
-  /* Mascot avatar beside the masthead title (2026-12-30, user: "너무 크게 올리지는 말고") — 48px mobile / 60px desktop */
-  .masthead-brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
-  .brand-avatar { display: block; flex: 0 0 auto; width: 48px; height: 48px; border-radius: 50%; object-fit: cover; background: #d7dfea; border: 2px solid #FFFFFF; box-shadow: 0 2px 7px rgba(36, 38, 40, 0.14); }
-  @media (min-width: 720px) { .brand-avatar { width: 60px; height: 60px; } }
-  @media (prefers-color-scheme: dark) { .brand-avatar { border-color: rgba(242, 238, 230, 0.30); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45); } }
+  /* Mascot avatar in the masthead's top-right empty space (2026-12-30, user: "제주 돌담집 옆에 빈칸 공간에 좀 더 크게 넣어줘")
+     — title + 맛집 지도 block on the left, round avatar on the right: 100px mobile / 116px desktop, 88px under 360px. */
+  .masthead-top .blog-title { grid-area: title; justify-self: start; }
+  .masthead-top .map-link { grid-area: map; justify-self: start; }
+  .masthead-top .lang-switch { grid-area: lang; justify-self: start; }
+  .brand-avatar { grid-area: avatar; justify-self: end; align-self: center; display: block; flex: 0 0 auto; width: 100px; height: 100px; border-radius: 50%; object-fit: cover; background: #d7dfea; border: 3px solid #FFFFFF; box-shadow: 0 3px 10px rgba(36, 38, 40, 0.16); }
+  @media (max-width: 360px) { .brand-avatar { width: 88px; height: 88px; } }
+  @media (min-width: 720px) {
+    .masthead-top {
+      grid-template-columns: auto auto minmax(0, 1fr) auto;
+      grid-template-areas:
+        "title map . avatar"
+        "lang lang lang avatar";
+      column-gap: 10px;
+    }
+    .brand-avatar { width: 116px; height: 116px; }
+  }
+  @media (prefers-color-scheme: dark) { .brand-avatar { border-color: rgba(242, 238, 230, 0.35); box-shadow: 0 3px 12px rgba(0, 0, 0, 0.5); } }
   .issue-meta {
     font-size: 13px;
     font-weight: 600;
@@ -672,12 +689,6 @@
     display: none !important;
   }
   /* Language toggle */
-  .masthead-right {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-  }
   .lang-switch {
     display: inline-flex;
     border: 1px solid var(--line);
@@ -889,18 +900,15 @@
 <div class="wrap">
   <header class="masthead">
     <div class="masthead-top">
-      <div class="masthead-brand">
-        <img class="brand-avatar" src="/gureum-avatar.jpg" alt="구름이" width="48" height="48" decoding="async">
-        <h1 class="blog-title">제주 돌담집</h1>
-      </div>
-      <div class="masthead-right">
-        <a class="map-link" href="map.html">🗺️ 맛집 지도</a>
-        <nav class="lang-switch" aria-label="언어 전환">
+      <h1 class="blog-title">제주 돌담집</h1>
+      <a class="map-link" href="map.html">🗺️ 맛집 지도</a>
+      <nav class="lang-switch" aria-label="언어 전환">
           <a href="./" class="lang-btn active">한국어</a>
           <a href="zh/" class="lang-btn">中文</a>
           <a href="en/" class="lang-btn">English</a>
           <a href="ja/" class="lang-btn">日本語</a>
-        </nav>      </div>
+        </nav>
+      <img class="brand-avatar" src="/gureum-avatar.jpg" alt="구름이" width="100" height="100" decoding="async">
     </div>
     <p class="blog-sub">제주 5년차 도민 가족 · 엄마, 아빠, 중2 딸, 그리고 구름이의 하루</p>
     <p class="weather-pill" id="jejuWeatherBadge" hidden aria-live="polite"></p>

@@ -71,13 +71,18 @@
   html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.72; }
   .wrap { max-width: 820px; margin: 0 auto; padding: 24px 18px 44px; }
   .masthead { display: flex; flex-direction: column; gap: 10px; padding: 18px 4px 22px; border-bottom: 1.5px solid var(--ink); margin-bottom: 20px; }
-  .masthead-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-  .blog-title { margin: 0; font-size: clamp(26px, 5.8vw, 36px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
-  /* 看板头像（2026-12-30）：手机 48px / 桌面 60px */
-  .masthead-brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
-  .brand-avatar { display: block; flex: 0 0 auto; width: 48px; height: 48px; border-radius: 50%; object-fit: cover; background: #d7dfea; border: 2px solid #FFFFFF; box-shadow: 0 2px 7px rgba(36, 38, 40, 0.14); }
-  @media (min-width: 720px) { .brand-avatar { width: 60px; height: 60px; } }
-  @media (prefers-color-scheme: dark) { .brand-avatar { border-color: rgba(242, 238, 230, 0.30); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45); } }
+  .masthead-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "title avatar" "map avatar" "lang lang"; align-items: center; column-gap: 12px; row-gap: 8px; }
+  .blog-title { grid-area: title; justify-self: start; margin: 0; font-size: clamp(26px, 5.8vw, 36px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+  /* 看板头像（2026-12-30）：移到标题右侧的空白处，手机 100px / 桌面 116px（360px 以下 88px） */
+  .masthead-top .map-link { grid-area: map; justify-self: start; }
+  .masthead-top .lang-switch { grid-area: lang; justify-self: start; }
+  .brand-avatar { grid-area: avatar; justify-self: end; align-self: center; display: block; flex: 0 0 auto; width: 100px; height: 100px; border-radius: 50%; object-fit: cover; background: #d7dfea; border: 3px solid #FFFFFF; box-shadow: 0 3px 10px rgba(36, 38, 40, 0.16); }
+  @media (max-width: 360px) { .brand-avatar { width: 88px; height: 88px; } }
+  @media (min-width: 720px) {
+    .masthead-top { grid-template-columns: auto auto minmax(0, 1fr) auto; grid-template-areas: "title map . avatar" "lang lang lang avatar"; column-gap: 10px; }
+    .brand-avatar { width: 116px; height: 116px; }
+  }
+  @media (prefers-color-scheme: dark) { .brand-avatar { border-color: rgba(242, 238, 230, 0.35); box-shadow: 0 3px 12px rgba(0, 0, 0, 0.5); } }
   .blog-sub { margin: 0; font-size: 15px; color: var(--ink-muted); }
   /* Live Jeju weather capsule in the masthead (2026-12-29) — hidden until a reading arrives */
   .weather-pill {
@@ -104,7 +109,6 @@
   .weather-pill .weather-ico { font-size: 13px; line-height: 1; }
   .weather-pill .weather-temp { font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
   .weather-pill[hidden] { display: none !important; }
-  .masthead-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .map-link { text-decoration: none; display: inline-flex; align-items: center; gap: 5px; background: var(--tangerine); border: 1px solid var(--tangerine); color: #FFFDF8; font-size: 12.5px; font-weight: 800; padding: 6px 12px; border-radius: 999px; min-height: 32px; white-space: nowrap; transition: transform 0.12s ease; }
   .map-link:active { transform: scale(0.97); }
   .lang-switch { display: inline-flex; border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 3px; gap: 2px; }
@@ -341,18 +345,15 @@
 <div class="wrap">
   <header class="masthead">
     <div class="masthead-top">
-      <div class="masthead-brand">
-        <img class="brand-avatar" src="/gureum-avatar.jpg" alt="云朵" width="48" height="48" decoding="async">
-        <h1 class="blog-title">济州石墙之家</h1>
-      </div>
-      <div class="masthead-right">
-        <a class="map-link" href="map.html">🗺️ 美食地图</a>
-        <nav class="lang-switch" aria-label="语言切换">
+      <h1 class="blog-title">济州石墙之家</h1>
+      <a class="map-link" href="map.html">🗺️ 美食地图</a>
+      <nav class="lang-switch" aria-label="语言切换">
           <a href="../">한국어</a>
           <a href="./" class="active">中文</a>
           <a href="../en/">English</a>
           <a href="../ja/">日本語</a>
-        </nav>      </div>
+        </nav>
+      <img class="brand-avatar" src="/gureum-avatar.jpg" alt="云朵" width="100" height="100" decoding="async">
     </div>
     <p class="blog-sub">定居济州第5年的一家四口 · 妈妈、爸爸、初二女儿和云朵的日常与自费美食记录</p>
     <p class="weather-pill" id="jejuWeatherBadge" hidden aria-live="polite"></p>
