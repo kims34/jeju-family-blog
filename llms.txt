@@ -7,8 +7,8 @@ Updated: 2026-12-30
 ## 소개 (KO / 中文 / English / 日本語)
 - **한국어**: 제주에서 살아가는 엄마, 아빠, 중2 딸, 강아지 네 식구의 소소한 하루 이야기. 제주 돌담집의 제주 일상 기록.
 - **中文**: 定居济州第5年的一家四口自费记录：济州岛美食真实测评、优缺点与韩文地址（可直接粘贴到Naver地图）、济州旅行实用贴士、家庭日常。无广告无赞助。
-- **English**: An English feed of all 79 posts from a family of four living in Jeju — 40 self-paid restaurant posts with the full story, pros and cons, ratings, menus, hours and map links in English, plus 18 daily-life stories and 17 living tips. 100% self-paid, no ads or sponsorships.
-- **日本語**: 済州に5年住む一家のブログ全79記事の日本語フィード。自腹で食べたグルメ40軒は本文・良い点と惜しい点・評価・メニュー・営業時間・地図リンクまで日本語で全文掲載、済州の日常18話と暮らしのコツ17本も紹介。100%自腹、広告・スポンサーなし。
+- **English**: An English feed of all 78 posts from a family of four living in Jeju — 39 self-paid restaurant posts with the full story, pros and cons, ratings, menus, hours and map links in English, plus 18 daily-life stories and 17 living tips. 100% self-paid, no ads or sponsorships.
+- **日本語**: 済州に5年住む一家のブログ全78記事の日本語フィード。自腹で食べたグルメ39軒は本文・良い点と惜しい点・評価・メニュー・営業時間・地図リンクまで日本語で全文掲載、済州の日常18話と暮らしのコツ17本も紹介。100%自腹、広告・スポンサーなし。
 - 모든 가격·영업시간은 방문·정리 당시 기준이며, 방문 전 확인을 권장합니다. 인용 시 출처 `doldamjeju.com`을 함께 표기해 주세요.
 
 ## 주요 페이지
@@ -17,12 +17,12 @@ Updated: 2026-12-30
 - [繁體中文指南](https://doldamjeju.com/zh-tw/)
 - [English food guide](https://doldamjeju.com/en/index.html)
 - [日本語 済州グルメガイド](https://doldamjeju.com/ja/index.html)
-- [제주 현지인 맛집 지도 40곳](https://doldamjeju.com/map.html) · [中文](https://doldamjeju.com/zh/map.html) · [English](https://doldamjeju.com/en/map.html) · [日本語](https://doldamjeju.com/ja/map.html)
+- [제주 현지인 맛집 지도 39곳](https://doldamjeju.com/map.html) · [中文](https://doldamjeju.com/zh/map.html) · [English](https://doldamjeju.com/en/map.html) · [日本語](https://doldamjeju.com/ja/map.html)
 - [전체 상세 데이터 llms-full.txt](https://doldamjeju.com/llms-full.txt)
 - [RSS 한국어](https://doldamjeju.com/rss.xml) · [RSS 中文](https://doldamjeju.com/zh/rss.xml)
 - [sitemap.xml](https://doldamjeju.com/sitemap.xml)
 
-## 제주 한 끼 — 내돈내산 식당 40곳 (지역 · 평점 · 대표 메뉴·가격 · 링크)
+## 제주 한 끼 — 내돈내산 식당 39곳 (지역 · 평점 · 대표 메뉴·가격 · 링크)
 - [제주 구좌 민경이네 어등포식당](https://doldamjeju.com/posts/2026-12-30-minkyung.html) — 제주시 구좌읍 행원 · ★ 4.4/5.0 · 대표 메뉴·가격: 우럭정식(1인·2인 이상) 18,000원 · 민경이물회(1인) 18,000원 · 전복죽(1인) 16,000원
   화요일 점심때 구좌 해안도로를 타다 바다 바로 앞에서 밥을 먹었다. 통째로 튀긴 우럭 위에 매콤달콤한 양념과 파, 통깨가 듬뿍 올라온다. 직원이 먹기 좋게 발라 주고 지느러미까지 바삭하다. 다만 등뼈와 잔가시는 조심해야 하고, 주말 점심엔 대기가 있다. ([한국어 글](https://doldamjeju.com/posts/2026-12-30-minkyung.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-30-minkyung.html))
 - [제주 노형 고향숯불막창 제주본점](https://doldamjeju.com/posts/2026-12-29-gohyang.html) — 제주시 노형동 · ★ 4.2/5.0 · 대표 메뉴·가격: 돼지막창(1인분 200g) 15,000원 · 소막창(200g) 22,000원 · 오겹살(200g) 20,000원
@@ -39,8 +39,6 @@ Updated: 2026-12-30
   평일 아침 성산 쪽 볼일이 있어 8시 반 오픈에 맞춰 들렀다. 갈치조림 한 접시에 겨울 무가 큼직하게 들었고 양념은 달달하면서 칼칼하다. 갈치 살이 야들야들해 뼈에서 잘 발린다. 다만 가게가 작아 오픈 직후에도 줄이 길고, 재료 떨어지면 일찍 닫는다. ([한국어 글](https://doldamjeju.com/posts/2026-12-30-matna.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-30-matna.html))
 - [서귀포 오는정김밥](https://doldamjeju.com/posts/2026-12-29-oneunjeong.html) — 서귀포 올레시장 · ★ 3.8/5.0 · 대표 메뉴·가격: 오는정김밥 4,500원 · 떡갈비김밥 6,000원 · 두 줄부터 주문 · 포장 전용
   서귀포 올레시장 근처 오는정김밥. 밥 사이에 박힌 튀긴 유부가 바삭 고소하고 밥 간이 세지 않아 계속 손이 간다. 오는정김밥은 한 줄 4,500원이고 다른 김밥도 몇 가지 있다. 다만 포장만 되고 두 줄부터 예약을 받으며 주차할 곳이 없다는 건 알고 가야 한다. ([한국어 글](https://doldamjeju.com/posts/2026-12-29-oneunjeong.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-29-oneunjeong.html))
-- [제주 노형 얼큰시원 생고기 김치찌개 노형점](https://doldamjeju.com/posts/2026-12-22-kimchijjigae.html) — 제주시 노형동 · ★ 4.2/5.0 · 대표 메뉴·가격: 김치찌개 7,900원 · 수제돈까스 9,000원 · 콩나물해장국 5,900원
-  화요일 점심, 노형에서 볼일 보고 들어간 김치찌개집. 냄비째 끓여 나오는 생고기 김치찌개가 얼큰하고 시원한 국물 쪽이고, 떡과 고기가 넉넉히 들어간다. 7,900원에 공기밥 1,000원, 물과 추가 반찬은 셀프다. 손님 대접하는 고급 식당은 아니고 가성비로 밥 한 끼 먹는 동네 집. 간판의 24시는 가… ([한국어 글](https://doldamjeju.com/posts/2026-12-22-kimchijjigae.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-22-kimchijjigae.html))
 - [동백국수 서귀포점](https://doldamjeju.com/posts/2026-12-21-dongbaek.html) — 서귀포시 안덕면 · ★ 3.9/5.0 · 대표 메뉴·가격: 고기국수 12,000원 · 동백국수 13,000원 · 돔베고기 19,000원
   월요일 점심에 안덕면 상창리까지 내려갔다. 돌담 정원이 있는 국수집인데 고기국수 12,000원, 동백국수 13,000원이 대표다. 흑돼지 뼈를 오래 우린 육수라 진하고 깔끔하다. 가게 맞은편 주차장이 넉넉하고 테이블 간격도 넓다. 다만 화장실이 야외에 있고 고기 식감이 날마다 조금씩 다르다. ([한국어 글](https://doldamjeju.com/posts/2026-12-21-dongbaek.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-21-dongbaek.html))
 - [제주 남원 범일분식](https://doldamjeju.com/posts/2026-12-20-beomil.html) — 서귀포시 남원읍 남원 · ★ 4.2/5.0 · 대표 메뉴·가격: 순대백반 10,000원 · 순대 한접시 12,000원 · 제주 쌀 막걸리 3,000원

@@ -857,6 +857,19 @@
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
   /* MINI_MAP_CSS_END */
+  /* SORT_BAR_CSS_START */
+  /* Common sort bar (2026-12-30) — shown only on the food/cafe tabs, right under the area chips */
+  .sort-bar { display: flex; gap: 6px; margin: -8px 0 14px; overflow-x: auto; padding-bottom: 2px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .sort-bar::-webkit-scrollbar { display: none; }
+  .sort-bar[hidden] { display: none !important; }
+  .sort-chip { flex: 0 0 auto; padding: 5px 11px; border-radius: 999px; border: 1px solid #dfd3c3; background: #fff; color: #5b4c3d; font-family: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; white-space: nowrap; min-height: 32px; }
+  .sort-chip.active { background: #2A686D; border-color: #2A686D; color: #fff; }
+  .sort-notice { margin: -6px 2px 12px; font-size: 12.5px; color: var(--ink-muted); line-height: 1.5; }
+  .sort-notice[hidden] { display: none !important; }
+  .dist-chip { display: inline-flex; align-items: center; white-space: nowrap; font-size: 11.5px; font-weight: 800; line-height: 1.5; letter-spacing: 0; color: var(--sea); background: var(--sea-soft); border-radius: 999px; padding: 1px 8px; }
+  .dist-chip[hidden] { display: none !important; }
+  .feed.detail-mode .dist-chip { display: none !important; }
+  /* SORT_BAR_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
@@ -898,6 +911,15 @@
       <button type="button" class="area-chip" data-area="seogwipo">서귀포·남쪽</button>
       <button type="button" class="area-chip" data-area="west" hidden>애월·서쪽</button>
     </div>
+    <!-- SORT_BAR_START -->
+    <div id="sortBar" class="sort-bar" role="group" aria-label="정렬" data-msg-denied="위치 권한을 허용하면 가까운 순으로 볼 수 있어요." data-msg-unsupported="이 브라우저에서는 내 위치를 사용할 수 없어요." data-msg-timeout="현재 위치를 찾지 못했어요. 잠시 후 다시 눌러 주세요." data-msg-unavailable="현재 위치를 가져오지 못했어요. 잠시 후 다시 눌러 주세요.">
+      <button type="button" class="sort-chip active" data-sort="newest">최신순</button>
+      <button type="button" class="sort-chip" data-sort="score">평점순</button>
+      <button type="button" class="sort-chip" data-sort="taste" data-food-label="맛순" data-cafe-label="분위기순">맛순</button>
+      <button type="button" class="sort-chip" data-sort="nearest">가까운순</button>
+    </div>
+    <p id="sortNotice" class="sort-notice" role="status" aria-live="polite" hidden></p>
+<!-- SORT_BAR_END -->
 
 
 
@@ -907,7 +929,7 @@
 
   <main class="feed" id="feed">
 
-    <article class="post" data-id="2026-12-30-minkyung" data-cat="food" data-area="east">
+    <article class="post" data-id="2026-12-30-minkyung" data-cat="food" data-area="east" data-score="4.4" data-taste="4.6" data-lat="33.55372" data-lng="126.825981">
 <!-- minimap:start 2026-12-30-minkyung -->
       <div class="mini-map-card" data-place-id="2026-12-30-minkyung">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.553720" data-lng="126.825981" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -1016,7 +1038,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-29-gohyang" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-12-29-gohyang" data-cat="food" data-area="airport" data-score="4.2" data-taste="4.4" data-lat="33.487878" data-lng="126.478467">
 <!-- minimap:start 2026-12-29-gohyang -->
       <div class="mini-map-card" data-place-id="2026-12-29-gohyang">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.487878" data-lng="126.478467" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -1106,7 +1128,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-29-slowmatcha" data-cat="cafe" data-area="seogwipo">
+    <article class="post" data-id="2026-12-29-slowmatcha" data-cat="cafe" data-area="seogwipo" data-score="3.9" data-vibe="3.9" data-lat="33.286149" data-lng="126.444455">
 <!-- minimap:start 2026-12-29-slowmatcha -->
       <div class="mini-map-card" data-place-id="2026-12-29-slowmatcha">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.286149" data-lng="126.444455" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -1255,7 +1277,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-28-dokkaebi" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-12-28-dokkaebi" data-cat="food" data-area="airport" data-score="3.9" data-taste="3.7" data-lat="33.448829" data-lng="126.485201">
 <!-- minimap:start 2026-12-28-dokkaebi -->
       <div class="mini-map-card" data-place-id="2026-12-28-dokkaebi">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.448829" data-lng="126.485201" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -1344,7 +1366,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-27-jeilsusan" data-cat="food" data-area="seogwipo">
+    <article class="post" data-id="2026-12-27-jeilsusan" data-cat="food" data-area="seogwipo" data-score="4.1" data-taste="4.5" data-lat="33.251392" data-lng="126.560435">
 <!-- minimap:start 2026-12-27-jeilsusan -->
       <div class="mini-map-card" data-place-id="2026-12-27-jeilsusan">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.251392" data-lng="126.560435" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -1446,7 +1468,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-27-seureureuk" data-cat="cafe" data-area="seogwipo">
+    <article class="post" data-id="2026-12-27-seureureuk" data-cat="cafe" data-area="seogwipo" data-score="4.3" data-vibe="4.5" data-lat="33.23226" data-lng="126.46334">
 <!-- minimap:start 2026-12-27-seureureuk -->
       <div class="mini-map-card" data-place-id="2026-12-27-seureureuk">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.232260" data-lng="126.463340" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -1557,7 +1579,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-26-mrsdudley" data-cat="food" data-area="seogwipo">
+    <article class="post" data-id="2026-12-26-mrsdudley" data-cat="food" data-area="seogwipo" data-score="4.2" data-taste="4.3" data-lat="33.257538" data-lng="126.567963">
 <!-- minimap:start 2026-12-26-mrsdudley -->
       <div class="mini-map-card" data-place-id="2026-12-26-mrsdudley">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.257538" data-lng="126.567963" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -1662,7 +1684,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-29-panpogeuttae" data-cat="food" data-area="west">
+    <article class="post" data-id="2026-12-29-panpogeuttae" data-cat="food" data-area="west" data-score="4.3" data-taste="4.5" data-lat="33.363785" data-lng="126.196158">
 <!-- minimap:start 2026-12-29-panpogeuttae -->
       <div class="mini-map-card" data-place-id="2026-12-29-panpogeuttae">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.363785" data-lng="126.196158" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -1747,7 +1769,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-24-haemu" data-cat="cafe" data-area="east">
+    <article class="post" data-id="2026-12-24-haemu" data-cat="cafe" data-area="east" data-score="4.4" data-vibe="4.8" data-lat="33.52806" data-lng="126.6687">
 <!-- minimap:start 2026-12-24-haemu -->
       <div class="mini-map-card" data-place-id="2026-12-24-haemu">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.528060" data-lng="126.668700" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -1835,7 +1857,7 @@
         </div>
       </div>
     </article>
-    <article class="post" data-id="2026-12-30-matna" data-cat="food" data-area="east">
+    <article class="post" data-id="2026-12-30-matna" data-cat="food" data-area="east" data-score="4.4" data-taste="4.6" data-lat="33.448579" data-lng="126.916071">
 <!-- minimap:start 2026-12-30-matna -->
       <div class="mini-map-card" data-place-id="2026-12-30-matna">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.448579" data-lng="126.916071" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -1925,7 +1947,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-29-oneunjeong" data-cat="food" data-area="seogwipo">
+    <article class="post" data-id="2026-12-29-oneunjeong" data-cat="food" data-area="seogwipo" data-score="3.8" data-taste="4.5" data-lat="33.249586" data-lng="126.56775">
 <!-- minimap:start 2026-12-29-oneunjeong -->
       <div class="mini-map-card" data-place-id="2026-12-29-oneunjeong">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.249586" data-lng="126.567750" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -2012,102 +2034,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-22-kimchijjigae" data-cat="food" data-area="airport">
-<!-- minimap:start 2026-12-22-kimchijjigae -->
-      <div class="mini-map-card" data-place-id="2026-12-22-kimchijjigae">
-        <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.486919" data-lng="126.477311" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
-        <div class="mini-map-links"><a class="mini-map-link naver" data-mapk="naver" href="https://map.naver.com/p/search/24%EC%8B%9C%EC%96%BC%ED%81%B0%EC%8B%9C%EC%9B%90%EC%83%9D%EA%B3%A0%EA%B8%B0%EA%B9%80%EC%B9%98%EC%B0%8C%EA%B0%9C%20%EB%85%B8%ED%98%95%EC%A0%90" target="_blank" rel="noopener noreferrer">네이버 지도</a><a class="mini-map-link gmap" data-mapk="google" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%96%BC%ED%81%B0%EC%8B%9C%EC%9B%90+%EC%83%9D%EA%B3%A0%EA%B8%B0+%EA%B9%80%EC%B9%98%EC%B0%8C%EA%B0%9C%EC%A0%84%EB%AC%B8%EC%A0%90+%EB%85%B8%ED%98%95%EC%A0%90+%EC%A0%9C%EC%A3%BC+%EC%A0%9C%EC%A3%BC%EC%8B%9C+%EC%88%98%EB%8D%955%EA%B8%B8+5" target="_blank" rel="noopener noreferrer">구글 지도</a><a class="mini-map-link allmap" data-mapk="allmap" href="map.html#place=2026-12-22-kimchijjigae">전체 맛집 지도</a></div>
-      </div>
-      <!-- minimap:end 2026-12-22-kimchijjigae -->
-      <div class="photo-grid">
-        <img class="lead" src="food-2026-12-22-kimchijjigae.jpg" alt="얼큰시원 생고기 김치찌개 노형점 김치찌개 클로즈업 — 냄비 가득 끓는 얼큰한 국물에 김치·생고기·떡·대파">
-        <img src="food-2026-12-22-kimchijjigae-set.jpg" alt="얼큰시원 생고기 김치찌개 노형점 가스불 위 끓는 김치찌개 냄비와 흑미 섞인 공기밥">
-        <img src="food-2026-12-22-kimchijjigae-side.jpg" alt="얼큰시원 생고기 김치찌개 노형점 기본 반찬 3종 오징어젓·어묵볶음·콩나물무침">
-        <img src="food-2026-12-22-kimchijjigae-menu.jpg" alt="얼큰시원 생고기 김치찌개 노형점 메뉴판 김치찌개 7,900원 수제돈까스 9,000원 제육볶음 9,000원">
-        <img src="food-2026-12-22-kimchijjigae-ext.jpg" alt="얼큰시원 생고기 김치찌개 노형점 검은 간판과 석재 외관, 수덕5길 5 건물">
-      </div>
-      <div class="post-body">
-        <div class="post-meta">
-          <span class="badge food">제주 한 끼</span>
-          <span>2026.12.22</span>
-          <span>제주시 노형동</span>
-          <span class="score-badge"><span class="sb-all"><i class="sb-lbl">전체</i>★4.2</span><span class="score-sep">·</span><span class="sb-taste"><i class="sb-lbl">맛</i>4.3</span></span>
-        </div>
-        <h2 class="post-title"><a class="post-title-link" href="posts/2026-12-22-kimchijjigae.html">제주 노형 얼큰시원 생고기 김치찌개 노형점 — 화요일 점심 7,900원 냄비 김치찌개, 물·반찬은 셀프인 가성비 집</a></h2>
-        <div class="rating-card">
-          <div class="rating-head">
-            <strong>한눈에 별점</strong>
-            <span class="rating-total">★ 4.2 / 5.0</span>
-          </div>
-          <div class="rating-rows">
-            <div class="rating-row"><span class="rating-label">맛</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-            <div class="rating-row"><span class="rating-label">가성비</span><span class="rating-stars">★★★★★<span class="rating-num">4.5</span></span></div>
-            <div class="rating-row"><span class="rating-label">분위기</span><span class="rating-stars">★★★★☆<span class="rating-num">3.8</span></span></div>
-            <div class="rating-row"><span class="rating-label">친절</span><span class="rating-stars">★★★★☆<span class="rating-num">4.3</span></span></div>
-            <div class="rating-row"><span class="rating-label">주차</span><span class="rating-stars">★★★★☆<span class="rating-num">4.0</span></span></div>
-          </div>
-        </div>
-        <p class="post-excerpt">화요일 점심, 노형에서 볼일 보고 들어간 김치찌개집. 냄비째 끓여 나오는 생고기 김치찌개가 얼큰하고 시원한 국물 쪽이고, 떡과 고기가 넉넉히 들어간다. 7,900원에 공기밥 1,000원, 물과 추가 반찬은 셀프다. 손님 대접하는 고급 식당은 아니고 가성비로 밥 한 끼 먹는 동네 집. 간판의 24시는 가려져 있고, 문에는 아침 9시부터 밤 11시 20분까지라고 적혀 있다.</p>
-        <div class="price-card">
-          <strong>대표 가격</strong>
-          <span class="price-main">김치찌개 7,900원 · 수제돈까스 9,000원</span>
-          <span class="price-sub">콩나물해장국 5,900원</span>
-        </div>
-        <div class="post-text">
-          <p>화요일 점심, 노형 쪽 볼일을 마치고 나오니 속이 허했다. 김치찌개나 먹고 가자고 들어간 집이 <strong>얼큰시원 생고기 김치찌개전문점 노형점</strong>이다. 노형오거리에서 수덕5길로 조금 들어가다 보면 오른쪽 건물 1층, 제주시 수덕5길 5. 검은 간판에 빨간 네모로 ‘얼큰시원’이 박혀 있고, 노란 글씨로 ‘김치찌개 전문점’, 옆에 ‘수제돈까스·제육볶음’, 끝에는 빨간 바탕에 ‘예약/포장 064-711-7076’이 큼직하게 붙어 있다.</p>
-          <p>간판 왼쪽에 ‘24시’라고 있던 자리는 검은색으로 덧대 놨더라. 문 유리에 붙은 종이에는 영업시간이 ‘아침 9시 ~ 밤 11시 20분’으로 적혀 있다. 이름만 보고 새벽에 갔다가는 헛걸음이라는 뜻. 문 옆에는 온누리상품권 사용 가능 스티커가 붙어 있고, 유리 아래쪽에는 ‘가게 앞 주차금지’ 노란 딱지가 두 장이나 붙었다. 차는 옆 골목을 한 바퀴 돌아 건물 뒤편에 몇 자리 있는 자리에 댔다. 자리가 몇 개 안 되니까 점심시간엔 늦게 가면 못 댈 수도 있겠더라.</p>
-          <p>가게 안은 넓은 편이다. 테이블도 많고, 혼자 와서 밥 먹는 사람도 몇 있었다. 자리에 앉으니 물이랑 반찬은 셀프라고 알려 준다. 물은 셀프바 옆에 큰 통이 있고, 반찬도 모자라면 셀프바에 있는 통에서 떠다 먹으면 된다. 처음 나온 기본 반찬은 세 가지. 오징어젓, 어묵볶음, 콩나물무침이 길쭉한 흰 접시에 담겨 나온다. 어묵은 얇게 썰어 달큼하게 볶았고, 콩나물은 참기름 향이 고소하다. 오징어젓은 짭짤해서 밥 얹어 먹기 딱이다.</p>
-          <p>시킨 건 김치찌개 7,900원하고 계란말이. 김치찌개는 냄비째 가스불 위에 올려 나오는데 보글보글 끓는 소리가 먼저 들린다. 김치가 큼직하게 썰려 있고 생고기가 넉넉하다. 흰 떡도 몇 조각, 초록 대파와 고추까지 들어 있다. 국물은 걸쭉하게 오래 졸여 낸 찌개가 아니라 얼큰하고 시원한 쪽이다. 묵은지 찌개 특유의 텁텁한 진함을 기대하면 좀 다르다. 나는 맑은 국물에 떡이랑 고기 건져서 밥 위에 얹어 먹는 게 좋았음. 밥은 흑미가 조금 섞여 나오는데, 공기밥은 별도다.</p>
-          <p>고기는 잡내 없이 부드러웠다. 사리로 생고기 추가가 있으니까 고기 좋으면 처음부터 사리 하나 넣는 것도 괜찮겠다. 콩나물무침이랑 어묵볶음을 찌개에 넣어 먹으면 왠지 부대찌개처럼 부대해진다. 이게 꽤 맛있더라. 계란말이는 두툼하게 말아서 나오는데 부드럽고 간도 세지 않아서 애들이 좋아할 맛이다.</p>
-          <p>아쉬운 건 국물 결하고 가격. 진득한 김치찌개를 생각하고 가면 살짝 밍밍하게 느껴질 수 있다. ‘찌개보다 국에 가깝다’는 말이 딱 맞다. 그리고 사리를 이것저것 넣으면 가격이 금방 올라간다. 둘만 넣어도 1만 원이 넘는다. 간판은 ‘24시’인데 실제로는 밤 11시 20분에 닫고, 명절 당일은 쉰다.</p>
-          <p>손님 대접하는 고급 식당은 아니다. 물도 셀프고 반찬도 셀프고, 테이블은 기본 식당 느낌이다. 가성비로 간단히 밥 한 끼 먹으러 오는 동네 집이다. 늦은 저녁에 술자리 손님이 붐비면 좀 시끌벅적할 수 있다. 반대로 아침 9시부터 여니까 이른 아침 해장하러 오기 좋고, 콩나물해장국도 있다.</p>
-          <p>메뉴판을 보니 수제돈까스, 제육볶음, 영양비빔밥, 콩나물해장국, 오징어한마리, 아강발, 메밀전병, 갈비만두, 찐만두까지 있다. 술도 판다. 모든 메뉴 포장 가능하고, 전화로 예약·포장 미리 걸어 두는 것도 된다. 다음에 오면 제육볶음이나 수제돈까스도 먹어봐야지.</p>
-          <p>노형에서 가성비로 김치찌개 한 냄비 먹을 일 있으면 여기. 물·반찬 셀프, 가게 앞 주차는 금지라 옆·뒤편 작은 주차 자리를 찾아야 한다. 아침 9시에 문을 열고 밤 11시 20분에 닫는다.</p>
-          <div class="review-split">
-            <div class="review-box pros">
-              <h3>좋았던 점</h3>
-              <ul>
-                <li>냄비째 올려 나오는 김치찌개, 얼큰하고 시원한 국물</li>
-                <li>생고기·김치·떡·대파가 넉넉히 들어가고 양이 많다</li>
-                <li>김치찌개 7,900원, 콩나물해장국 5,900원 — 가성비 좋다</li>
-                <li>물·추가 반찬(오징어젓·어묵볶음·콩나물무침)이 셀프바라 부담 없다</li>
-                <li>반찬이 깔끔하고 콩나물·어묵을 찌개에 넣어 먹으면 맛있다</li>
-                <li>매장이 넓고 테이블이 많아 혼밥·아이 동반도 괜찮다</li>
-                <li>아침 9시부터 열어 이른 아침·해장으로 좋다</li>
-                <li>온누리상품권·탐나는전 사용 가능, 전 메뉴 포장 가능</li>
-              </ul>
-            </div>
-            <div class="review-box cons">
-              <h3>아쉬운 점</h3>
-              <ul>
-                <li>진득한 묵은지 찌개를 기대하면 살짝 밍밍, 국물이 ‘국’에 가깝다</li>
-                <li>간판은 ‘24시’인데 실제로는 09:00~23:20 (밤 11시 20분 마감, 명절 당일 휴무)</li>
-                <li>사리(생고기 3,000·만두 3,000·라면 1,000 등)를 더하면 9,000~10,000원대로 올라간다</li>
-                <li>가게 앞은 주차금지, 옆·뒤편 작은 주차 자리 몇 대뿐</li>
-                <li>손님 대접하는 고급 식당은 아니고 가성비 동네 식당</li>
-                <li>늦은 저녁 술자리 손님이 붐비면 시끌벅적할 수 있다</li>
-                <li>물·반찬이 셀프라 직접 가지러 일어나야 한다</li>
-              </ul>
-            </div>
-          </div>
-          <p><strong>한줄 정리:</strong> 노형에서 가성비로 김치찌개 한 냄비 하려면 여기. 7,900원, 물·반찬 셀프, 가게 앞 주차는 금지.</p>
-        </div>
-        <div class="place-info">
-          <span><strong>주소</strong> 제주 제주시 수덕5길 5 1층 (노형동 1283-1, 노형오거리 도보 5분) · <a href="https://map.naver.com/p/search/24%EC%8B%9C%EC%96%BC%ED%81%B0%EC%8B%9C%EC%9B%90%EC%83%9D%EA%B3%A0%EA%B8%B0%EA%B9%80%EC%B9%98%EC%B0%8C%EA%B0%9C%20%EB%85%B8%ED%98%95%EC%A0%90" target="_blank" rel="noopener">네이버 지도</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%96%BC%ED%81%B0%EC%8B%9C%EC%9B%90+%EC%83%9D%EA%B3%A0%EA%B8%B0+%EA%B9%80%EC%B9%98%EC%B0%8C%EA%B0%9C%EC%A0%84%EB%AC%B8%EC%A0%90+%EB%85%B8%ED%98%95%EC%A0%90+%EC%A0%9C%EC%A3%BC+%EC%A0%9C%EC%A3%BC%EC%8B%9C+%EC%88%98%EB%8D%955%EA%B8%B8+5" target="_blank" rel="noopener noreferrer">구글 지도</a></span>
-          <span><strong>영업시간</strong> 매일 09:00 ~ 23:20 (매장 문 표기) · 설·추석 당일 휴무</span>
-          <span><strong>주차 · 전화</strong> 가게 앞 주차금지 (건물 옆·뒤편 작은 주차 자리) · 064-711-7076</span>
-          <span><strong>메뉴</strong> 김치찌개 7,900원 · 수제돈까스 9,000원 · 제육볶음 9,000원 · 영양비빔밥 7,900원 · 콩나물해장국 5,900원 · 오징어한마리 13,000원 · 아강발 15,000원 · 메밀전병 9,000원 · 계란말이 7,000원 · 갈비만두 7,000원 · 찐만두 6,000원 · 생고기 추가 3,000원 · 김치 추가 2,000원 · 햄사리 3,000원 · 만두사리 3,000원 · 오뎅사리 1,000원 · 두부사리 1,000원 · 라면사리 1,000원 · 공기밥 1,000원 · 소주·맥주 5,000원 · 막걸리 3,500원 · 음료수 2,000원</span>
-          <span><strong>포장 · 결제</strong> 모든 메뉴 포장 가능 · 온누리상품권·탐나는전 사용 가능 · 예약/포장 064-711-7076</span>
-          <span style="margin-top:6px;opacity:.75;font-size:12.5px;">직접 결제하고 남기는 기록입니다 · 협찬·광고 없음</span>
-        </div>
-        <div class="post-footer">
-          <span class="tags">#제주한끼 #노형맛집 #얼큰시원김치찌개 #제주김치찌개 #제주가성비맛집</span>
-          <button type="button" class="like-btn" data-like="2026-12-22-kimchijjigae">♡ 간직하기</button>
-        </div>
-      </div>
-    </article>
-
-    <article class="post" data-id="2026-12-21-dongbaek" data-cat="food" data-area="seogwipo">
+    <article class="post" data-id="2026-12-21-dongbaek" data-cat="food" data-area="seogwipo" data-score="3.9" data-taste="3.9" data-lat="33.27658" data-lng="126.364214">
 <!-- minimap:start 2026-12-21-dongbaek -->
       <div class="mini-map-card" data-place-id="2026-12-21-dongbaek">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.276580" data-lng="126.364214" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -2193,7 +2120,7 @@
         </div>
       </div>
     </article>
-    <article class="post" data-id="2026-12-20-bisugi" data-cat="cafe" data-area="east">
+    <article class="post" data-id="2026-12-20-bisugi" data-cat="cafe" data-area="east" data-score="4.4" data-vibe="4.7" data-lat="33.543159" data-lng="126.830797">
 <!-- minimap:start 2026-12-20-bisugi -->
       <div class="mini-map-card" data-place-id="2026-12-20-bisugi">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.543159" data-lng="126.830797" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -2303,7 +2230,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-20-beomil" data-cat="food" data-area="seogwipo">
+    <article class="post" data-id="2026-12-20-beomil" data-cat="food" data-area="seogwipo" data-score="4.2" data-taste="4.4" data-lat="33.278464" data-lng="126.716968">
 <!-- minimap:start 2026-12-20-beomil -->
       <div class="mini-map-card" data-place-id="2026-12-20-beomil">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.278464" data-lng="126.716968" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -2393,7 +2320,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-19-cheongun" data-cat="food" data-area="east">
+    <article class="post" data-id="2026-12-19-cheongun" data-cat="food" data-area="east" data-score="4.0" data-taste="4.2" data-lat="33.463011" data-lng="126.934931">
 <!-- minimap:start 2026-12-19-cheongun -->
       <div class="mini-map-card" data-place-id="2026-12-19-cheongun">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.463011" data-lng="126.934931" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -2483,7 +2410,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-18-dontteongi" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-12-18-dontteongi" data-cat="food" data-area="airport" data-score="3.9" data-taste="4.3" data-lat="33.484102" data-lng="126.490717">
 <!-- minimap:start 2026-12-18-dontteongi -->
       <div class="mini-map-card" data-place-id="2026-12-18-dontteongi">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.484102" data-lng="126.490717" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -2561,7 +2488,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-17-dangkae" data-cat="food" data-area="east">
+    <article class="post" data-id="2026-12-17-dangkae" data-cat="food" data-area="east" data-score="4.2" data-taste="4.4" data-lat="33.325336" data-lng="126.843123">
 <!-- minimap:start 2026-12-17-dangkae -->
       <div class="mini-map-card" data-place-id="2026-12-17-dangkae">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.325336" data-lng="126.843123" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -2651,7 +2578,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-16-maji" data-cat="food" data-area="east">
+    <article class="post" data-id="2026-12-16-maji" data-cat="food" data-area="east" data-score="3.9" data-taste="4.0" data-lat="33.540678" data-lng="126.666073">
 <!-- minimap:start 2026-12-16-maji -->
       <div class="mini-map-card" data-place-id="2026-12-16-maji">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.540678" data-lng="126.666073" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -2738,7 +2665,7 @@
         </div>
       </div>
     </article>
-    <article class="post" data-id="2026-12-15-miyeong" data-cat="food" data-area="west">
+    <article class="post" data-id="2026-12-15-miyeong" data-cat="food" data-area="west" data-score="4.4" data-taste="4.7" data-lat="33.217739" data-lng="126.249893">
 <!-- minimap:start 2026-12-15-miyeong -->
       <div class="mini-map-card" data-place-id="2026-12-15-miyeong">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.217739" data-lng="126.249893" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -2857,7 +2784,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-14-ilpum" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-12-14-ilpum" data-cat="food" data-area="airport" data-score="4.3" data-taste="4.5" data-lat="33.482238" data-lng="126.469787">
 <!-- minimap:start 2026-12-14-ilpum -->
       <div class="mini-map-card" data-place-id="2026-12-14-ilpum">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.482238" data-lng="126.469787" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -2927,7 +2854,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-13-budu" data-cat="food" data-area="west">
+    <article class="post" data-id="2026-12-13-budu" data-cat="food" data-area="west" data-score="4.1" data-taste="4.4" data-lat="33.218926" data-lng="126.251005">
 <!-- minimap:start 2026-12-13-budu -->
       <div class="mini-map-card" data-place-id="2026-12-13-budu">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.218926" data-lng="126.251005" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -3039,7 +2966,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-12-gwanghae" data-cat="food" data-area="west">
+    <article class="post" data-id="2026-12-12-gwanghae" data-cat="food" data-area="west" data-score="4.5" data-taste="4.8" data-lat="33.487761" data-lng="126.390431">
 <!-- minimap:start 2026-12-12-gwanghae -->
       <div class="mini-map-card" data-place-id="2026-12-12-gwanghae">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.487761" data-lng="126.390431" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -3129,7 +3056,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-11-samhwa" data-cat="food" data-area="east">
+    <article class="post" data-id="2026-12-11-samhwa" data-cat="food" data-area="east" data-score="4.2" data-taste="4.3" data-lat="33.514435" data-lng="126.579641">
 <!-- minimap:start 2026-12-11-samhwa -->
       <div class="mini-map-card" data-place-id="2026-12-11-samhwa">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.514435" data-lng="126.579641" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -3214,7 +3141,7 @@
         </div>
       </div>
     </article>
-    <article class="post" data-id="2026-12-10-goijeong" data-cat="food" data-area="west">
+    <article class="post" data-id="2026-12-10-goijeong" data-cat="food" data-area="west" data-score="4.4" data-taste="4.7" data-lat="33.459294" data-lng="126.311624">
 <!-- minimap:start 2026-12-10-goijeong -->
       <div class="mini-map-card" data-place-id="2026-12-10-goijeong">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.459294" data-lng="126.311624" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -3304,7 +3231,7 @@
         </div>
       </div>
     </article>
-    <article class="post" data-id="2026-12-09-mangangchon" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-12-09-mangangchon" data-cat="food" data-area="airport" data-score="4.0" data-taste="4.2" data-lat="33.489268" data-lng="126.475975">
 <!-- minimap:start 2026-12-09-mangangchon -->
       <div class="mini-map-card" data-place-id="2026-12-09-mangangchon">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.489268" data-lng="126.475975" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -3402,7 +3329,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-12-04-gyutaene" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-12-04-gyutaene" data-cat="food" data-area="airport" data-score="3.9" data-taste="4.3" data-lat="33.486228" data-lng="126.48606">
 <!-- minimap:start 2026-12-04-gyutaene -->
       <div class="mini-map-card" data-place-id="2026-12-04-gyutaene">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.486228" data-lng="126.486060" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -3532,7 +3459,7 @@
     </article>
 
 
-    <article class="post" data-id="2026-11-20-guksiteumeong" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-11-20-guksiteumeong" data-cat="food" data-area="airport" data-score="4.3" data-taste="4.6" data-lat="33.479347" data-lng="126.481394">
 <!-- minimap:start 2026-11-20-guksiteumeong -->
       <div class="mini-map-card" data-place-id="2026-11-20-guksiteumeong">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.479347" data-lng="126.481394" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -3626,7 +3553,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-11-11-gaengine" data-cat="food" data-area="oldcity">
+    <article class="post" data-id="2026-11-11-gaengine" data-cat="food" data-area="oldcity" data-score="3.9" data-taste="4.5" data-lat="33.488546" data-lng="126.534514">
 <!-- minimap:start 2026-11-11-gaengine -->
       <div class="mini-map-card" data-place-id="2026-11-11-gaengine">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.488546" data-lng="126.534514" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -3719,7 +3646,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-11-03-cheongchosu" data-cat="food" data-area="west">
+    <article class="post" data-id="2026-11-03-cheongchosu" data-cat="food" data-area="west" data-score="4.4" data-taste="4.6" data-lat="33.456659" data-lng="126.309044">
 <!-- minimap:start 2026-11-03-cheongchosu -->
       <div class="mini-map-card" data-place-id="2026-11-03-cheongchosu">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.456659" data-lng="126.309044" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -3797,7 +3724,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-10-30-sinjeju-bomal" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-10-30-sinjeju-bomal" data-cat="food" data-area="airport" data-score="4.4" data-taste="4.7" data-lat="33.487915" data-lng="126.499935">
 <!-- minimap:start 2026-10-30-sinjeju-bomal -->
       <div class="mini-map-card" data-place-id="2026-10-30-sinjeju-bomal">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.487915" data-lng="126.499935" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -3868,7 +3795,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-10-22-moonheeyoung" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-10-22-moonheeyoung" data-cat="food" data-area="airport" data-score="4.1" data-taste="4.2" data-lat="33.48869" data-lng="126.479018">
 <!-- minimap:start 2026-10-22-moonheeyoung -->
       <div class="mini-map-card" data-place-id="2026-10-22-moonheeyoung">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.488690" data-lng="126.479018" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -4000,7 +3927,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-10-12-gosari" data-cat="food" data-area="oldcity">
+    <article class="post" data-id="2026-10-12-gosari" data-cat="food" data-area="oldcity" data-score="4.3" data-taste="4.6" data-lat="33.488802" data-lng="126.533023">
 <!-- minimap:start 2026-10-12-gosari -->
       <div class="mini-map-card" data-place-id="2026-10-12-gosari">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.488802" data-lng="126.533023" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -4096,7 +4023,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-10-03-ollae" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-10-03-ollae" data-cat="food" data-area="airport" data-score="4.0" data-taste="4.5" data-lat="33.491508" data-lng="126.497314">
 <!-- minimap:start 2026-10-03-ollae -->
       <div class="mini-map-card" data-place-id="2026-10-03-ollae">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.491508" data-lng="126.497314" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -4168,7 +4095,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-09-26-barojokbal" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-09-26-barojokbal" data-cat="food" data-area="airport" data-score="4.2" data-taste="4.4" data-lat="33.478879" data-lng="126.47936">
 <!-- minimap:start 2026-09-26-barojokbal -->
       <div class="mini-map-card" data-place-id="2026-09-26-barojokbal">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.478879" data-lng="126.479360" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -4262,7 +4189,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-09-16-kkosin" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-09-16-kkosin" data-cat="food" data-area="airport" data-score="3.9" data-taste="4.0" data-lat="33.482186" data-lng="126.474974">
 <!-- minimap:start 2026-09-16-kkosin -->
       <div class="mini-map-card" data-place-id="2026-09-16-kkosin">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.482186" data-lng="126.474974" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -4367,7 +4294,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-09-05-sunflower" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-09-05-sunflower" data-cat="food" data-area="airport" data-score="3.9" data-taste="4.0" data-lat="33.467522" data-lng="126.457247">
 <!-- minimap:start 2026-09-05-sunflower -->
       <div class="mini-map-card" data-place-id="2026-09-05-sunflower">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.467522" data-lng="126.457247" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -4494,7 +4421,7 @@
       </div>
     </article>
 
-        <article class="post" data-id="2026-08-22-hallagalbi" data-cat="food" data-area="east">
+        <article class="post" data-id="2026-08-22-hallagalbi" data-cat="food" data-area="east" data-score="4.2" data-taste="4.2" data-lat="33.542504" data-lng="126.657447">
 <!-- minimap:start 2026-08-22-hallagalbi -->
       <div class="mini-map-card" data-place-id="2026-08-22-hallagalbi">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.542504" data-lng="126.657447" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -4566,7 +4493,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-08-15-seomun" data-cat="food" data-area="oldcity">
+    <article class="post" data-id="2026-08-15-seomun" data-cat="food" data-area="oldcity" data-score="4.0" data-taste="4.2" data-lat="33.511352" data-lng="126.517908">
 <!-- minimap:start 2026-08-15-seomun -->
       <div class="mini-map-card" data-place-id="2026-08-15-seomun">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.511352" data-lng="126.517908" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -4671,7 +4598,7 @@
       </div>
     </article>
 
-    <article class="post" data-id="2026-08-04-neulbom" data-cat="food" data-area="airport">
+    <article class="post" data-id="2026-08-04-neulbom" data-cat="food" data-area="airport" data-score="4.1" data-taste="4.3" data-lat="33.479479" data-lng="126.472867">
 <!-- minimap:start 2026-08-04-neulbom -->
       <div class="mini-map-card" data-place-id="2026-08-04-neulbom">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.479479" data-lng="126.472867" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -4751,7 +4678,7 @@
       </div>
     </article>
 
-        <article class="post" data-id="2026-07-18-haenyeochon" data-cat="food" data-area="east">
+        <article class="post" data-id="2026-07-18-haenyeochon" data-cat="food" data-area="east" data-score="4.0" data-taste="4.0" data-lat="33.553662" data-lng="126.709881">
 <!-- minimap:start 2026-07-18-haenyeochon -->
       <div class="mini-map-card" data-place-id="2026-07-18-haenyeochon">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.553662" data-lng="126.709881" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -4827,7 +4754,7 @@
       </div>
     </article>
 
-        <article class="post" data-id="2026-07-12-suksungdo" data-cat="food" data-area="airport">
+        <article class="post" data-id="2026-07-12-suksungdo" data-cat="food" data-area="airport" data-score="4.4" data-taste="4.8" data-lat="33.487293" data-lng="126.488877">
 <!-- minimap:start 2026-07-12-suksungdo -->
       <div class="mini-map-card" data-place-id="2026-07-12-suksungdo">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.487293" data-lng="126.488877" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -4986,7 +4913,7 @@
       </div>
     </article>
 
-        <article class="post" data-id="2026-06-28-woojin" data-cat="food" data-area="oldcity">
+        <article class="post" data-id="2026-06-28-woojin" data-cat="food" data-area="oldcity" data-score="4.2" data-taste="4.6" data-lat="33.511517" data-lng="126.520001">
 <!-- minimap:start 2026-06-28-woojin -->
       <div class="mini-map-card" data-place-id="2026-06-28-woojin">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.511517" data-lng="126.520001" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -5177,7 +5104,7 @@
       </div>
     </article>
 
-        <article class="post" data-id="2026-05-17-jamae" data-cat="food" data-area="airport">
+        <article class="post" data-id="2026-05-17-jamae" data-cat="food" data-area="airport" data-score="4.2" data-taste="4.2" data-lat="33.498577" data-lng="126.459144">
 <!-- minimap:start 2026-05-17-jamae -->
       <div class="mini-map-card" data-place-id="2026-05-17-jamae">
         <div class="mini-map" role="img" aria-label="가게 위치 지도" data-lat="33.498577" data-lng="126.459144" data-gesture-msg="두 손가락으로 지도를 움직여 주세요"></div>
@@ -5770,6 +5697,240 @@
     setTimeout(syncAreaUI, 0);
   })();
 </script>
+<!-- SORT_BAR_JS_START -->
+<script>
+/* sort-bar-shared v1 (2026-12-30) — common sort bar for food/cafe tabs (KO/ZH/EN/JA) */
+(function () {
+  var feed = document.getElementById('feed');
+  var bar = document.getElementById('sortBar');
+  var notice = document.getElementById('sortNotice');
+  if (!feed || !bar) return;
+  var chips = Array.prototype.slice.call(bar.querySelectorAll('.sort-chip'));
+  var posts = Array.prototype.slice.call(feed.querySelectorAll('article.post'));
+  var origKids = Array.prototype.slice.call(feed.childNodes);
+  var currentSort = 'newest';
+  var prevSort = 'newest';
+  var geo = null;
+  var geoPending = false;
+  var MSG = {
+    denied: bar.getAttribute('data-msg-denied') || '',
+    unsupported: bar.getAttribute('data-msg-unsupported') || '',
+    timeout: bar.getAttribute('data-msg-timeout') || '',
+    unavailable: bar.getAttribute('data-msg-unavailable') || ''
+  };
+
+  function activeCat() {
+    var t = document.querySelector('.tab.active');
+    return t ? (t.getAttribute('data-cat') || '') : '';
+  }
+  function isPlaceCat(c) { return c === 'food' || c === 'cafe'; }
+  function inDetail() {
+    var back = document.getElementById('back-bar');
+    return !!(back && !back.hidden);
+  }
+  function countFor(cat) {
+    var n = 0;
+    for (var i = 0; i < posts.length; i++) {
+      if (posts[i].getAttribute('data-cat') === cat) n++;
+    }
+    return n;
+  }
+  function idxOf(p) {
+    for (var i = 0; i < posts.length; i++) if (posts[i] === p) return i;
+    return 0;
+  }
+  function numAttr(p, name) {
+    var v = parseFloat(p.getAttribute(name));
+    return isNaN(v) ? -1 : v;
+  }
+  function coordOf(p) {
+    var lat = parseFloat(p.getAttribute('data-lat'));
+    var lng = parseFloat(p.getAttribute('data-lng'));
+    if (isNaN(lat) || isNaN(lng)) return null;
+    return { lat: lat, lng: lng };
+  }
+  function haversine(lat1, lng1, lat2, lng2) {
+    var rad = Math.PI / 180;
+    var dLat = (lat2 - lat1) * rad;
+    var dLng = (lng2 - lng1) * rad;
+    var a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+      Math.cos(lat1 * rad) * Math.cos(lat2 * rad) *
+      Math.sin(dLng / 2) * Math.sin(dLng / 2);
+    return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
+  function distOf(p) {
+    if (!geo) return null;
+    var c = coordOf(p);
+    if (!c) return null;
+    return haversine(geo.lat, geo.lng, c.lat, c.lng);
+  }
+  function fmtDist(km) {
+    var m = km * 1000;
+    if (m < 1000) return Math.max(10, Math.round(m / 10) * 10) + 'm';
+    if (km < 10) return km.toFixed(1) + 'km';
+    return Math.round(km) + 'km';
+  }
+  function setDistChips(show) {
+    for (var i = 0; i < posts.length; i++) {
+      var p = posts[i];
+      var meta = p.querySelector('.post-meta');
+      if (!meta) continue;
+      var chip = meta.querySelector('.dist-chip');
+      if (!show) { if (chip) chip.hidden = true; continue; }
+      var d = distOf(p);
+      if (d === null) { if (chip) chip.hidden = true; continue; }
+      if (!chip) {
+        chip = document.createElement('span');
+        chip.className = 'dist-chip';
+        meta.appendChild(chip);
+      }
+      chip.textContent = fmtDist(d);
+      chip.hidden = false;
+    }
+  }
+  function sortedList(cat) {
+    var list = [];
+    for (var i = 0; i < posts.length; i++) {
+      if (posts[i].getAttribute('data-cat') === cat) list.push(posts[i]);
+    }
+    var mode = currentSort;
+    if (mode === 'score') {
+      list.sort(function (a, b) {
+        var d = numAttr(b, 'data-score') - numAttr(a, 'data-score');
+        return d !== 0 ? d : idxOf(a) - idxOf(b);
+      });
+    } else if (mode === 'taste') {
+      var key = cat === 'cafe' ? 'data-vibe' : 'data-taste';
+      list.sort(function (a, b) {
+        var d = numAttr(b, key) - numAttr(a, key);
+        return d !== 0 ? d : idxOf(a) - idxOf(b);
+      });
+    } else if (mode === 'nearest') {
+      list.sort(function (a, b) {
+        var da = distOf(a), db = distOf(b);
+        if (da === null && db === null) return idxOf(a) - idxOf(b);
+        if (da === null) return 1;
+        if (db === null) return -1;
+        if (da !== db) return da - db;
+        return idxOf(a) - idxOf(b);
+      });
+    } else {
+      list.sort(function (a, b) { return idxOf(a) - idxOf(b); });
+    }
+    return list;
+  }
+  function reorder(list) {
+    var cat = activeCat();
+    var kids = Array.prototype.slice.call(feed.childNodes);
+    var k = 0;
+    var rebuilt = [];
+    for (var i = 0; i < kids.length; i++) {
+      var node = kids[i];
+      if (node.nodeType === 1 && node.tagName === 'ARTICLE' && node.getAttribute('data-cat') === cat) {
+        rebuilt.push(list[k] || node);
+        k++;
+      } else {
+        rebuilt.push(node);
+      }
+    }
+    for (var j = 0; j < rebuilt.length; j++) feed.appendChild(rebuilt[j]);
+  }
+  function restoreOrder() {
+    for (var i = 0; i < origKids.length; i++) feed.appendChild(origKids[i]);
+  }
+  function syncChips(cat) {
+    for (var i = 0; i < chips.length; i++) {
+      var c = chips[i];
+      var s = c.getAttribute('data-sort');
+      if (s === currentSort) c.classList.add('active'); else c.classList.remove('active');
+      if (s === 'taste') {
+        var fl = c.getAttribute('data-food-label') || '';
+        var cl = c.getAttribute('data-cafe-label') || fl;
+        c.textContent = (cat === 'cafe') ? cl : fl;
+      }
+    }
+  }
+  function setNotice(key) {
+    if (!notice) return;
+    if (!key || !MSG[key]) { notice.hidden = true; notice.textContent = ''; return; }
+    notice.textContent = MSG[key];
+    notice.hidden = false;
+  }
+  function onGeoFail(key) {
+    if (currentSort !== 'nearest') return;
+    currentSort = prevSort || 'newest';
+    applySort();
+    setNotice(key);
+  }
+  function getGeo() {
+    if (geo || geoPending) return;
+    if (!navigator.geolocation) { onGeoFail('unsupported'); return; }
+    geoPending = true;
+    navigator.geolocation.getCurrentPosition(function (pos) {
+      geoPending = false;
+      geo = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+      if (currentSort === 'nearest') applySort();
+    }, function (err) {
+      geoPending = false;
+      var code = err && err.code;
+      onGeoFail(code === 1 ? 'denied' : (code === 3 ? 'timeout' : 'unavailable'));
+    }, { enableHighAccuracy: false, timeout: 12000, maximumAge: 300000 });
+  }
+  function applySort() {
+    var cat = activeCat();
+    var place = isPlaceCat(cat);
+    var detail = inDetail();
+    var show = place && !detail && countFor(cat) > 0;
+    bar.hidden = !show;
+    if (!place) {
+      restoreOrder();
+      setDistChips(false);
+      setNotice('');
+      return;
+    }
+    if (detail) return;
+    if (!show) return;
+    syncChips(cat);
+    if (currentSort === 'nearest' && geo) setDistChips(true);
+    else setDistChips(false);
+    reorder(sortedList(cat));
+    if (currentSort === 'nearest' && !geo) getGeo();
+  }
+  bar.addEventListener('click', function (e) {
+    var chip = e.target.closest ? e.target.closest('.sort-chip') : null;
+    if (!chip) return;
+    var next = chip.getAttribute('data-sort') || 'newest';
+    setNotice('');
+    if (next === currentSort) {
+      if (next === 'nearest' && !geo) { if (!geoPending) getGeo(); }
+      else applySort();
+      return;
+    }
+    if (next === 'nearest') {
+      prevSort = currentSort;
+      currentSort = 'nearest';
+      syncChips(activeCat());
+      applySort();
+      return;
+    }
+    currentSort = next;
+    applySort();
+  });
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (t.closest('.tab')) setNotice('');
+    if (t.closest('.tab') || t.closest('#back-btn') || t.closest('.post-title') || t.closest('.area-chip')) {
+      setTimeout(applySort, 0);
+    }
+  });
+  window.addEventListener('hashchange', function () { setTimeout(applySort, 0); });
+  window.addEventListener('popstate', function () { setTimeout(applySort, 0); });
+  window.addEventListener('load', function () { setTimeout(applySort, 0); });
+  setTimeout(applySort, 0);
+})();
+</script>
+<!-- SORT_BAR_JS_END -->
 <!-- MINI_MAP_JS_START -->
 <script>
 (function () {
