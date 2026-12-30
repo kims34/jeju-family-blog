@@ -1406,6 +1406,14 @@
   /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
   html, body { touch-action: pan-x pan-y; }
 /* ZOOM_LOCK_CSS_END */
+  /* HOME_SHARE_CSS_START */
+  /* Home share pill next to the map pill (2026-12-30, user) */
+  .masthead-top .masthead-actions { grid-area: map; justify-self: start; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; max-width: 100%; }
+  .home-share { appearance: none; display: inline-flex; align-items: center; gap: 5px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); font: inherit; font-size: 12.5px; font-weight: 800; padding: 6px 12px; border-radius: 999px; min-height: 32px; white-space: nowrap; cursor: pointer; transition: transform 0.12s ease; }
+  .home-share:active { transform: scale(0.97); }
+  .home-share-toast { position: fixed; left: 50%; bottom: 26px; transform: translate(-50%, 14px); background: rgba(36, 38, 40, 0.94); color: #FFFFFF; font-size: 13.5px; font-weight: 600; padding: 10px 16px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity 0.18s ease, transform 0.18s ease; z-index: 60; max-width: calc(100% - 28px); text-align: center; }
+  .home-share-toast.show { opacity: 1; transform: translate(-50%, 0); }
+  /* HOME_SHARE_CSS_END */
 
   /* English / Japanese feed additions (same card + feed system as KO/ZH) */
   body { font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Noto Sans JP", "Malgun Gothic", sans-serif; }
@@ -1432,7 +1440,10 @@
   <header class="masthead">
     <div class="masthead-top">
       <h1 class="blog-title">済州 石垣の家</h1>
-      <a class="map-link" href="map.html">🗺️ グルメマップ</a>
+      <div class="masthead-actions">
+        <a class="map-link" href="map.html">🗺️ グルメマップ</a>
+        <button type="button" class="home-share" id="homeShare" data-url="https://doldamjeju.com/ja/" data-copied="リンクをコピーしました！" aria-label="このページを共有">🔗 共有</button>
+      </div>
       <nav class="lang-switch" aria-label="言語">
           <a href="../" class="lang-btn">한국어</a>
           <a href="../zh/" class="lang-btn">中文</a>
@@ -5791,7 +5802,57 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
-</script><script>
+</script>
+<div class="home-share-toast" id="homeShareToast" role="status" aria-live="polite"></div>
+<script>
+/* HOME_SHARE_JS_START */
+(function () {
+  var btn = document.getElementById('homeShare');
+  if (!btn) return;
+  var toast = document.getElementById('homeShareToast');
+  var timer = null;
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+  var url = btn.getAttribute('data-url') || window.location.href;
+  var msg = btn.getAttribute('data-copied') || 'Link copied!';
+  function copyFallback() {
+    var ta = document.createElement('textarea');
+    ta.value = url;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast(msg); } catch (e) { showToast(url); }
+    document.body.removeChild(ta);
+  }
+  function copyUrl() {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { showToast(msg); }, copyFallback);
+    } else {
+      copyFallback();
+    }
+  }
+  btn.addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: document.title, url: url }).catch(function (err) {
+        if (err && err.name === 'AbortError') return;
+        copyUrl();
+      });
+    } else {
+      copyUrl();
+    }
+  });
+})();
+/* HOME_SHARE_JS_END */
+</script>
+<script>
 /* ZOOM_LOCK_JS_START */
 (function(){document.addEventListener('gesturestart',function(e){e.preventDefault();},{passive:false});document.addEventListener('gesturechange',function(e){e.preventDefault();},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&e.cancelable){e.preventDefault();}},{passive:false});})();
 /* ZOOM_LOCK_JS_END */
