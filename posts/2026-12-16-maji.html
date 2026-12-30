@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>마지 — 함덕 수요일 점심, 사골 육수 차돌 쌀국수와 연두부튀김 분짜｜제주 돌담집</title>
 <meta name="description" content="수요일 점심에 함덕 골목 안 쌀국수집에 갔다. 차돌 쌀국수는 12,000원이고 연두부튀김 분짜, 갈비 쌀국수도 있다. 사골 육수가 깔끔하고 차돌박이와 숙주가 듬뿍이다. 줄 서서 주문하는 셀프 시스템에 공기밥은 무료다. 러너 할인 1,000원도 있다. 브레이크가 14:30~17:30이고 일·월은 쉰다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-16-maji.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -297,7 +301,7 @@
           <span class="price-main">차돌 쌀국수 12,000원~13,000원 · 갈비 쌀국수 16,000원</span>
           <span class="price-sub">공기밥 무료</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">쌀국수 한 그릇 12,000~16,000원, 가격 높다</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">쌀국수 가격 높음</span></div>
         <div class="post-text">
           <p>수요일 점심, 함덕해수욕장 근처에 볼 일이 있어서 골목 안으로 들어갔다. 함덕14길 16, 1층에 <strong>마지</strong>가 있다. 간판이 크지 않아서 그냥 지나치기 쉽다. 가게 앞에는 러너 할인 1,000원 안내가 붙어 있다. 최근 3일 안에 3km 이상 달린 기록이 있으면 할인해 준다고 한다.</p>
           <p>시스템이 조금 다르다. 먼저 들어가서 앞에서 주문하고 결제한 다음, 번호를 부르면 받아 오는 셀프 방식이다. 물과 반찬(깍두기·고추 장아찌)도 셀프고 공기밥도 무료다. 처음 가면 조금 헤맬 수 있지만 알면 간단하다.</p>
@@ -626,6 +630,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

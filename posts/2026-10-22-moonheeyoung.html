@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>문희영해물아구찜 노형점 — 콩나물보다 아귀살 가득, 통새우 5마리 올려 포장해 먹은 해물아구찜｜제주 돌담집</title>
 <meta name="description" content="딸이 아구찜 먹고 싶다고 해서 퇴근길에 포장해 온 문희영해물아구찜 노형점. 순살많이에 통새우 5마리를 더하니 아귀살이 넉넉하고 새우도 탱탱했다. 포장이라 튀김 바삭함이 떨어지고 매장 앞 주차는 3대뿐이다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-10-22-moonheeyoung.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">아구찜 소 35,000원 · 중 45,000원</span>
           <span class="price-sub">해물아구찜 중 55,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">포장하면 양념 식어 겉 굳고 튀김 바삭함 떨어짐</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">포장하면 식고 굳음</span></div>
         <div class="post-text">
           <p>딸이 아구찜을 먹고 싶다고 해서 퇴근길에 노형동 월랑로4길 <strong>문희영해물아구찜 노형점</strong>에 들러 포장했다. 천마빌딩 1층이라 찾기 쉽다. 1인 메뉴인 순살많이에 통새우 5마리 추가를 넣었는데, 뚜껑을 열자 붉고 윤기 도는 양념에 콩나물과 아귀살이 가득하고 위로 통새우 다섯 마리가 올라와 있었다. 종이 용기에 담겨 와서 그릇째 식탁에 놓고 먹기 편했다.</p>
           <p>아귀살은 살만 발라낸 순살이라 뼈 골라낼 번거로움이 없다. 콩나물로 부피를 채운 게 아니라 콩나물 사이사이에 아귀살이 꽤 넉넉하다. ‘콩나물보다 아귀가 많은 아구찜’이라는 가게 설명이 과장이 아니었음. 양념은 매콤하지만 자극적이지 않고 감칠맛이 진하다.</p>
@@ -615,6 +619,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

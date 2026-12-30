@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>城山日出峰 清云食堂 — 1994年就在日出峰脚下，带鱼生鱼片到整条带鱼炖锅一桌全齐，价格是景区价｜济州石墙之家</title>
 <meta name="description" content="周六中午，爬完城山日出峰下来吃午饭。这家海产店从1994年起就一直守在日出峰脚下同一个位置。铺在冰上的带鱼生鱼片弹牙不腥，整条带鱼炖锅是甜辣酱汁，里面还有章鱼和鲍鱼。只是炖带鱼(小)45,000韩元、特选套餐2人170,000韩元，确实是景区价。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-19-cheongun.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -295,7 +299,7 @@
           <span class="price-main">炖带鱼(小) 45,000韩元 · 鲍鱼砂锅 15,000韩元</span>
           <span class="price-sub">特选整条带鱼炖锅套餐(2人) 170,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">景区价格——炖带鱼(小)45,000韩元</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">景区价格偏高</span></div>
         <div class="post-text">
           <p>周六中午，我们爬了城山日出峰。孩子走到一半的台阶就嚷嚷累，最后还是跟到了山顶。下山时已经过十二点，肚子饿得咕咕叫。从停车场入口顺着坡往下走30秒，就能看到白墙瓦檐的招牌上写着“청운식당 · 靑雲食堂”。这家店1994年开业，在城山同一个位置守了三十多年。</p>
           <p>走进去，大厅挺宽敞。桌子一排排摆着，靠窗的位置也多。里间还有席地坐的位置，儿童椅也单独备着。能接待团体客人，所以午饭时间游客很快就坐满。一个人也能吃，确实看到有人独自坐着吃。</p>
@@ -628,6 +632,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>济州岛黑猪肉・烤肉8家｜烤黑猪肉・排骨・烤肠 自费实评・附韩文地址｜济州石墙之家</title>
 <meta name="description" content="济州岛黑猪肉与烤肉8家自费实评：熟成黑猪肉、炭火厚切烤肉、烤排骨、蒜香烤肠等，附韩文地址（Naver地图可复制）、参考价格、排队与停车注意事项与真实优缺点。无赞助。">
 <meta name="keywords" content="济州黑猪肉,济州岛黑猪肉,济州烤肉,济州岛烤肉,济州五花肉,济州排骨,济州烤肠,济州岛美食,济州在地人推荐,济州岛自由行,Naver地图,无赞助自费,doldamjeju">
@@ -162,6 +162,10 @@
     .shop-card { grid-template-columns: 1fr; }
     .shop-thumb img { height: auto; aspect-ratio: 16 / 9; min-height: 0; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -315,5 +319,10 @@
 
   <footer class="site-footer">济州石墙之家 · doldamjeju.com/zh/theme/</footer>
 </div>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
+</script>
 </body>
 </html>

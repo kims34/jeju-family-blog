@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>바로족발보쌈 (노형동) — 잡내 없는 쫀득한 족발, 순두부찌개는 서비스｜제주 돌담집</title>
 <meta name="description" content="하루 6번 삶는 제주산 생족을 쓰는 노형동 바로족발보쌈. 잡내 없는 쫀득한 족발에 칼칼한 순두부찌개가 기본으로 나온다. 저녁 웨이팅과 시끌벅적한 분위기, 불족발 식감은 아쉽다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-09-26-barojokbal.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">족발(소/중/대) 31,000 / 36,000 / 42,000원</span>
           <span class="price-sub">족발&불족발(중) 42,000원 · 막국수(소) 7,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">저녁 피크 대기 길고 시끌벅적</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">저녁 피크 대기·북적임</span></div>
         <div class="post-text">
           <p>저녁 메뉴를 놓고 고민하다 결국 족발로 정했다. 노형동 제일고 맞은편 <strong>바로족발보쌈</strong>은 저녁 시간이면 본관·별관이 늘 붐빈다. 하루 6번 나눠 삶는 제주산 생족이라 잡내가 거의 없고 껍질은 쫀득하면서 살코기는 촉촉하다. 메인을 시키면 칼칼한 순두부찌개가 기본으로 나와 느끼함을 잡아 준다.</p>
           <p>이날은 가래떡이 큼직하게 올라간 족발·불족발 반반(중 42,000원)으로 먹었다. 개인적으로는 매운 불족발보다 기본 족발의 부드러움이 낫다. 불족발은 고기가 조금 뻣뻣하게 느껴질 때가 있다. 막국수랑 주먹밥 곁들이면 든든하고.</p>
@@ -610,6 +614,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

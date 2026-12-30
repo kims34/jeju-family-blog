@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>济州旧左 민경이네 어등포식당 — 海边整条炸黑鲪，甜辣酱汁拌饭全吃光｜济州石墙之家</title>
 <meta name="description" content="周二午饭时间在旧左海岸公路开车，正好就在海边吃了顿饭。整条炸黑鲪上铺满甜辣酱汁、葱花和白芝麻，店员会帮忙剔好，连鱼鳍都酥脆。只是中骨和细刺要当心，周末午饭要排队。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-30-minkyung.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">炸黑鲪定食（1人·2人起）18,000韩元 · 民京生鱼片冷汤（1人）18,000韩元</span>
           <span class="price-sub">鲍鱼粥（1人）16,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">中骨粗、细刺多，小孩牙口不好要当心</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">中骨粗、细刺多</span></div>
         <div class="post-text">
           <p>周二午饭时间在旧左办完事出来，肚子正饿。直接回济州市又觉得可惜，就拐上了海岸公路。过了月汀里，紧挨着海边、隔着一条马路就是浪声的地方，就是<strong>민경이네 어등포식당</strong>。招牌上写的是“민경이네 어등포해녀촌”。这家店1999年开门，2017年搬到现在这个位置。</p>
           <p>进去一看，大厅挺宽敞，桌子之间也不挤，整面玻璃窗朝着大海。靠窗坐下，吃饭全程都能看着海。午饭时间也坐了差不多一半，周末12点到1点之间有时要在外面等上15~30分钟。停车场在店前店后都很宽，开大车或租车来也好停。</p>
@@ -625,6 +629,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

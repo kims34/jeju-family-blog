@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>비수기애호가 — 구좌 한동리 해녀작업장 2층, 삼면이 바다인 창가에서 당근주스 한 잔｜제주 돌담집</title>
 <meta name="description" content="일요일 오전, 구좌 한동리 해녀작업장 건물 2층에 있는 카페에 갔다. 창문마다 바다가 액자처럼 걸린 삼면 오션뷰다. 구좌당근주스 8,500원은 설탕 없이 그대로 짜낸 맛이고 구좌당근케이크 8,500원은 담백하고 달지 않다. 건물 앞이나 맞은편 공터에 무료로 댈 수 있는데, 해녀들이 나오는 날엔 건물 앞 주차가 막힌다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-20-bisugi.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -295,7 +299,7 @@
           <span class="price-main">구좌당근주스 8,500원 · 구좌당근케이크 8,500원</span>
           <span class="price-sub">아메리카노 6,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">인기 많아 바다 쪽 좋은 자리 금방 참</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">바다 쪽 자리 금방 참</span></div>
         <div class="post-text">
           <p>일요일 아침, 구좌 쪽으로 드라이브 겸 나갔다. 한동리 해안도로변 해녀작업장 건물 2층이 <strong>비수기애호가</strong>다. 1층은 해녀들이 물질하고 작업하는 공간이라 오토바이가 많이 서 있는 날이면 해녀들이 나오는 날이다. 건물 외관은 조금 허름해서 처음엔 여기가 맞나 싶다. 계단으로 2층 올라가면 생각이 바뀐다.</p>
           <p>2층에 올라서면 창이 삼면이다. 격자 창문마다 바다가 액자처럼 걸려 있다. 날씨 좋은 날에는 바다색이 파랗게 올라오고, 흐린 날도 검은 돌 해안이 보여서 다른 맛이 난다. 실내는 아이보리 톤에 오렌지색 선반이 포인트로 들어가 있다. 운이 좋으면 해녀들이 바다에 들어갔다 나오는 모습도 창밖으로 보인다.</p>
@@ -626,6 +630,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

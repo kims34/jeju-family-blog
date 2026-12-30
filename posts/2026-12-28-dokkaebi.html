@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>제주 도깨비갈비찜 — 도깨비도로 지나다 먹은 갈비탕 한 그릇, 갈비찜은 다음에｜제주 돌담집</title>
 <meta name="description" content="월요일 점심, 도깨비도로 쪽 볼일 보고 들른 노형 도깨비갈비찜에서 갈비탕을 먹었다. 맑은 국물에 고기도 부드럽지만 간이 살짝 짠 편, 기본찬은 정갈하고 김치는 신김치 위주다. 갈비찜은 1인 20,000~26,000원에 공기밥이 별도라 체감 단가는 조금 높은 편.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-28-dokkaebi.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -297,7 +301,7 @@
           <span class="price-main">소갈비찜(간장맛·매운맛·1인) 26,000원 · 돼지갈비찜(1인) 20,000원</span>
           <span class="price-sub">갈비탕 15,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">갈비찜 1인 26,000원·공기밥 별도라 부담</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">1인 26,000원 부담</span></div>
         <div class="post-text">
           <p>월요일 점심, 도깨비도로 쪽 볼일 보고 돌아오는 길에 밥 한 그릇 하자고 들어간 집이 <strong>도깨비갈비찜</strong>이다. 노형동 1100로 2933-20, 회색 벽돌 건물에 도깨비 얼굴 그려진 검은 간판이 딱 붙어 있다. 큰 통창으로 안이 훤히 보이고 매장도 넓어서 혼자 들어가도 별로 어색하지 않더라.</p>
           <p>시킨 건 갈비탕 15,000원. 검은 뚝배기 가득 맑은 국물에 가는 계란지단이 수북하고 파랑 당면, 고기가 몇 덩이 들어 있다. 국물은 기름이 안 떠서 맑고 담백한데, 간이 살짝 짠 느낌은 있었다. 그래서 국물을 다 마시기보다 고기랑 지단 건더기를 건져 먹었더니 딱 좋았음. 고기는 뼈에서 잘 발려서 부드럽고 잡내도 없다. 뚝배기라 끝까지 뜨끈하게 먹은 게 좋았네.</p>
@@ -627,6 +631,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

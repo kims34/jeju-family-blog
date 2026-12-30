@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>우진해장국 — 녹진한 고사리육개장의 원조격, 아침엔 줄 설 각오는 해야 한다｜제주 돌담집</title>
 <meta name="description" content="전날 술 다음 날 아침 해장하러 간 서사로 우진해장국. 고사리와 돼지고기를 오래 끓인 녹진한 고사리육개장(11,000원)이 간판이다. 아침부터 줄이 길고, 피크엔 주차장 입구가 밀리기도 한다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-06-28-woojin.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">고사리육개장 11,000원 · 몸국 11,000원</span>
           <span class="price-sub">녹두빈대떡 17,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">죽 같은 걸쭉한 식감은 호불호 갈림</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">걸쭉한 식감 호불호</span></div>
         <div class="post-text">
           <p>전날 저녁 술을 조금 마신 다음 날 아침, 해장하러 구도심 서사로의 <strong>우진해장국</strong>으로 갔다. 새벽 6시에 문을 여니 이른 시간에도 손님이 꽤 있다. 간판 메뉴는 고사리육개장(11,000원)이다.</p>
           <p>일반적인 맑은 육개장과 달리 고사리랑 잘게 찢은 돼지고기를 오래 끓여 죽처럼 걸쭉하고 녹진하다. 처음 먹으면 꽤 놀랄 수 있는 식감. 바삭한 녹두빈대떡이랑 몸국도 같이 시켜 먹기 좋다.</p>
@@ -609,6 +613,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

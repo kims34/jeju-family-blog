@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>济州岛面条・醒酒汤12家｜猪肉汤面・海螺刀削面・蕨菜解酒汤 自费实评｜济州石墙之家</title>
 <meta name="description" content="济州岛面条与醒酒汤12家自费实评：猪肉汤面（고기국수）、海螺刀削面（보말칼국수）、鸡肉刀削面、蕨菜辣牛肉汤、解酒汤等，附韩文地址（Naver地图可复制）、参考价格与真实优缺点。早餐、醒酒、一个人吃饭都合适，无赞助。">
 <meta name="keywords" content="济州面条,济州猪肉汤面,济州海螺刀削面,济州刀削面,济州醒酒汤,济州解酒汤,济州蕨菜汤,济州早餐,济州岛美食,济州在地人推荐,济州岛自由行,Naver地图,无赞助自费,doldamjeju">
@@ -186,6 +186,10 @@
     .shop-card { grid-template-columns: 1fr; }
     .shop-thumb img { height: auto; aspect-ratio: 16 / 9; min-height: 0; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -395,5 +399,10 @@
 
   <footer class="site-footer">济州石墙之家 · doldamjeju.com/zh/theme/</footer>
 </div>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
+</script>
 </body>
 </html>

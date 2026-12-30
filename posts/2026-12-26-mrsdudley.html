@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>서귀포 미세스더들리 스테이크하우스 — 장점과 아쉬운 점, 있는 그대로｜제주 돌담집</title>
 <meta name="description" content="금요일 저녁 가족끼리 양식 먹자고 포장해 온 서귀포 미세스더들리. 고기는 부드럽고 공간도 넓다. 안심 39,000원·2인 세트 6만~10만 원대라 자주 가긴 부담스럽다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-26-mrsdudley.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -297,7 +301,7 @@
           <span class="price-main">안심스테이크 39,000원 · 폭립 39,900원</span>
           <span class="price-sub">딱새우 크림파스타 18,000원</span>
         </div>
-<div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">안심 39,000원, 2인 세트 6만~10만 원대로 부담</span></div>
+<div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">2인 세트 6만~10만 원</span></div>
 <div class="post-text">
           <p>금요일 저녁. 한 해 마무리 기분도 낼 겸 가족끼리 양식 먹자고 정했다. 구름이도 있고 해서 밖에서 오래 앉아 있기보다는 포장해 와 집에서 먹는 쪽으로. 서귀포 동홍동 주민센터 맞은편, 동홍로99번길 <strong>미세스더들리스테이크하우스</strong>다. 메뉴를 꽤 푸짐하게 담아 왔다.</p>
           <p>고기는 괜찮았다. 황칠숙성 안심 스테이크는 퍽퍽하지 않고 부드러웠고, 바비큐 폭립도 양념이 과하게 자극적이지 않으면서 살이 잘 발렸다. 딱새우 크림파스타, 청귤청 폭립처럼 제주 재료를 양식에 녹인 메뉴도 눈에 띄었고.</p>
@@ -620,6 +624,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

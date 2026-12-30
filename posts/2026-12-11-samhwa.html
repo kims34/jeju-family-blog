@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>삼화수산 — 금요일 저녁 도련동 회 포장집, 한우육회+탕탕이에 멍게회 한 접시｜제주 돌담집</title>
 <meta name="description" content="금요일 저녁, 도련일동 수산물 포장집에 다녀왔다. 한우육회+탕탕이 26,800원, 멍게회 한 접시 15,000원이 시그니처다. 집에서 먹으려면 이만한 데가 없다. 회전율이 빠른 편이라 회가 신선하고 사장님이 친절하다. 건물 뒤 주차는 2~3대뿐이고 월요일은 쉰다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-11-samhwa.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -295,7 +299,7 @@
           <span class="price-main">한우육회+탕탕이 26,800원 · 멍게회 15,000원</span>
           <span class="price-sub">모듬회 한 접시 32,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">건물 뒤 주차 2~3대뿐</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">건물 뒤 주차 2~3대뿐</span></div>
         <div class="post-text">
           <p>금요일 저녁, 집에서 회 먹자고 해서 도련일동까지 나갔다. 건주로6길 52 1층 <strong>삼화수산</strong>이다. 수산물 포장 전문이라 안에서 먹는 자리는 없고, 사서 들고 나오는 가게다. 건물 앞 물탱크에 바다 그림이 크게 그려져 있어서 간판이 없어도 찾기 쉽다.</p>
           <p>안에 들어가면 수족관에 물고기들이 차 있고 매대에 멍게·활새우·해삼·문어·전복에 조개류까지 종류가 많다. 사장님이 아라수산이랑 같은 분이라고 한다. 먹고 싶은 걸 말하면 상태를 보고 무게를 재서 준다. 예약하고 가는 게 안전하고, 금요일 저녁엔 인기 품목이 먼저 나간다.</p>
@@ -624,6 +628,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

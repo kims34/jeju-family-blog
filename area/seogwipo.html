@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>서귀포·남쪽 맛집 모음 — 제주 5년차 내돈내산 5곳｜제주 돌담집</title>
 <meta name="description" content="서귀포·남쪽 미세스더들리 스테이크하우스 내돈내산 실후기. 안심스테이크·폭립·딱새우 크림파스타의 가격과 장단점, 한글 주소(네이버 지도 복붙용), 주차·영업시간까지 정리. 협찬 없음.">
 <meta name="keywords" content="서귀포 맛집,중문 맛집,서귀포 중문 맛집,서귀포 스테이크,서귀포 동홍동 맛집,서귀포 가족식당,서귀포 아이랑,제주 서귀포 맛집,제주 스테이크,제주 내돈내산,네이버 지도,doldamjeju">
@@ -144,6 +144,10 @@
     .shop-card { grid-template-columns: 1fr; }
     .shop-thumb img { height: auto; aspect-ratio: 16 / 9; min-height: 0; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -252,5 +256,10 @@
 
   <footer class="site-footer">제주 돌담집 · doldamjeju.com/area/</footer>
 </div>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
+</script>
 </body>
 </html>

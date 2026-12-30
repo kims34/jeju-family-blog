@@ -2,7 +2,7 @@
 <html lang="zh-Hant" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>濟州島麵條・醒酒湯12家｜豬肉湯麵・海螺刀削麵・蕨菜解酒湯 自費實評｜濟州石牆之家</title>
 <meta name="description" content="濟州島麵條與醒酒湯12家自費實評：豬肉湯麵（고기국수）、海螺刀削麵（보말칼국수）、雞肉刀削麵、蕨菜辣牛肉湯、解酒湯等，附韓文地址（Naver地圖可複製）、參考價格與真實優缺點。早餐、醒酒、一個人吃飯都合適，無贊助。">
 <meta name="keywords" content="濟州麵條,濟州豬肉湯麵,濟州海螺刀削麵,濟州刀削麵,濟州醒酒湯,濟州解酒湯,濟州蕨菜湯,濟州早餐,濟州島美食,濟州在地人推薦,濟州島自由行,Naver地圖,無贊助自費,doldamjeju">
@@ -186,6 +186,10 @@
     .shop-card { grid-template-columns: 1fr; }
     .shop-thumb img { height: auto; aspect-ratio: 16 / 9; min-height: 0; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -395,5 +399,10 @@
 
   <footer class="site-footer">濟州石牆之家 · doldamjeju.com/zh-tw/theme/</footer>
 </div>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
+</script>
 </body>
 </html>

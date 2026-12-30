@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>제주 현지인 맛집 지도 43곳 — 권역별 한눈에 | 제주 돌담집</title>
 <meta name="description" content="제주 5년차 도민 가족이 직접 결제하고 기록한 제주 맛집 43곳을 권역별 지도에 한눈에 정리했습니다. 공항·신제주, 동문시장·구도심, 함덕·동쪽, 서귀포·남쪽, 애월·서쪽 — 별점과 한 줄 요약, 네이버 지도·구글 지도 바로가기까지. 100% 내돈내산, 협찬 없음.">
 <meta name="msvalidate.01" content="7ED9B3EE21A6084DB184BCF44D4295D3">
@@ -504,6 +504,10 @@
     .mp-map, .mini-map,
     .mp-map .leaflet-container, .mini-map .leaflet-container { touch-action: pan-y !important; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="./weather-badge.js" defer></script>
@@ -1476,6 +1480,11 @@
   if (location.hash.indexOf('#place=') === 0) setTimeout(fromHash, 120);
   window.addEventListener('hashchange', fromHash);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

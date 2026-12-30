@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>济州 카페 스르륵 — 江汀海岸路尽头，端着粉红奶盖在二楼落地窗前看海｜济州石墙之家</title>
 <meta name="description" content="周日下午，开到西归浦江汀海岸路刚好到头的地方。路尽头孤零零地开着一家咖啡店。二楼落地窗外就是海浪，人不算多，很安静。핑크슈페너 7,500韩元，司康 4,000韩元。10岁以下儿童勿入，每人需点一杯，周一休息。冬天风是冷，但位置也因此很宽松。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-27-seureureuk.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -296,7 +300,7 @@
           <span class="price-main">핑크슈페너 7,500韩元 · 手冲 7,500韩元</span>
           <span class="price-sub">司康 4,000韩元 · 巴斯克芝士蛋糕 6,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">10岁以下禁入，带孩子不方便</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">10岁以下禁入</span></div>
         <div class="post-text">
           <p>周日下午，和老婆在江汀办完事，顺路兜风开到海岸路尽头。말질로在海边正好到头，这条断头路的尽头上就是<strong>제주카페 스르륵</strong>。石墙上白色的招牌刻着“제주카페 스르륵”，旁边立着一个小小的粉色邮筒。招牌不大，开快了容易错过。</p>
           <p>一楼是柜台和烘豆机的吧台区，二楼是客人座位。楼梯有点陡，上去的时候要小心。一上二楼，整面落地窗就全被海填满。前面不是挡着的，店门口就是海岸路，路那边直接就是大海。阴天海水颜色也很深，看很久也不觉得腻。</p>
@@ -627,6 +631,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

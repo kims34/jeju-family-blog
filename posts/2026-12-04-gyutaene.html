@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>규태네양곱창 본점 — 직접 구워 주는 마늘 양곱창, 가격과 주차는 각오｜제주 돌담집</title>
 <meta name="description" content="노연로 노포 분위기 속에서 다찌 테이블에 앉아 직원분이 구워 주는 양곱창모듬. 마늘 양념 덕분에 잡내가 적고 곱이 꽉 찼다. 양곱창모듬 70,000원 등 가격대와 주차 없음·웨이팅은 감안해야 한다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-04-gyutaene.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">양곱창모듬 70,000원 · 특양 80,000원</span>
           <span class="price-sub">차돌박이 25,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">양곱창모듬 70,000원·특양 80,000원 부담</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">곱창모듬 70,000원</span></div>
         <div class="post-text">
           <p>한 주 마무리한 금요일 저녁, 아내랑 노연로까지 나가 양곱창을 먹기로 했다. <strong>규태네양곱창 본점</strong>은 오래된 동네 노포 분위기가 물씬 난다. 실내가 아담하고 주방을 마주 보는 다찌 테이블 구조라, 앉아 있으면 차돌박이부터 양·곱창·대창·막창까지 직원분이 처음부터 끝까지 알맞은 굽기로 구워 준다. 굽는 걸 신경 안 써도 된다는 게 이 집 제일 큰 장점.</p>
           <p>마늘 양념 덕분에 누린내가 거의 잡혀 있다. 빨리 익는 차돌박이로 입맛을 돋우고, 노릇하게 익은 특양이랑 곱이 꽉 찬 곱창을 특제 소스·상추겉절이에 곁들이면 저녁 한 끼로도 술안주로도 충분하다. 배춧국도 잘 어울리고.</p>
@@ -612,6 +616,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

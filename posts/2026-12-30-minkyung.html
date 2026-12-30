@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>제주 구좌 민경이네 어등포식당 — 바다 앞에서 통째로 튀긴 우럭, 매콤달콤 양념에 밥 다 비웠다｜제주 돌담집</title>
 <meta name="description" content="화요일 점심때 구좌 해안도로를 타다 바다 바로 앞에서 밥을 먹었다. 통째로 튀긴 우럭 위에 매콤달콤한 양념과 파, 통깨가 듬뿍 올라온다. 직원이 먹기 좋게 발라 주고 지느러미까지 바삭하다. 다만 등뼈와 잔가시는 조심해야 하고, 주말 점심엔 대기가 있다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-30-minkyung.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">우럭정식(1인·2인 이상) 18,000원 · 민경이물회(1인) 18,000원</span>
           <span class="price-sub">전복죽(1인) 16,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">등뼈 굵고 잔가시 있어 아이·치아 약한 분 주의</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">잔가시·등뼈 주의</span></div>
         <div class="post-text">
           <p>화요일 점심때 구좌 쪽 볼일을 보고 나오는데 배가 고팠다. 그냥 제주시로 올라가기엔 아쉬워서 해안도로로 빠졌다. 월정리를 지나 바다 바로 앞, 도로 하나 건너면 파도 소리가 들리는 자리에 <strong>민경이네 어등포식당</strong>이 있다. 간판에는 ‘민경이네 어등포해녀촌’이라고 적혀 있다. 1999년에 문을 열어 2017년에 이 자리로 옮긴 집이다.</p>
           <p>들어가 보니 홀이 꽤 넓다. 테이블 간격도 여유 있고, 유리창이 통째로 바다 쪽으로 뚫려 있다. 창가에 앉으면 밥 먹는 내내 바다가 보인다. 점심시간인데도 테이블 절반쯤 차 있었고, 주말 12시에서 1시 사이에는 밖에서 15~30분쯤 기다려야 할 때가 있다. 주차장은 매장 앞뒤로 넓어서 큰 차나 렌터카도 대기 편하다.</p>
@@ -625,6 +629,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>숙성도 제주본점 — 두툼한 숙성 흑돼지와 그릴링, 웨이팅·출차 시간은 체크｜제주 돌담집</title>
 <meta name="description" content="7월 육지에서 온 지인과 간 숙성도 제주본점. 960 숙성 뼈등심·뼈목살을 직원이 직접 구워 준다. 대기와 높은 가격대, 주차 후 15분 내 출차 규정은 미리 알고 가야 한다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-07-12-suksungdo.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">960 숙성 뼈등심(350g) 39,000원 · 960 숙성 뼈목살(350g) 38,000원</span>
           <span class="price-sub">동백 들기름 막국수 10,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">캐치테이블 대기가 길다</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">캐치테이블 대기 길다</span></div>
         <div class="post-text">
           <p>7월, 육지에서 지인이 놀러 와서 저녁으로 제주 흑돼지를 보여 주려고 <strong>숙성도 제주본점</strong>에 갔다. 블루리본 서베이 2026에도 오른 인기 집이다. 캐치테이블로 미리 줄을 서고 갔는데도 대기는 꽤 길었다.</p>
           <p>대표 메뉴는 960시간 숙성한 뼈등심(350g 39,000원)과 뼈목살. 두툼한 두께에 육즙이 살아 있고, 직원이 처음부터 끝까지 알맞게 구워 줘서 굽는 스트레스가 없다. 명란젓·갈치속젓 곁들임이랑 동백 들기름 막국수, 갈치속젓볶음밥 조합도 잘 어울림.</p>
@@ -610,6 +614,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>성산일출봉 청운식당 — 1994년부터 성산일출봉 아래, 갈치회·통갈치조림 한 상에 값은 관광지값｜제주 돌담집</title>
 <meta name="description" content="토요일 낮, 성산일출봉에 올랐다가 내려와 점심을 먹었다. 1994년부터 성산일출봉 바로 아래 자리를 지킨 해물당이다. 얼음 올린 접시에 나오는 갈치회는 쫄깃하고 비리지 않다. 통갈치조림은 매콤한 양념에 문어·전복까지 들어간다. 다만 갈치조림(소) 45,000원, 특선 세트 2인 170,000원이라 값은 관광지값이다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-19-cheongun.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -294,7 +298,7 @@
           <span class="price-main">갈치조림(소) 45,000원 · 전복뚝배기 15,000원</span>
           <span class="price-sub">특선 통갈치조림세트(2인) 170,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">관광지 가격 — 갈치조림 소 45,000원</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">관광지 한복판 가격</span></div>
         <div class="post-text">
           <p>토요일 낮, 성산일출봉에 올랐다. 딸은 중간 계단에서 힘들다고 투덜댔지만 결국 정상까지 따라왔다. 내려오니 열두 시가 넘었고 배에서 소리가 났다. 주차장 입구에서 오르막을 따라 30초만 내려오면, 기와 처마 밑에 ‘청운식당 · 靑雲食堂’ 간판을 단 흰 건물이 보인다. 1994년에 문을 열어 성산에서만 30년 넘게 같은 자리를 지킨 집이다.</p>
           <p>안으로 들어가니 홀이 꽤 넓다. 테이블이 여러 줄로 놓여 있고 창가 자리도 많다. 안쪽에는 좌식 자리도 있고 아기의자도 따로 있다. 단체 손님을 받을 수 있을 만큼 크다 보니 점심때는 관광객이 금세 채워진다. 1인 식사도 되고, 혼자 앉아 먹는 사람도 눈에 띄었다.</p>
@@ -628,6 +632,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

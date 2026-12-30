@@ -2,7 +2,7 @@
 <html lang="zh-Hant" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>咸德・東部美食合集（8家）｜濟州島美食 自費實評・附韓文地址</title>
 <meta name="description" content="濟州咸德海水浴場附近的漢拿排骨總店 自費實評：600g/1kg高性價比烤排骨與寬敞免費停車場，附韓文地址（Naver地圖可複製）、參考價格與真實優缺點。無贊助。">
 <meta name="keywords" content="咸德美食,咸德海水浴場美食,濟州東部美食,朝天邑美食,濟州島美食,濟州島自由行,濟州烤排骨,濟州黑豬肉,濟州在地人推薦,Naver地圖,無贊助自費,doldamjeju">
@@ -163,6 +163,10 @@
     .shop-card { grid-template-columns: 1fr; }
     .shop-thumb img { height: auto; aspect-ratio: 16 / 9; min-height: 0; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -316,5 +320,10 @@
 
   <footer class="site-footer">濟州石牆之家 · doldamjeju.com/zh-tw/area/</footer>
 </div>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
+</script>
 </body>
 </html>

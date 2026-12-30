@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>꼬신김밥 노형점 — 自家腌萝卜和油豆腐，清爽的一卷｜济州石墙之家</title>
 <meta name="description" content="送女儿上学后顺路去的 노형동 꼬신김밥。用自家腌的萝卜、油豆腐、黄瓜、胡萝卜，现点现卷，清爽不腻。꼬신김밥 3,500 韩元，配自助拉面或汤年糕正好。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-09-16-kkosin.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">招牌 꼬신김밥 3,500韩元 · 芝士炸猪排 5,000韩元</span>
           <span class="price-sub">汤年糕 5,500韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">想要重口紫菜包饭会觉得淡</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">紫菜包饭口味偏淡</span></div>
         <div class="post-text">
           <p>送女儿上学、上班前还有点空，就去老衡洞小巷的<strong>꼬신김밥 노형점</strong>吃了早饭。不用普通腌黄萝卜，而是自家腌的萝卜、油豆腐、黄瓜、胡萝卜和鸡蛋，现点现卷。饭不咸，先尝到的是清爽。</p>
           <p>配汤年糕（5,500 韩元）或自助拉面（3,500 韩元）正合适。反过来，想要火腿、蟹棒满满的重口小吃店紫菜包饭，或者酸甜黄萝卜那种，可能会觉得淡。黄瓜和醋饭的组合也看人。以外带为主，不另送汤或小菜，也没有专用停车场。周日休息，周二、周五是 9 点到 3 点。</p>
@@ -612,6 +616,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

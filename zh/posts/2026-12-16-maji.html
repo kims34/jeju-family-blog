@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>마지 — 咸德周三午饭，牛骨汤的차돌 쌀국수配연두부튀김 분짜｜济州石墙之家</title>
 <meta name="description" content="周三中午去了咸德巷子里的越南米粉店。차돌 쌀국수 12,000韩元，还有연두부튀김 분짜、갈비 쌀국수。牛骨汤清爽，烤牛肉片和豆芽给得很足。先排队点餐的自主模式，米饭免费。跑者有1,000韩元优惠。午休14:30~17:30，周日、周一休息。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-16-maji.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -298,7 +302,7 @@
           <span class="price-main">차돌 쌀국수 12,000~13,000韩元 · 갈비 쌀국수 16,000韩元</span>
           <span class="price-sub">米饭免费</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">一碗米粉12,000~16,000韩元，价格偏高</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">米粉价格偏高</span></div>
         <div class="post-text">
           <p>周三中午，因为在咸德海水浴场附近有事，拐进了巷子里。함덕14길 16 一楼就是<strong>마지</strong>。招牌不大，很容易开过。店门口贴着跑者优惠1,000韩元的告示，说是最近3天内跑过3公里以上记录的话能便宜1,000韩元。</p>
           <p>点单方式有点不同。先进去在前面点餐付款，叫到号自己去取的自助方式。水和泡菜（萝卜块、辣椒酱菜）也是自助，米饭免费。第一次去可能有点绕，知道了就很简单。</p>
@@ -626,6 +630,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>해무 — 咸德石仓库咖啡店，每半小时涌起一次海雾的长桌前喝一杯롱 블랙｜济州石墙之家</title>
 <meta name="description" content="周四过了午饭，躲风钻进咸德巷子里的石仓库咖啡店。进去后长条瓷砖桌中央流着海浪影像，每到整点和半点地面会涌起白雾。롱 블랙 6,000韩元、바스크 치즈케이크 6,000韩元。院子里只能停三辆左右的车，周二休息，去之前最好确认。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-24-haemu.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -297,7 +301,7 @@
           <span class="price-main">롱 블랙 6,000韩元 · 바스크 치즈케이크 6,000韩元</span>
           <span class="price-sub">플랫 크림 7,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">院子只能停3辆，其余停对面路边</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">院子仅停3辆车</span></div>
         <div class="post-text">
           <p>周四吃完午饭，躲风钻进了咸德的小巷。离咸德海水浴场不远的함덕남4길，石墙之间有一栋低矮的石仓库。门上小小写着“해무”，开快了可能就错过了。外面看只是老石仓，走进去气氛完全不一样。</p>
           <p>里面以一张长长的瓷砖桌为中心，窗边座位和桌子围在四周。桌子中央像屏幕一样发光，上面流着海浪画面，时候一到就涌起白雾。雾在整点和半点各出来大约五分钟。坐着等一会儿，雾会从地面慢慢升起来盖住桌面。</p>
@@ -627,6 +631,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

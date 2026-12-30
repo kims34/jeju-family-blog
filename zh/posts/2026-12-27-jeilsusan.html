@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>西归浦 제일수산횟집 — 活青花鱼刺身又香又糯，价格和停车先心里有数｜济州石墙之家</title>
 <meta name="description" content="周日下午在西归浦偶来市场附近吃的 제일수산횟집 活青花鱼刺身。不腥、又香又糯，小菜也给得多。就是 6万~12万韩元的价格、晚饭排队、停车要5点以后才好停，去之前心里得有数。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-27-jeilsusan.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">活青花鱼刺身 中 70,000韩元 · 小 60,000韩元</span>
           <span class="price-sub">大 90,000韩元 · 特大 120,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">小份60,000韩元起，不便宜且不含炖鱼</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">小份60,000韩元起</span></div>
         <div class="post-text">
           <p>周日下午跟老婆去西归浦偶来市场逛了一圈，晚饭定下来吃青花鱼刺身。店就在离市场几步路的 중앙로79번길 巷子里，<strong>제일수산횟집</strong>。下午 4 点才开门，只做晚市，我们早早过去占座等着。点完单师傅从水槽里现抓青花鱼处理，刺身大概 20~30 分钟才上。这中间贻贝汤、饺子、白泡菜、玉米芝士、青花鱼寿司一样样先端上来，倒也不无聊。</p>
           <p>主角是<strong>活青花鱼刺身</strong>。肉厚，表面油亮亮的。几乎不腥，又香又糯。把苏子叶上的鱼片配上<strong>调味饭、韭菜凉拌、海苔</strong>包着吃，咸香的饭和脆韭菜正好压住腻。单吃鱼、换着花样包着吃，都挺有意思。</p>
@@ -617,6 +621,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

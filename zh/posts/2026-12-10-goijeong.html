@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>济州涯月 고이정 — 大麦秸秆火初烤的黑猪肉厚切，店员全程帮烤｜济州石墙之家</title>
 <meta name="description" content="初冬傍晚去涯月汉潭海边吹风，顺路进了这家店。用大麦秸秆火初烤过的黑猪梅花肉和五花肉又厚又嫩，店员全程帮忙烤，一直开到半夜12点。只是근고기 600g 75,000韩元，价格偏高一点，最后几块肉会放凉。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-10-goijeong.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -296,7 +300,7 @@
           <span class="price-main">最上厚切黑猪근고기（3~4人 600g）75,000韩元 · 最上黑猪梅花肉/五花肉（2~3人 400g）53,000韩元</span>
           <span class="price-sub">最上济州猪颈肉（150g）22,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">价格偏高——400g 53,000韩元起</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">400g 53,000韩元</span></div>
         <div class="post-text">
           <p>初冬的傍晚，在涯月办完事，就开车往汉潭海边去了。想着出来吹吹风，顺便吃了晚饭再回去，进的这家店就是<strong>고이정</strong>。涯月路6号，就在进汉潭海边的路口入口，从大路上一眼就能看见。招牌旁边写着“제주보리짚불구이 · KOREAN B.B.Q | 黑猪专卖店”。</p>
           <p>进去一看，大厅还挺宽敞。桌子之间隔得开，不太用在意旁边的人。深色调的装修，灯光也比较柔和。只是人多的时候会变得挺吵。周末晚上去的话，提前订位会舒服些。</p>
@@ -629,6 +633,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

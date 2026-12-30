@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>奎泰家烤牛肚牛肠总店 — 店员全程代烤的蒜香牛肠，价格和停车要有数｜济州石墙之家</title>
 <meta name="description" content="노연로 老店氛围，坐在吧台位由店员全程代烤的 양곱창모듬。蒜味腌料压住腥味，곱창 里곱满。但 양곱창모듬 70,000 韩元起、没有停车场、晚市要等位，心里先有个数。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-04-gyutaene.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">牛肚肠拼盘 70,000韩元 · 特牛肚 80,000韩元</span>
           <span class="price-sub">肥牛 25,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">牛肚肠拼盘70,000·特牛肚80,000韩元偏贵</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">牛肠拼盘70,000起</span></div>
         <div class="post-text">
           <p>周五晚上，跟老婆去 노연로 吃烤牛肠。규태네양곱창 本店是老店气氛，店面不大，是面对厨房的吧台位。一坐下，从차돌박이到양·곱창·대창·막창，店员从头到尾按火候烤好，不用自己操心——这是这家最大的好处。</p>
           <p>蒜味腌料把腥味压得很好。先用熟得快的차돌박이开胃，再把烤得焦黄的특양和满是곱的곱창配上特制酱和상추겉절이吃，当晚饭或下酒菜都够。배춧국 也很搭。</p>
@@ -612,6 +616,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

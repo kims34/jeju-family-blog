@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>新济州 연동 돈떵이 — 炭火香浓的근고기，停车就别想了｜济州石墙之家</title>
 <meta name="description" content="新济州 연동 巷子里的炭火근고기 店。근고기 600g 45,000 韩元，炭火味足的목살·오겹살 配멜젓 很香。没地方停车，加肉一份太多，这个提前有个数。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-18-dontteongi.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">白猪近肉 600g 45,000韩元 · 黑猪 600g 57,000韩元</span>
           <span class="price-sub">泡菜锅 6,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">没有专用停车场，연동小巷开车不方便</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">没有专用停车场</span></div>
         <div class="post-text">
           <p>下班后想在 연동 吃晚饭，排队的游客黑猪肉店不想等，就拐进了巷子里的<strong>돈떵이</strong>。一进门，本地客人热热闹闹的老店气氛先扑面过来。这种店待着舒服。</p>
           <p>肉在后厨先烤过一遍才上桌，坐下只要把表面烤到焦黄。목살 纹理紧实，肥瘦正好；오겹살 弹牙。烤盘一边咕嘟咕嘟煮着的멜젓里放点青阳辣椒，蘸着吃，不腥，鲜味一下出来。配葱丝和豆芽也很搭。백돼지 근고기 600g 45,000 韩元，在新济州中心这价不算贵。</p>
@@ -616,6 +620,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

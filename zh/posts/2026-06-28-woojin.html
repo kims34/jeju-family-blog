@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>우진해장국 — 浓稠蕨菜牛肉汤的老字号，早上排队要有准备｜济州石墙之家</title>
 <meta name="description" content="前一天喝了点酒，第二天早上解酒去的 서사로 우진해장국。蕨菜和猪肉熬得浓稠的 고사리육개장（11,000 韩元）是招牌。从早上就排长队、停车位紧张，要有心理准备。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-06-28-woojin.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">蕨菜肉丝汤 11,000韩元 · 海藻猪肉汤 11,000韩元</span>
           <span class="price-sub">绿豆煎饼 17,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">像粥一样浓稠的口感分人</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">浓稠口感分人喜好</span></div>
         <div class="post-text">
           <p>前一天晚上喝了点酒，第二天早上解酒去了旧城区 서사로 的<strong>우진해장국</strong>。凌晨 6 点开门，这么早客人已经不少。招牌是 고사리육개장（11,000 韩元）。</p>
           <p>和一般的清汤육개장 不同，蕨菜和撕碎的猪肉熬得久，像粥一样浓稠滑口。第一次吃会有点意外。香脆的绿豆煎饼和몸국也值得一起点。</p>
@@ -611,6 +615,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

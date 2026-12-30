@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>西归浦 Mrs. Dudley 牛排馆 — 打包回家吃的一顿，优点和不足都写下来｜济州石墙之家</title>
 <meta name="description" content="周五晚上一家人想吃西餐，打包了西归浦 Mrs. Dudley 的牛排和烤肋排。肉嫩、地方也宽敞，但菲力 39,000 韩元、双人套餐 6~10 万韩元，不是随便能去的价。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-26-mrsdudley.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -298,7 +302,7 @@
           <span class="price-main">菲力 39,000韩元 · 肋排 39,900韩元</span>
           <span class="price-sub">角虾奶油意面 18,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">菲力39,000韩元、双人套餐6~10万，价格不轻</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">双人套餐6~10万韩元</span></div>
         <div class="post-text">
           <p>周五晚上，想着一年快收尾了，一家人吃顿西餐吧。家里还有云朵，不想在外面坐太久，就打包回家吃。店在西归浦东烘洞居民中心对面、동홍로99번길 的<strong>미세스더들리스테이크하우스</strong>（Mrs. Dudley Steakhouse）。一次点了不少。</p>
           <p>肉还不错。黄漆熟成菲力不柴、很嫩；烤肋排酱不冲，肉一碰就脱骨。角虾奶油意面、青橘酱肋排这种把济州食材放进西餐的菜，也挺有意思。</p>
@@ -619,6 +623,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

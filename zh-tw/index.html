@@ -2,7 +2,7 @@
 <html lang="zh-Hant" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>濟州島美食指南（繁體中文）｜濟州島自由行・濟州在地人推薦・無贊助自費</title>
 <meta name="description" content="定居濟州第5年的一家四口自費實評：濟州島美食39家，含機場·新濟州、東門市場·舊市區、西歸浦·南部、咸德、涯月等地餐廳的優缺點、韓文地址（可直接貼到Naver地圖）、參考價格與評分。無贊助自費，濟州島自由行在地人推薦。">
 <meta name="keywords" content="濟州島美食,濟州島自由行,濟州在地人推薦,無贊助自費,Naver地圖,濟州機場附近美食,新濟州美食,蓮洞美食,老衡洞美食,東門市場美食,西歸浦美食,咸德美食,濟州島必吃,濟州黑豬肉,濟州海螺刀削麵,濟州豬肉湯麵,濟州島旅遊攻略,doldamjeju">
@@ -360,6 +360,10 @@
   .area-section .hub-list { display: grid; gap: 14px; }
   .tw-note { margin: 18px 0 0; padding: 12px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; font-size: 13px; color: var(--ink-muted); }
   .tw-note a { color: var(--sea); font-weight: 700; text-decoration: none; }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -973,5 +977,10 @@
 
   <footer class="site-footer">濟州石牆之家 · doldamjeju.com/zh-tw/ · <a href="../zh/about.html">關於</a> · <a href="../zh/privacy.html">隱私政策</a> · <a href="../zh/contact.html">聯絡</a> · <a href="../en/">English food guide</a> · <a href="../zh/rss.xml">RSS</a></footer>
 </div>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
+</script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>함덕 한라갈비 본점 — 600g·1kg 가성비 갈비와 넓은 주차장, 골목 위치는 체크｜제주 돌담집</title>
 <meta name="description" content="8월 함덕 물놀이 뒤 들른 한라갈비 함덕본점. 제주 생갈비 600g 36,000원, 48숙성 양념갈비 1kg 35,000원에 전용 주차장이 20대 넘는다. 다만 주유소 옆 골목 안쪽이라 초행길엔 간판을 잘 봐야 한다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-08-22-hallagalbi.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">제주 생갈비(600g) 36,000원 · 48숙성 양념갈비(1kg) 35,000원</span>
           <span class="price-sub">두툼 흑돼지(600g) 43,500원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">주유소 골목 안쪽, 초행길엔 간판 잘 봐야</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">주유소 골목 안쪽</span></div>
         <div class="post-text">
           <p>8월, 딸 방학 때 함덕해수욕장에서 물놀이하고 나서 저녁으로 들른 <strong>한라갈비 함덕본점</strong>이다. 2026년 3월에 문을 연 신생 매장인데 건물 안팎으로 전용 주차장이 20대 넘게 있어서 차로 가기 편했다.</p>
           <p>제주 생갈비(600g) 36,000원, 48숙성 양념갈비(1kg) 35,000원으로 함덕 기준 양 대비 가격이 괜찮다. 고사리가 들어간 흑돼지 김치찌개나 명태 비빔 회냉면 같은 사이드도 잘 어울림. 룸·단체석·셀프바·유아의자까지 있어 가족 외식에 무난하다.</p>
@@ -610,6 +614,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>东门市场·旧市区美食合集（4家）｜济州岛美食 自费实评・附韩文地址</title>
 <meta name="description" content="济州东门市场·旧市区二徒二洞·三徒二洞·龙潭一洞4家自费实评合集：海螺刀削面、蕨菜辣牛肉汤、猪肉汤面、西门市场预约制熟成刺身Omakase，附韩文地址（Naver地图可复制）、参考价格与真实优缺点。无赞助。">
 <meta name="keywords" content="东门市场美食,济州东门市场美食,旧市区美食,二徒美食,济州旧市区美食,济州市美食,济州岛美食,济州在地人推荐,济州海螺刀削面,济州解酒汤,济州蕨菜汤,西门市场美食,济州岛自由行,Naver地图,无赞助自费,doldamjeju">
@@ -139,6 +139,10 @@
     .shop-card { grid-template-columns: 1fr; }
     .shop-thumb img { height: auto; aspect-ratio: 16 / 9; min-height: 0; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -236,5 +240,10 @@
 
   <footer class="site-footer">济州石墙之家 · doldamjeju.com/zh/area/</footer>
 </div>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
+</script>
 </body>
 </html>

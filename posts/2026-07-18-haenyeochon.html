@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>구좌 해녀촌 — 바다 보며 먹는 매콤새콤 회국수, 오션뷰와 넓은 주차가 좋다｜제주 돌담집</title>
 <meta name="description" content="7월 중순 구좌 드라이브하다 들른 동복리 해녀촌. 해녀회가 운영하는 집이라 회가 신선하고, 회국수 13,000원에 굵은 면과 매콤새콤 양념, 회와 채소가 어우러진다. 점심 웨이팅과 북적이는 홀은 참고하자.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-07-18-haenyeochon.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">회국수 13,000원 · 성게국수 15,000원</span>
           <span class="price-sub">모듬물회 18,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">점심엔 관광객·가족 단위로 붐비고 대기 생김</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">점심엔 관광객·가족 붐빔</span></div>
         <div class="post-text">
           <p>7월 중순, 구좌 쪽으로 드라이브 삼아 나갔다가 점심으로 들른 동복리 해녀촌이다. 바다가 바로 앞에 보이는 자리. 동복리 해녀회에서 직접 운영하는 집이라 해녀들이 잡은 횟감을 계절에 따라 회국수로 낸다. 매장 앞에 넓은 무료 주차장이 있어 차로 가기 편하다.</p>
           <p>회국수(13,000원)는 커다란 접시에 굵은 중면을 깔고 새콤매콤한 양념장을 듬뿍 끼얹은 뒤 회랑 상추·채소를 넉넉하게 올려 낸다. 면은 쫄면처럼 쫄깃하고 양념은 자극적이기보다 감칠맛이 살아 있다. 회는 쫀득하고 비린 맛 없음. 아삭한 채소랑 비벼 먹으니 한여름에도 입맛이 살아났다.</p>
@@ -614,6 +618,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

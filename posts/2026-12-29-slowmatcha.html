@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>슬로우 말차 — WE호텔 제주 2층 말차 전문점, 정원 뷰 통창 앞에서 마신 말차 라떼｜제주 돌담집</title>
 <meta name="description" content="화요일 오전, 1100로변 WE호텔 제주 2층에 있는 말차 전문 카페에 들렀다. 통창 밖으로 정원과 숲이 펼치지고, 말차 라떼는 마일드·딥그린·스모키 세 가지 중에 고른다. 시그니처인 슬로우 말차 라떼가 6,500원이고, 디저트로 말차 유자 몽블랑이 있다. 호텔 주차장을 그대로 써서 주차도 편하다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-29-slowmatcha.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -295,7 +299,7 @@
           <span class="price-main">슬로우 말차 라떼 6,500원 · 말차 유자 몽블랑 11,000원</span>
           <span class="price-sub">아메리카노 5,500원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">라떼 6,500원·몽블랑 11,000원, 가격 높다</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">음료·디저트 가격 높음</span></div>
         <div class="post-text">
           <p>화요일 오전, 서귀포 쪽 일찍 나갈 일이 있어서 1100로를 타고 내려가다 WE호텔 제주에 들렀다. 2층에 <strong>슬로우 말차</strong>가 있다. 호텔에 묵지 않아도 이용할 수 있고, 호텔 주차장에 차를 대면 무료다. 에스컬레이터를 타고 올라가면 통짜 유리창 앞에 카페가 나온다.</p>
           <p>창밖은 바다가 아니라 정원이다. 잔디와 나무, 산책로가 통유리로 그대로 들어온다. 층고가 높아서 답답하지 않고 테이블 간격도 넓다. 창가 자리는 해가 잘 들어 낮에는 좀 따뜻한 편이다. 원목과 베이지 톤 인테리어에 그릇과 말차 도구가 진열되어 있어서 구경하는 재미가 있다.</p>
@@ -627,6 +631,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>济州西门水产 — 藏在西门市场里的预约制熟成刺身Omakase｜济州石墙之家</title>
 <meta name="description" content="西门公设市场里的 제주서문수산 是电话预约制的熟成刺身套餐。熟成刺身可以直接吃，也能放在醋饭上做自助寿司。套餐上得快、要预付定金、市场入口不好找，这些先知道。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-08-15-seomun.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">特选套餐(1人) 100,000韩元 · 基本套餐 2人 150,000韩元</span>
           <span class="price-sub">3人 220,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">上菜快，想慢慢喝酒会有点赶</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">上菜快，慢慢喝会赶</span></div>
         <div class="post-text">
           <p>跟老婆想安静吃顿晚饭，提前打电话预约的地方。西门公设市场里的 서문로4길 <strong>제주서문수산</strong>。只有五六张桌子的小店，按时令出熟成刺身和海鲜套餐。分 17:00 第一场、19:00 第二场，全预约制。人越多人均越便宜，聚会来也不心疼。</p>
           <p>最喜欢的是：柔软筋道的熟成刺身可以直接吃，也能放在另上的醋饭上做自助寿司。接着딱새우장、보말죽、꽃게볶음우동、炒饭和清汤一路端上来，吃得饱饱的。</p>
@@ -610,6 +614,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>자매국수 — 机场附近的清爽猪肉汤面、拌面，停车场很宽｜济州石墙之家</title>
 <meta name="description" content="5 月去机场接人，顺路吃的 자매국수。清淡又浓的猪肉汤面、酸辣甜的拌面，36 个月以下免费宝宝面。搬到梨湖二洞后专用停车场很宽，但午餐高峰要排队。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-05-17-jamae.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">猪肉汤面 10,000韩元 · 拌面 10,000韩元</span>
           <span class="price-sub">白切猪肉(小) 19,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">午饭高峰、周末排队久</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">午饭高峰、周末排队久</span></div>
         <div class="post-text">
           <p>5 月中旬去机场接人，路上想吃午饭，就去了<strong>자매국수</strong>。搬到梨湖二洞以后，店面和停车场宽了很多。离机场近，这次接机路上就顺路来了。</p>
           <p>고기국수 10,000韩元汤清淡又有味。비빔국수酸辣带甜，配一份软嫩的돔베고기正好。36 个月以下宝宝面免费，带小孩来很合适。</p>
@@ -611,6 +615,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>모슬포 부두식당 — 1964년부터 항구를 지킨 고등어회, 겨울 대방어회까지｜제주 돌담집</title>
 <meta name="description" content="일요일 점심, 모슬포항에 들렀다가 ‘Since 1964’ 간판이 붙은 부두식당에 들어갔다. 은빛 껍질을 남긴 고등어회는 고소하고 쫄깃하다. 김에 양념밥·묵은지·양파절임을 올려 싸 먹으면 접시가 금방 빈다. 겨울 대방어회도 두툼하고 기름져 입에서 녹는다. 피크엔 웨이팅이 길고 응대가 거칠 때가 있다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-13-budu.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -294,7 +298,7 @@
           <span class="price-main">고등어회(대) 90,000원 · 대방어회(대) 100,000원</span>
           <span class="price-sub">모슬포 특대방어(대) 140,000원 · 갈치국 15,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">점심·저녁 피크 웨이팅 길다</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">점심·저녁 피크 웨이팅 길다</span></div>
         <div class="post-text">
           <p>일요일 점심때, 아내와 둘이 모슬포 쪽으로 차를 몰았다. 바다를 보러 온 김에 항구 앞에서 밥을 먹기로 했다. 하모항구로 62, 부두 바로 앞 자리에 ‘Since 1964 모슬포부두식당’이라는 간판이 붙어 있다. 주방 위에는 ‘1964년부터 모슬포의 맛을 지켜온 부두식당 · 매일 사장님이 직접 잡아온 신선한 생선으로 정성껏 조리합니다’라는 현수막이 걸려 있었다. 옆에는 ‘승찬호로 직접 잡은 싱싱한 해산물’이라고 적힌 안내도 붙어 있다.</p>
           <p>가게는 생각보다 크다. 1층 홀에 테이블이 꽤 많고, 위층에도 자리가 있는 듯했다. 점심시간을 조금 지나 도착했는데도 테이블 절반이 넘게 차 있었다. 단체 손님도 많이 오는 집이라 홀이 계속 북적였다. 예약과 포장도 된다.</p>
@@ -628,6 +632,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

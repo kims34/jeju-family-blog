@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>표선 당케올레국수 — 걸쭉하고 칼칼한 보말칼국수, 면 아래에 밥이 숨어 있다｜제주 돌담집</title>
 <meta name="description" content="아침 일찍 표선까지 내려온 김에 들른 집이다. 보말을 갈아 넣은 국물이 걸쭉하고 청양고추로 칼칼하다. 면을 다 건져 먹고 나면 그릇 아래 밥알이 남아 있어 죽처럼 마무리하게 된다. 보말칼국수 12,000원. 다만 점심때는 대기가 길고 간이 센 편이다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-17-dangkae.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -294,7 +298,7 @@
           <span class="price-main">보말칼국수 12,000원 · 보말죽 13,000원</span>
           <span class="price-sub">성게칼국수 13,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">점심·주말 대기 길다 (현장 접수)</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">점심·주말 대기 길다</span></div>
         <div class="post-text">
           <p>아침 일찍 표선까지 내려갈 일이 있어서 아내랑 둘이 차를 끌고 나왔다. 8시 조금 넘어 도착했더니 간판에 불이 들어와 있었다. 제주민속촌 맞은편, 표선해수욕장 가는 길목이다. 아침 겸 점심을 여기서 먹기로 했다.</p>
           <p>매장 앞에는 주차 자리가 없다. 맞은편 제주민속촌 무료 주차장에 대고 길만 건너오면 된다. 가게 뒤쪽에도 몇 대 자리가 있기는 한데, 아침이라 맞은편이 텅 비어 있어서 그냥 거기 세웠다.</p>
@@ -628,6 +632,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

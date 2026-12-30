@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>济州 도깨비갈비찜 — 鬼怪道路边一碗热腾腾的排骨汤，小菜也精致｜济州石墙之家</title>
 <meta name="description" content="周一中午在鬼怪道路附近办完事，顺路进的老衡洞 도깨비갈비찜，点了一碗牛排骨汤。汤清、肉软不腥，不过盐味稍微重一点；小菜收拾得干净，泡菜以熟辛奇为主。排骨炖菜一人份 20,000~26,000 韩元，米饭另算，实际人均会贵一些。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-28-dokkaebi.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -298,7 +302,7 @@
           <span class="price-main">牛排骨炖菜（酱油味·辣味·1人）26,000韩元 · 猪排骨炖菜（1人）20,000韩元</span>
           <span class="price-sub">牛排骨汤 15,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">排骨炖菜1人26,000韩元，米饭另算偏贵</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">1人26,000韩元偏贵</span></div>
         <div class="post-text">
           <p>周一中午，在鬼怪道路（도깨비도로）那边办完事往回走，想着随便吃口午饭就进了这家<strong>도깨비갈비찜</strong>。老衡洞 1100路 2933-20，灰色砖墙的楼上有块画着鬼脸的黑招牌。大落地窗把里面看得清清楚楚，店也宽敞，一个人进去不怎么别扭。</p>
           <p>点的是牛排骨汤（갈비탕）15,000 韩元。黑色砂锅端上来，清汤上铺着细细的鸡蛋丝，还有葱、粉丝和几块带骨肉。汤不漂油，清淡里带点咸鲜，不过对我来说盐味稍微重了一点，配饭或喝水更顺口。肉好脱骨，软而不腥。砂锅保温，吃到后面还是热的，这点不错。</p>
@@ -627,6 +631,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

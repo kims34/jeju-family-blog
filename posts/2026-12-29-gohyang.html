@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>제주 노형 고향숯불막창 제주본점 — 월요일 밤 초벌 막창, 부추 양념장에 싹 비벼 먹었다｜제주 돌담집</title>
 <meta name="description" content="월요일 저녁 아내가 막창이 땡긴다고 해서 노형까지 나갔다. 초벌해서 나오는 돼지막창은 잡내 없이 쫄깃하고 부추 양념장에 싸 먹으면 술이 술술 넘어간다. 다만 주말 저녁엔 대기가 길고 자리가 좁은 편, 막창은 외국산이고 제주산은 오겹살·항정살·가브리살이다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-29-gohyang.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -295,7 +299,7 @@
           <span class="price-main">돼지막창(1인분 200g) 15,000원 · 소막창(200g) 22,000원</span>
           <span class="price-sub">오겹살(200g) 20,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">막창·생갈비는 외국산, 제주산은 돼지만</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">막창·생갈비는 외국산</span></div>
         <div class="post-text">
           <p>월요일 저녁, 아내가 막창이 땡긴다고 해서 노형까지 나갔다. 노형오거리 근처 월랑로4길 골목, <strong>고향숯불막창 제주본점</strong>이다. 검은 간판에 빨간 ‘숯불’ 글씨, 아래로 파란 차양막이 딱 눈에 띈다. 간판 밑에 ‘이야기가 있는 막창 전문점’이라는 문구가 붙어 있는데, 오래된 골목 가게 냄새가 났음.</p>
           <p>저녁 7시쯤 들어갔더니 테이블 절반 넘게 차 있었다. 안이 아주 넓진 않고 테이블이 열두 개쯤 빡빡하게 들어서 있다. 주방이 오픈형이라 고기 굽는 냄새가 바로 올라온다. 겉옷은 차에 두고 들어왔는데 그걸 잘했더라. 숯불 냄새가 옷에 진하게 밴다.</p>
@@ -628,6 +632,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

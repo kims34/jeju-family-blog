@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>동백국수 서귀포점 — 월요일 점심, 흑돼지 뼈 육수 고기국수에 얼큰한 동백국수｜제주 돌담집</title>
 <meta name="description" content="월요일 점심에 안덕면 상창리까지 내려갔다. 돌담 정원이 있는 국수집인데 고기국수 12,000원, 동백국수 13,000원이 대표다. 흑돼지 뼈를 오래 우린 육수라 진하고 깔끔하다. 가게 맞은편 주차장이 넉넉하고 테이블 간격도 넓다. 다만 화장실이 야외에 있고 고기 식감이 날마다 조금씩 다르다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-21-dongbaek.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -294,7 +298,7 @@
           <span class="price-main">고기국수 12,000원 · 동백국수 13,000원</span>
           <span class="price-sub">돔베고기 19,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">화장실이 건물 밖 야외에 있음</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">화장실 건물 밖 야외</span></div>
         <div class="post-text">
           <p>월요일 점심, 안덕 쪽 볼 일이 있어서 겸사겸사 내려갔다. 한창로110번길을 들어가면 돌담 건물 앞으로 정원이 나온다. <strong>동백국수 서귀포점</strong>이다. 가게 맞은편에 주차장이 넓게 있어서 차 대는 데 스트레스가 없다. 정원에 작은 연못도 있고 산책길이 있어서 들어가기 전부터 마음이 차분해진다.</p>
           <p>안은 나무 인테리어에 테이블이 열 개쯤, 간격이 넓다. 통창 밖으로 정원이 보인다. 국수집이 이렇게 조용해도 되나 싶을 정도다. 기본 반찬은 김치와 양파 장아찌가 나오고 셀프 바에서 얼마든지 리필할 수 있다. 김치가 담근 지 얼마 안 된 새김치라 아삭하고 좋았다.</p>
@@ -625,6 +629,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

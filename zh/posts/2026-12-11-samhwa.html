@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>삼화수산 — 周五晚上道莲洞的生鱼片打包店，韩牛生拌牛肉+탕탕이配一盒海鞘｜济州石墙之家</title>
 <meta name="description" content="周五晚上，去了道莲一洞的水产打包店。한우육회+탕탕이 26,800韩元、멍게회一盒15,000韩元是招牌。买回家吃没有比这更合适的。周转快所以够新鲜，老板也亲切。楼后只能停2~3辆，周一休息。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-11-samhwa.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -296,7 +300,7 @@
           <span class="price-main">한우육회+탕탕이 26,800韩元 · 멍게회一盒 15,000韩元</span>
           <span class="price-sub">모듬회一盒 32,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">楼后只能停2~3辆</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">楼后只能停2~3辆</span></div>
         <div class="post-text">
           <p>周五晚上，说好在家吃生鱼片，就开车去了道莲一洞。건주로6길 52 一楼<strong>삼화수산</strong>。这是水产打包专门店，没有堂食座位，买了带走。楼前水槽上画着一大片大海，就算没招牌也好找。</p>
           <p>进去后水族箱里满是鱼，台面上有海鞘、活虾、海参、章鱼、鲍鱼还有各种贝类。老板和아라수산是同一个老板。说要什么，他看看状态称重给你。提前打电话预约比较稳，周五晚上热门品类先卖完。</p>
@@ -624,6 +628,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

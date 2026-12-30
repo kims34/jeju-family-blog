@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>서귀포 제일수산횟집 — 활 고등어회 한 상, 가격과 주차는 미리 보자｜제주 돌담집</title>
 <meta name="description" content="일요일 저녁 서귀포 올레시장 근처 제일수산횟집에서 활 고등어회를 먹었다. 비린 맛 없이 고소한 회에 상차림도 푸짐. 대신 6만~12만 원대 가격, 저녁 대기, 5시 이후에만 열리는 주차는 알고 가야 한다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-27-jeilsusan.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">활고등어회 中 70,000원 · 小 60,000원</span>
           <span class="price-sub">大 90,000원 · 특大 120,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">소 60,000원부터, 가볍게 먹기엔 부담</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">소 60,000원부터 부담</span></div>
         <div class="post-text">
           <p>일요일 오후, 아내랑 서귀포 올레시장 구경하러 갔다가 저녁은 고등어회로 정했다. 올레시장에서 걸어서 금방 닿는 중앙로79번길 골목, <strong>제일수산횟집</strong>이다. 오후 4시에 열어서 저녁 장사만 하는 집. 일찍 가서 자리 잡고 기다렸다. 주문하니 수조에서 고등어를 바로 잡아 손질하기 시작했고, 회는 20~30분쯤 뒤에 나왔다. 그사이 홍합탕, 물만두, 백김치, 콘치즈, 고등어초밥이 차례로 나와서 그렇게 지루하진 않았음.</p>
           <p>핵심은 <strong>활 고등어회</strong>. 살이 도톰하고 윤기가 좀 돈다. 비린 맛은 거의 없고 고소하면서 쫀득하고. 깻잎에 올린 회를 양념밥·부추무침·조미김에 싸 먹으면 짭조름한 밥에 아삭한 부추가 느끼함을 잡아 준다. 회만 먹다가 이렇게 조합 바꿔 가며 먹는 재미가 있다.</p>
@@ -617,6 +621,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

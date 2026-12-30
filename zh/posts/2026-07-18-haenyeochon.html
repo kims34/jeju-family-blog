@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>旧左 해녀촌 — 看着海吃的酸辣生鱼片拌面，海景和宽停车场是加分｜济州石墙之家</title>
 <meta name="description" content="7 月中旬在旧左兜风，顺路去吃的东福里 해녀촌。海女会自己经营，生鱼片新鲜；회국수 13,000 韩元，粗面配酸辣酱，生鱼片和蔬菜堆得满满的。午餐排队、大厅挤，有心理准备。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-07-18-haenyeochon.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">生鱼片拌面(회국수) 13,000韩元 · 海胆面 15,000韩元</span>
           <span class="price-sub">综合物脍 18,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">午饭时游客、家庭多，要排队</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">午饭游客多，要排队</span></div>
         <div class="post-text">
           <p>7 月中旬往旧左方向兜风，午饭去了东福里 해녀촌。海就在眼前。这是东福里海女会自己经营的店，海女捕的鱼按季节做成生鱼片拌面。店前有宽敞的免费停车场，开车来方便。</p>
           <p>회국수（13,000 韩元）在大盘里铺上粗面，浇满酸辣酱，再铺上生鱼片、生菜和蔬菜。面条像쫄면 一样筋道，酱辣中带鲜。鱼肉弹、没有腥味。和脆脆的蔬菜拌着吃，盛夏也有胃口。</p>
@@ -614,6 +618,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

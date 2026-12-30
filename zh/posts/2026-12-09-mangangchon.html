@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>老衡 만강촌옛날칼국수 — 整只鸡腿的칼국수，보리밥和面条无限续｜济州石墙之家</title>
 <meta name="description" content="去机场那边办事回来顺路吃的老衡 월랑로 만강촌옛날칼국수。顶着大鸡腿的 닭반마리 칼국수（9,900 韩元）配보리밥、面条无限续。店后只有 2~3 个车位，高峰要等 15~20 分钟，这点有点可惜。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-09-mangangchon.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">半只鸡刀削面 9,900韩元 · 鸡肉刀削面 8,500韩元</span>
           <span class="price-sub">老式炸鸡 11,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">后面只有2~3个车位，建议停公营停车场</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">后面仅2~3个车位</span></div>
         <div class="post-text">
           <p>上周工作日中午，去机场那边办事，回来路上想吃点东西，就进了老衡洞 월랑로 的<strong>만강촌옛날칼국수</strong>。在济州看菜单总是一紧，翻这家的会松口气。</p>
           <p>一坐下先上一小碗보리밥。自助台的무생채和열무김치拌醋辣酱，吃着吃着主菜就来了。这天的<strong>닭반마리 칼국수（9,900 韩元）</strong>，大鸡腿直接从碗边伸出来。汤清爽但够味。点一份主餐，보리밥、쌀밥、面条都能无限续，不怕吃不饱。旁边桌很多都加了옛날통닭。</p>
@@ -614,6 +618,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

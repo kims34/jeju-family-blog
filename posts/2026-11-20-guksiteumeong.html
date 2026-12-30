@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>국시트멍 제주고기국수 본점 — 담백한 뽀얀 국물, 호불호는 고기 두께｜제주 돌담집</title>
 <meta name="description" content="평일 9시에 여는 노형동 국시트멍. 담백한 뽀얀 고기국수에 서비스 공기밥까지 나와 만 원 한 장이면 든든하다. 얇게 썰린 수육과 가벼운 스타일은 취향이 갈릴 수 있다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-11-20-guksiteumeong.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">고기국수 10,000원 · 제주 돈쌈 15,000원</span>
           <span class="price-sub">멸치국수 7,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">수육 얇게 썰려 묵직한 스타일 기대하면 가벼움</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">수육 얇게 썰려 가벼움</span></div>
         <div class="post-text">
           <p>평일 아침 일찍 노형에서 볼일 있어 나갔다가, 9시에 문을 여는 <strong>국시트멍</strong>을 찾았다. 제주제일고 근처 진군길의 깔끔한 가게다. 뽀얀 고기국수 한 그릇에 파·당근채·유부·얇은 수육이 정갈하게 올라온다. 국물이 생각보다 기름지지 않고 담백해서 끝까지 부담 없이 넘어갔다.</p>
           <p>테이블 위 김가루·고춧가루를 넣거나 다진고추·마라소스를 요청해 취향껏 바꿔 먹을 수 있다. 서비스 공기밥까지 말아 먹으면 만 원 한 장이면 꽤 든든함. 다만 두툼한 수육이 올라간 묵직한 고기국수를 생각하고 가면 고기 두께나 유부 조합이 가볍게 느껴질 수 있다. 점심 피크엔 웨이팅이 있고, 원노형 푸른 제3공영주차장은 30분만 무료라 그것도 살짝 아쉽다.</p>
@@ -610,6 +614,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

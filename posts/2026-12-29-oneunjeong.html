@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>서귀포 오는정김밥 — 튀긴 유부가 들어간 한 줄, 전화 예약해 포장해 왔다｜제주 돌담집</title>
 <meta name="description" content="서귀포 올레시장 근처 오는정김밥. 밥 사이에 박힌 튀긴 유부가 바삭 고소하고 밥 간이 세지 않아 계속 손이 간다. 오는정김밥은 한 줄 4,500원이고 다른 김밥도 몇 가지 있다. 다만 포장만 되고 두 줄부터 예약을 받으며 주차할 곳이 없다는 건 알고 가야 한다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-29-oneunjeong.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">오는정김밥 4,500원 · 떡갈비김밥 6,000원</span>
           <span class="price-sub">두 줄부터 주문 · 포장 전용</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">포장만 가능, 앉아서 먹을 자리 없음</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">포장만 가능, 자리 없음</span></div>
         <div class="post-text">
           <p>서귀포 올레시장 쪽 볼 일이 있어서 아침 일찍 내려간 날이었다. 아내가 예전부터 오는정김밥 얘기를 해 둬서, 전날 미리 전화를 돌려 예약을 넣어 뒀다. 서귀포 동문로터리에서 올레시장 가는 길 초입, 동문동로 2 1층. 건물 모서리에 파란 네온 간판이 걸려 있어서 찾기는 어렵지 않다.</p>
           <p>이 집은 매장에서 앉아 먹는 게 안 된다. 포장만 된다. 주문은 두 줄부터고, 예약 시간이 30분 넘으면 취소될 수 있다고 입구 노란 안내문에 붙어 있다. 하루 전 예약도 되고 당일 예약도 된다. 9시에 문 여니까 그쯤 맞춰 전화를 걸어야 하는데, 통화 중이 길어서 몇 번을 다시 걸어야 연결이 되더라. 지나는 길에 들러 다음 날 걸로 예약을 잡아 두는 게 낫다.</p>
@@ -625,6 +629,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

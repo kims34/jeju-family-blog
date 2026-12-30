@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>슬로우 말차 — WE酒店济州二楼抹茶专门店，在庭园落地窗前喝一杯抹茶拿铁｜济州石墙之家</title>
 <meta name="description" content="周二上午，去了1100路旁WE酒店济州二楼的抹茶专门咖啡店。落地窗外是庭园和树林，抹茶拿铁分Mild·Deep Green·Smoky三种可选。招牌슬로우 말차 라떼 6,500韩元，还有말차 유자 몽블랑等甜点。用酒店停车场停车也方便。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-29-slowmatcha.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -296,7 +300,7 @@
           <span class="price-main">슬로우 말차 라떼 6,500韩元 · 말차 유자 몽블랑 11,000韩元</span>
           <span class="price-sub">美式 5,500韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">拿铁6,500·蒙布朗11,000韩元，价格偏高</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">拿铁·蒙布朗价格偏高</span></div>
         <div class="post-text">
           <p>周二上午，因为要早去西归浦那边，走1100路下来时顺道去了WE酒店济州。二楼有<strong>슬로우 말차</strong>。不住酒店也能进，停在酒店停车场免费。坐扶梯上去，落地窗前就是咖啡店。</p>
           <p>窗外不是大海，是庭园。草坪、树木和散步路整面映在玻璃里。层高很高不压抑，桌距也宽。窗边座位阳光好，白天会有点暖。原木和米色调的内饰里摆着器皿和抹茶工具，看着也有意思。</p>
@@ -627,6 +631,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

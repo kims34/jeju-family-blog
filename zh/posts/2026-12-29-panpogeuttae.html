@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>济州翰京 판포그때그집 제주협재판포점 — 一边看海一边吃黑猪肉，그때그집 分店里这家最合心意｜济州石墙之家</title>
 <meta name="description" content="窗外就是板浦港口大海的黑猪肉店。黑猪肉半半套餐 500g 59,000韩元，带虾、香肠、蕨菜、泡菜汤和鱼酱，套餐很实在，初烤好的肉由店员放上烤盘。不过黑猪肉套餐 5万~8万韩元不算轻，周二休息，现在还有年末休业的告示，去之前得先确认。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-29-panpogeuttae.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">济州黑猪肉半半套餐(500g) 59,000韩元 · 济州黑猪五花套餐(750g) 88,000韩元</span>
           <span class="price-sub">济州白猪五花套餐(500g) 51,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">黑猪套餐500g 59,000韩元起，价格不轻</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">黑猪套餐59,000韩元</span></div>
         <div class="post-text">
           <p>去挟才那边玩完回来的路上，晚饭去哪儿吃琢磨了一会儿，就往板浦港口方向下去了。翰京面 판포1길 44-1，不是紧贴海边，是在能俯瞰港口的坡上。坐窗边的话，板浦港口、风车和远处的大海一眼全收。日落前后坐下，这顿饭就成了一半。</p>
           <p>그때그집 在济州分店特别多。涯月、咸德、细花、翰林、机场、老衡、市厅、中文、板浦、色达、表善……说 그때그집 黑猪肉店是连锁，谁都会点头。我也去过好几家，个人觉得这家最好。</p>
@@ -623,6 +627,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

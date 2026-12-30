@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>济州老衡 고향숯불막창 济州本店 — 周一晚上的初烤猪肠，韭菜蘸酱一拌真下饭｜济州石墙之家</title>
 <meta name="description" content="周一晚上老婆说想吃烤肠，就跟着去了老衡。初烤过的猪肠没有一点腥味、很有嚼劲，在韭菜蘸酱里一蘸，酒就顺着下去了。只是周末晚上要排队、桌子挨得近；肠是外国产，济州产的只有五花肉、猪颈肉和盖板肉。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-29-gohyang.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -296,7 +300,7 @@
           <span class="price-main">猪肠（1人份200g）15,000韩元 · 牛肠（200g）22,000韩元</span>
           <span class="price-sub">五花肉（200g）20,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">猪肠、牛排骨是美加产，济州产只有猪肉</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">猪肠、牛排骨是美加产</span></div>
         <div class="post-text">
           <p>周一晚上，老婆说想吃烤肠，就跟着去了老衡。老衡五街附近月浪路4街的小巷里，就是<strong>고향숯불막창 제주본점</strong>（故乡炭火牛肠 济州本店）。黑色招牌上红色的“숯불”两个字，下面一排蓝色遮阳棚，一眼就能看到。招牌下面写着“이야기가 있는 막창 전문점（有故事的烤肠专门店）”，一看就是老巷子里做了不少年的店。</p>
           <p>晚上7点左右进去，桌子已经坐了一大半。店里不算宽敞，十二张桌子摆得挺满。厨房是开放式的，肉一烤香味就往上窜。外套脱在车里才进来，这点做对了——炭火味会沾得整件衣服都是。</p>
@@ -628,6 +632,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

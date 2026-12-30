@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>제주 애월 고이정 — 보리짚불 향 입은 흑돼지 근고기, 직원이 다 구워 준다｜제주 돌담집</title>
 <meta name="description" content="초겨울 저녁에 애월 한담 쪽으로 바람 쐬러 나갔다가 들른 집이다. 보리짚불로 한 번 초벌한 흑돼지 목살·삼겹살이 두툼한데 속도 부드럽다. 직원이 다 구워 주고 밤 12시까지 연다. 다만 근고기 600g 75,000원, 가격대는 있는 편이고 끝쪽 고기는 좀 식는다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-10-goijeong.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -295,7 +299,7 @@
           <span class="price-main">최상 두툼 흑돼지근고기(3~4인 600g) 75,000원 · 최상 흑돼지목살/삼겹살(2~3인 400g) 53,000원</span>
           <span class="price-sub">최상 제주 가브리살(150g) 22,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">가격 높다 — 400g 53,000원부터</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">400g 53,000원부터</span></div>
         <div class="post-text">
           <p>초겨울 저녁, 애월 쪽 볼일을 보고 한담해변 쪽으로 차를 몰았다. 바람 맞으러 나온 김에 저녁이나 먹고 들어가자 싶어서 들른 곳이 <strong>고이정</strong>이다. 애월로 6, 한담해변 들어가는 길 초입이라 도로에서 바로 보인다. 간판 옆에 ‘제주보리짚불구이 · KOREAN B.B.Q | 黑猪专卖店’이라고 적혀 있다.</p>
           <p>안에 들어가 보니 홀이 제법 크다. 테이블 간격이 넓어서 옆자리 눈치를 덜 봐도 된다. 어두운 톤 인테리어에 조명도 은은한 편이다. 다만 손님이 몰리는 시간에는 꽤 시끌벅적해진다. 주말 저녁에 가려면 미리 예약하고 가는 게 편하다.</p>
@@ -629,6 +633,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

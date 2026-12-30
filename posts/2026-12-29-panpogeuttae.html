@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>한경 판포그때그집 제주협재판포점 — 바다 보며 먹는 흑돼지, 그때그집 여러 지점 중에 여기가 제일 낫더라｜제주 돌담집</title>
 <meta name="description" content="판포포구 바다가 창밖으로 보이는 흑돼지집. 흑돼지 반반 세트 500g 59,000원에 새우·소시지·고사리·김치찌개·멜젓까지 세트 구성이 알차고, 초벌한 고기를 직원이 불판에 올려 준다. 다만 흑돼지 세트가 5만~8만 원대라 가볍지 않고, 화요일은 쉬며 지금은 연말 휴무 안내가 걸려 있어 방문 전 확인이 먼저다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-29-panpogeuttae.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">제주 흑돼지 반반 세트(500g) 59,000원 · 제주 흑돼지 오겹살 세트(750g) 88,000원</span>
           <span class="price-sub">제주 백돼지 오겹살 세트(500g) 51,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">흑돼지 세트 500g 59,000원, 가볍지 않은 가격</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">흑돼지 세트 59,000원</span></div>
         <div class="post-text">
           <p>협재 쪽 나들이 다녀오는 길에 저녁을 어디서 먹을까 하다가 판포포구 쪽으로 내려갔다. 한경면 판포1길 44-1, 바다 바로 앞은 아니고 포구가 내려다보이는 자리다. 창가에 앉으면 판포포구랑 풍차, 멀리 바다까지 한 번에 보인다. 해 질 무렵에 앉으면 그게 이 집 반이다.</p>
           <p>그때그집은 제주에 지점이 엄청 많다. 애월, 함덕, 세화, 한림, 공항, 노형, 시청, 중문, 판포, 색달, 표선까지. 그때그집 흑돼지 집은 체인점이라 전체적으로 엄청 많다. 나도 여러 군데를 가 봤는데, 여러 중에서 여기가 개인적으로 제일 괜찮더라.</p>
@@ -623,6 +627,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

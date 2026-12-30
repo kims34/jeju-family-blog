@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>애월 청초수물회 제주점 — 바다 보며 먹는 해전물회, 뷰와 주차는 좋고 가격·대기는 변수｜제주 돌담집</title>
 <meta name="description" content="11월 초 한담해안산책로 걷다가 들른 애월 청초수물회 제주점. 해삼·전복·성게알이 소복한 해전물회는 진하고 깊다. 바다뷰와 주차는 좋지만 2만 원대 가격과 점심 대기는 참고해야 한다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-11-03-cheongchosu.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">해전물회 1인분 27,000원 · 물회 19,000원</span>
           <span class="price-sub">2인분 48,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">1인분 19,000~27,000원, 1인 2~3만 원</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">1인 2만~3만 원대</span></div>
         <div class="post-text">
           <p>11월 초 주말, 아내랑 애월 한담해안산책로 걷다가 점심으로 물회 먹으러 <strong>청초수물회 제주점</strong>에 들어갔다. 곽지해수욕장이랑 한담해안산책로 사이, 한담공원에서 걸어서 5분 거리다. 통창 너머로 애월 바다가 펼쳐져 있어서 앉자마자 기분이 좋아졌다.</p>
           <p>해전물회(1인분 27,000원)는 황동 그릇에 살얼음 낀 육수가 담기고, 위에 활전복·해삼·성게알·한치에 새싹채소, 무절임이 소복하게 올라온다. 사골육수 베이스라 국물이 자극적이지 않고 진하면서 감칠맛이 깊다. 해삼은 쫀득하고 성게알은 고소하게 퍼지고 한치는 쫄깃함. 남은 양념에 밥이랑 소면 말아 먹으면 한 그릇으로도 든든하다.</p>
@@ -616,6 +620,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

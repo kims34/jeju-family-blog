@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>노랑해바라기김밥 — 凌晨5点开门的和平路入口紫菜包饭与热鱼饼｜济州石墙之家</title>
 <meta name="description" content="去机场或西归浦时，在和平路入口顺路吃的 노랑해바라기김밥。用炸油豆腐的紫菜包饭香，700 韩元的热鱼饼汤暖心，还免费停车。不过辣鱼饼卷挺辣，去晚了可能卖完。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-09-05-sunflower.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">原味 3,500韩元 · 济州鹿尾菜/生酮/豆皮/鳀鱼 4,500韩元</span>
           <span class="price-sub">鱼饼 700韩元（3串2,000韩元）</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">辣鱼饼卷挺辣</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">辣鱼饼卷挺辣</span></div>
         <div class="post-text">
           <p>在去机场或翻山去西归浦的和平路入口，有家<strong>노랑해바라기김밥</strong>。凌晨 5 点开门，一早要赶机场的日子顺路吃早饭正合适。紫菜包饭从基本的 정성 한줄（3,500 韩元）起，种类实在。700 韩元一串的热鱼饼一定要配，汤辣乎乎的，解酒正好。</p>
           <p>里面有炸过的油豆腐，香；停车免费也是大优点。只是 매운 어묵 한줄比想象中辣，不能吃辣的要小心。店里小，高峰时打包更方便；下午晚点去，材料卖完就点不到想吃的。周三休息。不同时段服务会显得有点冷淡。</p>
@@ -612,6 +616,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

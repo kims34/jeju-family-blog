@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>济州摹瑟浦 부두식당 — 1964年起守着港口的青花鱼刺身，冬天还有大鰤鱼｜济州石墙之家</title>
 <meta name="description" content="周日午饭时顺路去了摹瑟浦港，进了挂着“Since 1964”招牌的부두식당。留着银皮的青花鱼刺身又香又糯，一点不腥。海苔上放调味饭、老泡菜、洋葱小菜包着吃，一盘很快就见底。冬天的大鰤鱼刺身厚实油润，入口即化。饭点排队久，忙的时候服务也会有点粗。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-13-budu.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -295,7 +299,7 @@
           <span class="price-main">青花鱼刺身(大) 90,000韩元 · 大鰤鱼刺身(大) 100,000韩元</span>
           <span class="price-sub">摹瑟浦特大鰤鱼(大) 140,000韩元 · 带鱼汤 15,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">午饭、晚饭高峰排队久</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">午饭、晚饭排队久</span></div>
         <div class="post-text">
           <p>周日午饭时，和老婆一起开车去了摹瑟浦那边。既然来看海，就顺便在港口前吃一顿。下摹港口路 62 号，码头正前方挂着一块“Since 1964 모슬포부두식당”的招牌。厨房上方贴着横幅：“1964년부터 모슬포의 맛을 지켜온 부두식당 · 매일 사장님이 직접 잡아온 신선한 생선으로 정성껏 조리합니다”（1964年起守护摹瑟浦味道的부두식당，每天用老板亲手捕来的鲜鱼用心料理）。旁边还写着“승찬호로 직접 잡은 싱싱한 해산물”。</p>
           <p>店里比想象的大。一楼大厅桌子不少，楼上好像也有位子。过了午饭点才到，还是一半以上的桌子坐了人。团体客人也多，大厅一直热热闹闹的。可以预约，也能打包。</p>
@@ -628,6 +632,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>제주 애월 제주광해 애월점 — 통갈치구이 한 상에 전복·새우장까지, 바다 보며 밥 비웠다｜제주 돌담집</title>
 <meta name="description" content="토요일 점심, 애월해안로를 타다 한라봉 조형물이 붙은 2층 매장으로 올라갔다. 창밖이 그대로 애월 바다다. 통갈치구이는 껍질이 바삭하고 속은 촉촉하다. 고등어구이, 전복·새우장, 뚝배기, 흑미밥까지 상이 꽉 찬다. 주말 점심은 웨이팅이 길고 가격대는 높은 편이다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-12-gwanghae.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -294,7 +298,7 @@
           <span class="price-main">갈치구이 세트 79,000원 · 광해모둠 小 108,000원</span>
           <span class="price-sub">항공모함 왕갈치조림 199,000원 · 해물뚝배기 14,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">주말 점심 웨이팅 30분~1시간</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">주말 대기 30분~1시간</span></div>
         <div class="post-text">
           <p>토요일 점심때, 아내와 둘이 애월 쪽으로 차를 몰았다. 바다 보러 나온 김에 점심을 여기서 하기로. 애월해안로 867, 길가 2층 건물 벽에 주황색 한라봉 조형물이 큼직하게 붙어 있어서 멀리서도 눈에 띈다. 간판엔 ‘광해 애월점’, 아래에는 ‘일반음식점 T 064)713-4789’. 1층은 기념품점 ‘샵제주’고, 식당은 2층이다. 엘리베이터를 타고 올라갔다.</p>
           <p>홀은 생각보다 훨씬 넓다. 창이 벽 한쪽을 통째로 차지해서 어느 자리에 앉아도 바다가 걸린다. 토요일 점심이라 사람이 꽤 많았다. 12시를 조금 넘긴 시간이었는데 안쪽 테이블은 대부분 차 있었고, 입구 쪽엔 기다리는 팀도 보였다. 캐치테이블로 원격 줄서기를 걸어 둘 수 있다. 기다리는 동안 1층을 구경하거나 바로 앞 바다라도 보고 있으면 된다.</p>
@@ -628,6 +632,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>济州城山 맛나식당 — 早上8点半开门的炖带鱼老店，甜辣酱汁拌饭全吃光｜济州石墙之家</title>
 <meta name="description" content="工作日早上在城山办完事，正好赶上8点半开门进去。一盘炖带鱼里大块萝卜，酱汁又甜又辣。带鱼肉软嫩，一拨就离骨。只是店小，开门后也很快排起队，材料卖完就提前关门。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-30-matna.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -295,7 +299,7 @@
           <span class="price-main">炖带鱼 14,000韩元 · 炖青花鱼 12,000韩元</span>
           <span class="price-sub">加饭 1,000韩元 · 牛岛花生米酒 5,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">店小，开门后和午饭时间排队久</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">开门·午饭排队久</span></div>
         <div class="post-text">
           <p>工作日早上在城山日出峰这边办完事出来，肚子正饿。听说有家早上8点半就开门的店，马上掉头过去。西归浦市城山邑东流岩路41号，从大路拐进一小段，白色平房就是<strong>맛나식당</strong>。1990年开门的老店。招牌下面的玻璃窗上贴着大大的“갈치조림”“고등어조림”，门边立着一块黄色“禁止停车”的牌子。</p>
           <p>店不大，四人桌也就几张。不过翻台快，一坐下小菜很快就上。菜单只有炖带鱼和炖青花鱼两样。炖带鱼14,000韩元，炖青花鱼12,000韩元。也可以要把带鱼和青花鱼各一半混着做，但要2人份起。加饭1,000韩元，水、小菜和餐具都是自助。</p>
@@ -628,6 +632,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

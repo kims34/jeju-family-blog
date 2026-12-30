@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>일품순두부 제주노형점 — 제주 지점 중 내 입맛엔 여기가 제일, 24시간 연중무휴｜제주 돌담집</title>
 <meta name="description" content="제주에 일품순두부 지점이 많아도 맛은 다 같지 않다. 여러 군데 다녀 본 기준으로는 노형점이 제일 낫다. 24시간이라 아침 일찍 가기 좋고, 점심 웨이팅과 주차 만차만 피하면 된다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-14-ilpum.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">일품·해물·섞어·차돌박이·해장·김치돼지순두부 각 10,000원</span>
           <span class="price-sub">매생이굴·소곱창순두부 각 11,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">점심 피크(12시 전후) 대기 길다</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">점심 피크 대기 길다</span></div>
         <div class="post-text">
           <p>제주에 일품순두부 지점이 워낙 많아서 아내랑 ‘오늘은 어디 가냐’ 하고 고르기도 하는데, 여러 곳 다녀 보면 맛이 다 똑같진 않다. 그중 내 입맛에 제일 맞는 데가 노형동 <strong>일품순두부 제주노형점</strong>이다. 스스로 매니아라 할 만큼 안 가 본 지점이 거의 없는데, 여기는 순두부가 몽글하고 국물이 깊고 칼칼하다. 갓 지어 나오는 돌솥밥에 구수한 숭늉까지, 언제 가도 한결같음.</p>
           <p>아침 일찍 일정 있는 날도, 늦게 퇴근한 밤도 24시간 연중무휴라 시간 안 가리고 갈 수 있는 게 제일 좋다. 셀프바 반찬도 알차서 밥 한 공기 금방 비운다. 다만 점심 피크(12시 전후)엔 대기가 꽤 길고, 건물 뒤편 주차장도 금방 차고. 반찬이 좀 짭짤하게 느껴질 날도 있다.</p>
@@ -608,6 +612,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

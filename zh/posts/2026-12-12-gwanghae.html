@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>济州涯月 제주광해 애월점 — 整条烤带鱼配鲍鱼虾酱，看着大海吃完一桌｜济州石墙之家</title>
 <meta name="description" content="周六中午沿着涯月海岸路开，看到柑橘造型雕塑就上了二楼。窗外就是涯月大海。整条烤带鱼外皮酥脆，鱼肉软嫩。还有烤青花鱼、酱鲍鱼虾、砂锅汤、黑米饭，一桌摆得满满当当。周末中午排队久，价格偏高。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-12-gwanghae.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -295,7 +299,7 @@
           <span class="price-main">烤带鱼套餐 79,000韩元 · 광해모둠 小 108,000韩元</span>
           <span class="price-sub">航空母舰王带鱼炖锅 199,000韩元 · 海鲜砂锅 14,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">周末中午要排30分钟到1小时</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">周末排队30分~1小时</span></div>
         <div class="post-text">
           <p>周六中午，和老婆两个人开车往涯月方向去。既然出来看海，午饭就决定在这儿吃。涯月海岸路 867 号，路边两层楼的墙上粘着一个大大的橘色柑橘雕塑，老远就能看见。招牌上写着“광해 애월점”，下面一行是“일반음식점 T 064)713-4789”。一楼是纪念品店“샵제주”，餐厅在二楼。坐电梯上去。</p>
           <p>大厅比想象中大得多。一面墙全是窗，坐在哪儿都能看到海。周六中午人挺多，过了十二点，里面的桌子大半都坐了人，门口还有排队的。可以在 Catchtable 上远程排队，等的时候逛逛一楼，或者就在店前看看海。</p>
@@ -628,6 +632,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

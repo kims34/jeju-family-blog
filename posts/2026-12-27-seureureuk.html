@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>제주카페 스르륵 — 강정 해안도로 끝, 핑크슈페너 들고 2층 통창 오션뷰를 봤다｜제주 돌담집</title>
 <meta name="description" content="일요일 오후, 서귀포 강정 해안도로가 딱 끝나는 자리까지 내려갔다. 도로 끝에 외딴 카페가 하나 있다. 2층 통창 밖으로 파도가 바로 보이고, 사람이 많지 않아 조용했다. 핑크슈페너 7,500원, 스콘 4,000원. 10세 이하 노키즈존에 1인 1메뉴 필수, 월요일은 쉰다. 겨울 바람은 차가웠지만 그만큼 자리는 넉넉했다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-27-seureureuk.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -295,7 +299,7 @@
           <span class="price-main">핑크슈페너 7,500원 · 핸드드립 7,500원</span>
           <span class="price-sub">스콘 4,000원 · 바스크 치즈케이크 6,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">10세 이하 노키즈존, 아이 동반 어려워</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">10세 이하 노키즈존</span></div>
         <div class="post-text">
           <p>일요일 오후, 아내랑 둘이 강정 쪽 볼 일을 보고 바람 쐴 겸 해안도로 끝까지 내려갔다. 말질로가 바다 앞에서 딱 끝나는 지점, 막다른 길 위에 <strong>제주카페 스르륵</strong>이 있다. 돌담 위 하얀 간판에 새겨진 ‘제주카페 스르륵’, 옆에 분홍색 우체통이 작게 서 있다. 간판이 크지 않아서 빠르게 지나치면 놓치기 쉽다.</p>
           <p>가게는 1층이 카운터와 로스팅 기계가 있는 바 공간이고, 2층이 손님 자리다. 계단이 조금 가파르니 올라갈 때 조심해야 한다. 2층에 올라서자마자 전면 통유리로 바다가 꽉 찬다. 앞이 막힌 게 아니라 카페 바로 앞이 해안도로고, 그 너머가 그대로 바다다. 흐린 날도 바다색이 깊어서 한참을 보고 있어도 지겹지 않았다.</p>
@@ -627,6 +631,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

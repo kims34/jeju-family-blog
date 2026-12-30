@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>제주 서문수산 — 서문시장 속 예약제 숙성회 오마카세｜제주 돌담집</title>
 <meta name="description" content="서문공설시장 안쪽 제주서문수산은 전화 예약제 숙성회 오마카세. 숙성회를 그대로 먹거나 샤리에 올려 셀프 초밥으로 즐길 수 있다. 빠른 코스 진행과 예약금 선입금, 헷갈리는 시장 입구는 알아 두자.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-08-15-seomun.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">스페셜 코스(1인) 100,000원 · 기본 코스 2인 150,000원</span>
           <span class="price-sub">3인 220,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">코스가 빨리 나와 천천히 술 마시기 분주</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">코스 빨리 나와 분주</span></div>
         <div class="post-text">
           <p>아내랑 둘이 조용히 저녁 한 끼 하자고 미리 전화로 예약한 곳이다. 서문공설시장 안쪽 서문로4길, <strong>제주서문수산</strong>. 테이블이 대여섯 개 남짓한 아담한 공간에서 제철 숙성회와 해산물 코스를 낸다. 1부 17:00, 2부 19:00 예약제로 돌아간다. 인원이 늘수록 1인당 단가가 내려가서 모임으로 와도 부담이 덜하다.</p>
           <p>좋았던 건 부드럽고 쫄깃한 숙성회를 그대로 먹거나, 따로 나오는 샤리에 올려 셀프 초밥으로 즐길 수 있다는 점. 딱새우장이랑 보말죽, 꽃게볶음우동, 볶음밥에 맑은 국물까지 이어져 배가 든든하게 찬다.</p>
@@ -610,6 +614,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

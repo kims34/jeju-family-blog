@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>盖伊家海螺刀削面 — 能嚼到海螺颗粒的清爽汤头，老板话直也值得来一碗｜济州石墙之家</title>
 <meta name="description" content="不去磨碎海螺、做成清爽汤头的 이도이동 갱이네보말칼국수。海螺颗粒嚼着脆弹，海螺粥和缸腌泡菜也不错。服务冷淡、营业时间短，要有心理准备。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-11-11-gaengine.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">海螺刀削面 14,000韩元 · 海螺粥 13,000韩元</span>
           <span class="price-sub">白切肉 10,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">老板招呼偏直，会让人觉得生硬</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">招呼偏直、生硬</span></div>
         <div class="post-text">
           <p>工作日中午去二徒二洞办事，顺路去了<strong>갱이네보말칼국수</strong>。店在安静的小巷里，只做午饭这一小段时间。新济州海螺刀削面是把海螺磨碎、汤头浓稠的路子，这里汤偏清、像海带汤一样爽口，但海螺颗粒到处都是，嚼着脆弹。</p>
           <p>点刀削面会先上一点海螺粥，缸里舀出来的泡菜和筋道的面也很搭。说实话老板态度偏冷淡、说话直，看人；店也小，午饭要排队、停车也不方便。但一碗吃完，还是会想“为了这口味道再来一次”。</p>
@@ -609,6 +613,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

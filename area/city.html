@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>동문시장·구도심 맛집 모음 — 제주 5년차 내돈내산 4곳｜제주 돌담집</title>
 <meta name="description" content="제주시 동문시장·구도심 일대(이도이동·삼도이동·용담일동) 4곳 내돈내산 맛집 모음. 보말칼국수·고사리육개장·고기국수·서문시장 숙성회 오마카세, 한글 주소·대표 가격·별점과 솔직한 장단점. 협찬 없음.">
 <meta name="keywords" content="동문시장 맛집,제주 동문시장 맛집,구도심 맛집,이도동 맛집,이도이동 맛집,제주시 맛집,제주 구도심 맛집,제주 전통 맛집,제주 보말칼국수,제주 고사리육개장,제주 해장국,서문시장 맛집,제주 내돈내산,네이버 지도,doldamjeju">
@@ -138,6 +138,10 @@
     .shop-card { grid-template-columns: 1fr; }
     .shop-thumb img { height: auto; aspect-ratio: 16 / 9; min-height: 0; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -232,5 +236,10 @@
 
   <footer class="site-footer">제주 돌담집 · doldamjeju.com/area/</footer>
 </div>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
+</script>
 </body>
 </html>

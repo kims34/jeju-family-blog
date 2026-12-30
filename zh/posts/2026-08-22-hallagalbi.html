@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>咸德 한라갈비 本店 — 600g·1kg 实惠排骨和宽大的停车场，位置在巷子里要看招牌｜济州石墙之家</title>
 <meta name="description" content="8 月在咸德海水浴场玩水之后去吃的 한라갈비 本店。济州生排骨 600g 36,000 韩元、48 熟成调味排骨 1kg 35,000 韩元，专用车位 20 多个。不过在加油站旁的巷子里，第一次去要看清楚招牌。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-08-22-hallagalbi.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">济州生排骨(600g) 36,000韩元 · 48熟成调味排骨(1kg) 35,000韩元</span>
           <span class="price-sub">厚切黑猪肉(600g) 43,500韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">在加油站旁巷子里，第一次去要看清招牌</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">加油站旁巷子内</span></div>
         <div class="post-text">
           <p>8 月女儿放暑假，在咸德海水浴场玩水后，晚饭去了<strong>한라갈비 함덕본점</strong>。2026 年 3 月才开的新店，楼里楼外专用车位 20 多个，开车来很方便。</p>
           <p>济州生排骨（600g）36,000 韩元，48 熟成调味排骨（1kg）35,000 韩元，在咸德来说分量对价格挺划算。加蕨菜的黑猪肉泡菜锅、明太鱼拌冷面等配菜也很搭。有包间、团体座、自助台和儿童椅，一家人吃正合适。</p>
@@ -612,6 +616,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

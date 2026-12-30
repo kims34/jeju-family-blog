@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>모슬포 미영이네 — 항구 앞에서 김에 싸 먹는 고등어회, 겨울 방어회까지｜제주 돌담집</title>
 <meta name="description" content="화요일 오후 모슬포항에 들렀다가 늦은 점심을 먹었다. 은빛 껍질을 남긴 고등어회는 비린내 없이 고소하고 쫄깃하다. 김에 양념밥과 회, 야채양념장을 올려 싸 먹으면 접시가 금방 빈다. 겨울 제철 방어회도 같이 나오고, 웨이팅이 길어 이른 저녁이 노림수다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-15-miyeong.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">고등어회 소 + 탕 70,000원 · 고등어회 대 + 탕 95,000원</span>
           <span class="price-sub">방어회(겨울 제철·1인) 35,000원 · 고등어구이 15,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">저녁 피크 웨이팅 길다, 현장 대기만 가능</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">저녁 피크 대기 길다</span></div>
         <div class="post-text">
           <p>화요일 오후, 대정읍 쪽 볼일을 보고 아내와 둘이 모슬포항으로 빠졌다. 바다가 바로 앞이라 그냥 지나가기 아까웠다. 하모항구로 42, 항구 도로가 시작되는 자리에 나무 외관의 <strong>미영이네</strong>가 있다. 간판에는 ‘고등어회 전문 미영이네 · T. 064-792-0077’. 앞에는 야외용 나무 테이블과 제주 지도 안내판이 놓여 있다.</p>
           <p>안으로 들어서면 홀이 제법 넓다. 4인 테이블이 꽤 많이 들어가 있고 단체 손님도 받는다. 오후 늦은 시간인데도 테이블마다 사람이 꽤 있었다. 입구 쪽에 캐치테이블 현장 대기 기계가 있어서 전화번호를 넣고 메뉴까지 미리 고르면 순서가 다가올 때 알림을 준다. 원격으로 예약하는 건 안 되고, 매장에 와서 대기해야 한다.</p>
@@ -625,6 +629,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

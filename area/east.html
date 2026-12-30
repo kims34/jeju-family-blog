@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>함덕·동쪽 맛집 모음 — 제주 5년차 내돈내산 8곳｜제주 돌담집</title>
 <meta name="description" content="제주 함덕해수욕장·조천읍 일대 내돈내산 맛집 모음. 한라갈비 본점의 600g·1kg 가성비 갈비, 넓은 무료 주차장, 한글 주소·가격·별점과 솔직한 장단점. 협찬 없음.">
 <meta name="keywords" content="함덕 맛집,함덕해수욕장 맛집,제주 동쪽 맛집,조천읍 맛집,제주 갈비,제주 생갈비,제주 가성비 맛집,제주 내돈내산,제주 여행,네이버 지도,doldamjeju">
@@ -162,6 +162,10 @@
     .shop-card { grid-template-columns: 1fr; }
     .shop-thumb img { height: auto; aspect-ratio: 16 / 9; min-height: 0; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -312,5 +316,10 @@
 
   <footer class="site-footer">제주 돌담집 · doldamjeju.com/area/</footer>
 </div>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
+</script>
 </body>
 </html>

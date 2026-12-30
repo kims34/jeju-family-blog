@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>来来面条总店（올래국수）— 肉多、汤清又浓的济州老店，排队和停车要有准备｜济州石墙之家</title>
 <meta name="description" content="从 1998 年起只卖猪肉汤面这一样的莲洞 올래국수 本店。清而浓的牛骨汤配厚厚的肉片。午餐高峰手写排队表要等很久，没有专用停车场，要停附近收费停车场（结账抵扣 1,000 韩元）。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-10-03-ollae.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">猪肉汤面 11,000韩元（单一菜单）</span>
           <span class="price-sub">饮料 2,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">午饭高峰手写排队表等很久，店里忙乱</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">午饭高峰排队久、忙乱</span></div>
         <div class="post-text">
           <p>从 1998 年起只卖 고기국수 一样的莲洞小巷 <strong>올래국수 본점</strong>。早上 8 点开门，去机场路上顺路吃早饭正好。汤不是奶白浓稠那种，而是把肉单独煮好去油、像清炖牛骨汤一样清而有味的牛骨汤。厚厚的肉片一直到最后一口都还有。</p>
           <p>配上自家腌的泡菜、青阳辣椒和包饭酱，汤喝起来更清爽。只有一样菜单，翻桌算快，但午饭时手写排队表还是要等，店里也略乱。没有专用停车场，要停附近收费停车场，结账时能抵扣 1,000 韩元。周日休息。</p>
@@ -610,6 +614,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

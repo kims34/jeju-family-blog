@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>国市特蒙 济州猪肉汤面总店 — 清爽不腻的奶白汤底，肉片偏薄看个人口味｜济州石墙之家</title>
 <meta name="description" content="工作日 9 点就开门的老衡洞 국시트멍。清淡的奶白猪肉汤面还送一碗米饭，一万韩元就吃得饱。肉片偏薄、口味偏轻，可能看个人喜好。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-11-20-guksiteumeong.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">猪肉汤面 10,000韩元 · 济州猪肉包菜 15,000韩元</span>
           <span class="price-sub">鳀鱼面 7,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">肉片切得薄，想要厚重口感会觉得轻</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">肉片切薄，口感轻</span></div>
         <div class="post-text">
           <p>工作日一早去老衡办事，正好赶上 9 点开门的<strong>국시트멍</strong>。在济州第一高中附近的 진군길，店面干净。奶白的고기국수 上整齐摆着葱、胡萝卜丝、豆皮和薄薄的猪肉片。汤比想象中不油，清淡，能一路喝到最后。</p>
           <p>桌上的海苔碎、辣椒粉可以加，也能要切碎青椒和麻辣酱，按自己口味调。还送一碗米饭，泡着吃，一万韩元就挺顶。不过要是期待厚厚的肉片那种厚重风格，这里的肉薄、配豆皮，会觉得偏轻。午饭高峰要排队，旁边 원노형 第三公营停车场只免费 30 分钟，这点也可惜。</p>
@@ -610,6 +614,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

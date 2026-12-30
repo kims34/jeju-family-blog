@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>涯月 청초수물회 제주점 — 看着大海吃的해전물회，风景和停车不错，价格和排队是变数｜济州石墙之家</title>
 <meta name="description" content="11 月初在翰潭海岸步道散步，顺路吃的涯月 청초수물회 제주점。海参、鲍鱼、海胆堆得满满的水脍，汤浓味深。海景和停车不错；两万韩元起的价格和午餐排队要有数。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-11-03-cheongchosu.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">海鲜物脍(해전물회) 1人份 27,000韩元 · 物脍 19,000韩元</span>
           <span class="price-sub">2人份 48,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">1人份19,000~27,000韩元，人均两三万</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">人均2~3万韩元</span></div>
         <div class="post-text">
           <p>11 月初的周末，跟老婆在涯月翰潭海岸步道散步，午饭就进了<strong>청초수물회 제주점</strong>吃水脍。店在郭支海水浴场和翰潭海岸步道之间，翰潭公园走 5 分钟。整面落地窗外就是涯月大海，一坐下心情就好。</p>
           <p>해전물회（1人份 27,000 韩元）用黄铜碗盛着带冰碴的汤，上面堆着活鲍鱼、海参、海胆、鱿鱼，还有嫩芽菜和腌萝卜。汤底是牛骨汤，不冲，又浓又鲜。海参弹、海胆香、鱿鱼筋道。剩下的汤加饭和细面，一碗就很顶。</p>
@@ -616,6 +620,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

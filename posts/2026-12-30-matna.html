@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>제주 성산 맛나식당 — 아침 8시 반에 문 여는 갈치조림 노포, 달달칼칼 양념에 밥 다 비웠다｜제주 돌담집</title>
 <meta name="description" content="평일 아침 성산 쪽 볼일이 있어 8시 반 오픈에 맞춰 들렀다. 갈치조림 한 접시에 겨울 무가 큼직하게 들었고 양념은 달달하면서 칼칼하다. 갈치 살이 야들야들해 뼈에서 잘 발린다. 다만 가게가 작아 오픈 직후에도 줄이 길고, 재료 떨어지면 일찍 닫는다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-30-matna.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -294,7 +298,7 @@
           <span class="price-main">갈치조림 14,000원 · 고등어조림 12,000원</span>
           <span class="price-sub">공기밥 추가 1,000원 · 우도땅콩막걸리 5,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">가게가 작아 오픈 직후·점심 대기 길다</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">오픈·점심 대기 길다</span></div>
         <div class="post-text">
           <p>평일 아침 성산일출봉 쪽 볼일을 보고 나오니 배가 고팠다. 아침 여덟 시 반이면 문을 여는 집이 있다길래 바로 차를 돌렸다. 성산읍 동류암로 41, 도로에서 한 블록 들어간 자리에 흰 건물 <strong>맛나식당</strong>이 있다. 1990년에 문을 연 노포다. 간판 아래 유리창에 ‘갈치조림’, ‘고등어조림’이라고 큼직하게 써 붙어 있고, 문 옆에는 노란 ‘주차금지’ 안내판이 서 있다.</p>
           <p>가게는 작다. 네 사람 앉는 테이블이 몇 개 안 된다. 대신 회전이 빨라서 자리에 앉으면 반찬이 먼저 금방 나온다. 메뉴는 갈치조림과 고등어조림 둘뿐이다. 갈치조림 14,000원, 고등어조림 12,000원. 갈치랑 고등어를 반반 섞어 달라고도 할 수 있는데 2인분부터다. 공기밥 추가는 1,000원이고, 물과 반찬, 수저는 셀프다.</p>
@@ -628,6 +632,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

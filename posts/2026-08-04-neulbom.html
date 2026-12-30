@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>제주시 노형동 늘봄흑돼지 — 참숯 흑돼지와 멜젓, 주차는 넓고 숯불은 센 편｜제주 돌담집</title>
 <meta name="description" content="8월 초 공항 쪽 일 끝나고 들른 노형동 늘봄흑돼지. 참숯에 구운 흑돼지와 멜젓, 껍데기까지 맛있다. 1인분 22,000~26,000원과 센 숯불 화력, 붐비는 홀, 셀프 구이 방식은 미리 알고 가자.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-08-04-neulbom.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -294,7 +298,7 @@
           <span class="price-main">흑돼지 삼겹살·목살·항정살·가브리살·갈매기살·양념구이 각 22,000원</span>
           <span class="price-sub">늘봄정식 15,000원 · 생갈비 26,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">1인분 22,000~26,000원, 가벼운 가격 아님</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">1인 22,000~26,000원</span></div>
         <div class="post-text">
           <p>8월 초 저녁, 공항 쪽에 볼일이 끝나고 그대로 노형동으로 넘어가 저녁을 먹었다. 한라대학로 큰길가의 <strong>늘봄흑돼지</strong>. 한라대입구 사거리에서 한라대 쪽으로 조금 들어가면 나오는 2층 단독 건물이라 밤에는 간판 불빛이 멀리서도 보인다. 건물 앞뒤로 주차장이 넓어 차로 가기 편하다.</p>
           <p>앉자마자 참숯을 담은 화로에 석쇠가 올라오고, 칼집이 촘촘히 들어간 흑돼지 생고기랑 새송이버섯이 나온다. 숯불 화력이 세서 고기는 금방 익는다. 한눈을 팔면 가장자리가 금세 타니 뒤집는 타이밍을 놓치면 안 됨. 껍데기를 석쇠 가장자리에 올려 노릇하게 구워 먹으면 쫀득한 식감이 별미다. 고기는 멜젓에 찍어 양파절임·파절이랑 함께 먹으면 느끼함이 확 잡힌다. 기본 반찬으로 나오는 양념게장이랑 연두부, 열무김치도 밥을 부른다.</p>
@@ -618,6 +622,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

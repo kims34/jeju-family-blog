@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>机场·新济州美食合集（16家）｜济州岛美食 自费实评・附韩文地址</title>
 <meta name="description" content="济州机场·新济州（老衡洞·莲洞·机场周边）16家自费实评合集：机场附近猪肉汤面、海螺刀削面、黑猪肉、猪蹄、紫菜包饭等，附韩文地址（可直接粘贴到Naver地图）、参考价格与真实优缺点。无赞助。">
 <meta name="keywords" content="济州机场附近美食,济州机场美食,机场美食,新济州美食,莲洞美食,老衡洞美食,济州岛美食,济州岛必吃,济州在地人推荐,济州岛自由行,济州黑猪肉,济州猪肉汤面,济州海螺刀削面,Naver地图,无赞助自费,doldamjeju">
@@ -211,6 +211,10 @@
     .shop-card { grid-template-columns: 1fr; }
     .shop-thumb img { height: auto; aspect-ratio: 16 / 9; min-height: 0; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -476,5 +480,10 @@
 
   <footer class="site-footer">济州石墙之家 · doldamjeju.com/zh/area/</footer>
 </div>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
+</script>
 </body>
 </html>

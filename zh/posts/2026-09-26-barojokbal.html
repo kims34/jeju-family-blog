@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Baro猪蹄包饭（老衡洞）— 无腥味Q弹猪蹄，嫩豆腐汤是赠送的｜济州石墙之家</title>
 <meta name="description" content="一天分 6 次煮的济州生猪蹄，노형동 바로족발보쌈。猪蹄不腥又弹，点主菜还送一碗辣嫩豆腐汤。晚市要等位、店里吵，불족발 口感偏硬，这些有点遗憾。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-09-26-barojokbal.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">原味猪蹄 31,000/36,000/42,000韩元</span>
           <span class="price-sub">猪蹄&辣猪蹄(中) 42,000韩元 · 荞麦冷面(小) 7,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">晚市高峰要等位，店里吵</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">晚市高峰排队、吵</span></div>
         <div class="post-text">
           <p>为晚饭吃什么纠结半天，最后还是定了猪蹄。老衡洞济州第一高中对面的<strong>바로족발보쌈</strong>，一到晚市本馆、别馆都挤满人。猪蹄是一天分 6 次煮的济州生猪蹄，几乎没腥味，皮弹肉嫩。点主菜送一碗辣嫩的순두부찌개，正好解腻。</p>
           <p>这天点了上面堆着大块年糕的 족발·불족발 各半（中 42,000 韩元）。个人觉得比起辣的불족발，原味족발 的软嫩更好；불족발 的肉有时偏硬。配 막국수和주먹밥就很实在。</p>
@@ -610,6 +614,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

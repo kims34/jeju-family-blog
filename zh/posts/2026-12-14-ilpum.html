@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>一品嫩豆腐 济州老衡店 — 济州分店里最合我口味的一家，24 小时营业｜济州石墙之家</title>
 <meta name="description" content="济州的一品嫩豆腐分店不少，可味道真不一样。几乎都吃遍之后，最对我的还是老衡店。24 小时营业，早上早点去也方便，避开午饭高峰和停满车的停车场就行。">
 <link rel="canonical" href="https://doldamjeju.com/zh/posts/2026-12-14-ilpum.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -292,7 +296,7 @@
           <span class="price-main">招牌/海鲜/混合/肥牛/解酒嫩豆腐 各10,000韩元</span>
           <span class="price-sub">牛肠嫩豆腐 11,000韩元</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">午饭高峰（12点前后）排队久</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 缺点</span><span class="con-txt">午饭高峰排队久</span></div>
         <div class="post-text">
           <p>济州的一品嫩豆腐分店实在多，跟老婆也常纠结“今天去哪家”；去过多家才发现味道并不全一样。其中最合我口味的，是老衡洞的<strong>一品嫩豆腐 济州老衡店</strong>。我自称算个粉丝，几乎没漏过哪家分店；这家豆腐嫩得成团、汤头深又带点辣。现煮的石锅饭配上香喷喷的锅巴水，什么时候去都一个样。</p>
           <p>早上有早安排的日子、很晚下班的夜里，24 小时全年无休，不挑时间随时能来，这点最好。自助小菜台的菜也实在，一碗饭很快就见底。只是午饭高峰（12 点前后）排队挺长，楼后的停车场也很快停满；小菜偶尔会觉得偏咸。</p>
@@ -608,6 +612,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

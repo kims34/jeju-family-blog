@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>제주 남원 범일분식 — 이름은 분식집인데 순대만 판다, 들깨 듬뿍 걸쭉한 순댓국에 막창 찹쌀순대｜제주 돌담집</title>
 <meta name="description" content="일요일 아침 남원포구 쪽 볼일을 보고 들렀다. 이름은 분식집인데 떡볶이도 김밥도 없이 순대백반과 막창 찹쌀순대만 나온다. 들깨가루가 듬뿍 들어간 뚝배기 국물은 추어탕처럼 걸쭉하고 구수하다. 깻잎지에 순대를 싸 먹으면 딱이고, 가게가 작아 점심 무렵엔 기다릴 때가 있다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-12-20-beomil.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -294,7 +298,7 @@
           <span class="price-main">순대백반 10,000원 · 순대 한접시 12,000원</span>
           <span class="price-sub">제주 쌀 막걸리 3,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">들깨 향 진하고 국물 걸쭉, 호불호 갈려</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">진한 들깨·걸쭉한 국물</span></div>
         <div class="post-text">
           <p>일요일 아침, 남원포구 쪽 볼일을 보고 나오는데 공기가 차서 뜨끈한 게 땡겼다. 남원읍 태위로 658, 포구로 내려가는 길목에 오래된 단층 가게가 있다. 청록색 간판에 큼직하게 ‘범일분식’. 이름만 보면 떡볶이 파는 동네 분식집 같지만 창문에 붙은 건 ‘막창 찹쌀순대’, ‘순대백반 전문’, 이 두 장뿐이다. 떡볶이도 김밥도 없다.</p>
           <p>문을 열고 들어가니 가게는 아담하다. 왼쪽에 입식 테이블 몇 개, 안쪽에는 좌식 자리가 있다. 테이블 수가 많지 않아 혼자 가면 옆자리에 합석할 수도 있다. 아기의자는 없고, 벽에는 오래된 연예인 싸인과 명함이 붙어 있다. 메뉴는 사실상 세 가지다. 순대백반, 순대 한접시, 그리고 제주 쌀 막걸리.</p>
@@ -628,6 +632,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

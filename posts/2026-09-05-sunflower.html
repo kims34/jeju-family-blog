@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>노랑해바라기김밥 — 새벽 5시에 여는 평화로 초입 김밥과 따뜻한 어묵｜제주 돌담집</title>
 <meta name="description" content="새벽 5시에 여는 평화로 초입 노랑해바라기김밥. 유부 튀김이 들어간 고소한 김밥에 700원 따뜻한 어묵, 무료 주차까지 좋다. 다만 매운 어묵 한줄은 꽤 맵고, 늦게 가면 조기 소진될 수 있다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-09-05-sunflower.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">정성 한줄 3,500원 · 제주 톳/키토/유부/멸치 한줄 4,500원</span>
           <span class="price-sub">어묵 700원(3꼬치 2,000원)</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">매운 어묵 한 줄은 꽤 맵다</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">매운 어묵 꽤 맵다</span></div>
         <div class="post-text">
           <p>공항이나 서귀포로 넘어가는 평화로 초입에 있는 <strong>노랑해바라기김밥</strong>. 새벽 5시에 문을 연다. 이른 아침 공항 갈 일 있는 날 아침 겸 들르기 딱 좋다. 김밥은 기본 정성 한줄(3,500원)부터 구성이 알차다. 700원짜리 따뜻한 어묵도 꼭 곁들여야 한다. 국물이 얼큰해서 해장에 좋다.</p>
           <p>튀긴 유부가 들어가 은근히 고소하고, 무료 주차가 되는 게 큰 장점. 다만 매운 어묵 한줄은 생각보다 꽤 맵다. 매운 걸 잘 못 먹으면 주의해야 한다. 매장이 아담해서 피크엔 포장이 편하고, 오후 늦게 가면 재료가 소진돼 원하는 김밥이 없을 수 있음. 수요일은 쉰다. 시간대에 따라 응대가 무뚝뚝하게 느껴질 때가 있다.</p>
@@ -610,6 +614,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>

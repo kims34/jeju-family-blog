@@ -2,7 +2,7 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>자매국수 — 공항 근처 깔끔한 고기국수·비빔국수, 주차장이 넓어졌다｜제주 돌담집</title>
 <meta name="description" content="5월 공항 마중 가는 길에 들른 자매국수. 담백하고 진한 고기국수와 매콤달콤한 비빔국수, 36개월 이하 아기국수 무료까지. 넓어진 전용 주차장이 좋지만 점심 피크 웨이팅은 감안해야 한다.">
 <link rel="canonical" href="https://doldamjeju.com/posts/2026-05-17-jamae.html">
@@ -244,6 +244,10 @@
     .feed.list-mode .post-title { line-height: 1.38; max-height: none; padding-bottom: 1px; }
     .feed.list-mode .post-excerpt { line-height: 1.42; max-height: none; padding-bottom: 1px; }
   }
+/* ZOOM_LOCK_CSS_START */
+  /* 2026-12-30 page pinch-zoom lock (user): page/article text pinch-zoom off; Leaflet maps keep their own two-finger zoom */
+  html, body { touch-action: pan-x pan-y; }
+/* ZOOM_LOCK_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -291,7 +295,7 @@
           <span class="price-main">고기국수 10,000원 · 비빔국수 10,000원</span>
           <span class="price-sub">돔베고기(소) 19,000원</span>
         </div>
-        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">점심 피크·주말엔 대기 길다</span></div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 아쉬운 점</span><span class="con-txt">점심 피크·주말엔 대기 길다</span></div>
         <div class="post-text">
           <p>5월 중순, 공항으로 손님 마중 나간 길에 점심을 먹으려고 <strong>자매국수</strong>에 들렀다. 이호이동으로 이전한 뒤 매장과 주차장이 훨씬 넓어졌다. 공항에서 가까워 제주 일정의 시작이나 마무리에 들르기 좋은 자리다.</p>
           <p>고기국수 10,000원은 담백하면서도 진한 육수. 비빔국수는 매콤달콤하고, 야들야들한 돔베고기 곁들이면 좋다. 36개월 이하 아기국수는 무료라서 아이 데리고 오기 좋다.</p>
@@ -609,6 +613,11 @@
   window.addEventListener('load', function () { setTimeout(initVisible, 30); });
   setTimeout(initVisible, 60);
 })();
+</script>
+<script>
+/* ZOOM_LOCK_JS_START */
+(function(){function inMap(t){try{return !!(t&&t.closest&&t.closest('.leaflet-container'));}catch(e){return false;}}document.addEventListener('gesturestart',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('gesturechange',function(e){if(!inMap(e.target)){e.preventDefault();}},{passive:false});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1&&!inMap(e.target)){e.preventDefault();}},{passive:false});})();
+/* ZOOM_LOCK_JS_END */
 </script>
 </body>
 </html>
