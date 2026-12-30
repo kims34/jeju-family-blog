@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 09:21:23 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:52:49 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -224,6 +224,14 @@
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 한 끼</category>
       <description>수요일 점심에 함덕 골목 안 쌀국수집에 갔다. 차돌 쌀국수는 12,000원이고 연두부튀김 분짜, 갈비 쌀국수도 있다. 사골 육수가 깔끔하고 차돌박이와 숙주가 듬뿍이다. 줄 서서 주문하는 셀프 시스템에 공기밥은 무료다. 러너 할인 1,000원도 있다. 브레이크가 14:30~17:30이고 일·월은 쉰다.</description>
+    </item>
+    <item>
+      <title>모슬포 미영이네 — 항구 앞에서 김에 싸 먹는 고등어회, 겨울 방어회까지</title>
+      <link>https://doldamjeju.com/posts/2026-12-15-miyeong.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-15-miyeong.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>화요일 오후 모슬포항에 들렀다가 늦은 점심을 먹었다. 은빛 껍질을 남긴 고등어회는 비린내 없이 고소하고 쫄깃하다. 김에 양념밥과 회, 야채양념장을 올려 싸 먹으면 접시가 금방 빈다. 겨울 제철 방어회도 같이 나오고, 웨이팅이 길어 이른 저녁이 노림수다.</description>
     </item>
     <item>
       <title>제주 겨울 북서풍·폭설 대비 실전 체크리스트</title>

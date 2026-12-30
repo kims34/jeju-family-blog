@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 09:21:23 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:52:49 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -224,6 +224,14 @@
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州一餐</category>
       <description>周三中午去了咸德巷子里的越南米粉店。차돌 쌀국수 12,000韩元，还有연두부튀김 분짜、갈비 쌀국수。牛骨汤清爽，烤牛肉片和豆芽给得很足。先排队点餐的自主模式，米饭免费。跑者有1,000韩元优惠。午休14:30~17:30，周日、周一休息。</description>
+    </item>
+    <item>
+      <title>济州摹瑟浦 미영이네 — 港口前用海苔包着吃的青花鱼刺身，冬天还有鰤鱼</title>
+      <link>https://doldamjeju.com/zh/posts/2026-12-15-miyeong.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-15-miyeong.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+      <category>济州一餐</category>
+      <description>周二下午去摹瑟浦港办事，顺便吃了顿晚午饭。保留银色鱼皮的青花鱼刺身一点不腥，又香又糯。海苔上放调味饭、鱼片和蔬菜调味酱包着吃，一盘很快就见底。冬天还有当季鰤鱼刺身，排队久，早点来吃早晚饭更稳。</description>
     </item>
     <item>
       <title>济州冬季西北风与降雪实用应对清单</title>

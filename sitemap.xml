@@ -382,6 +382,18 @@
     </image:image>
   </url>
   <url>
+    <loc>https://doldamjeju.com/posts/2026-12-15-miyeong.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-15-miyeong.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-15-miyeong.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/food-2026-12-15-miyeong.jpg</image:loc>
+      <image:title>모슬포 미영이네 — 항구 앞에서 김에 싸 먹는 고등어회, 겨울 방어회까지</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://doldamjeju.com/posts/2026-12-15.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-15.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-15.html"/>
@@ -1279,6 +1291,18 @@
     <image:image>
       <image:loc>https://doldamjeju.com/food-2026-12-16-maji.jpg</image:loc>
       <image:title>마지 — 咸德周三午饭，牛骨汤的차돌 쌀국수配연두부튀김 분짜</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://doldamjeju.com/zh/posts/2026-12-15-miyeong.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-15-miyeong.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-15-miyeong.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/food-2026-12-15-miyeong.jpg</image:loc>
+      <image:title>济州摹瑟浦 미영이네 — 港口前用海苔包着吃的青花鱼刺身，冬天还有鰤鱼</image:title>
     </image:image>
   </url>
   <url>
