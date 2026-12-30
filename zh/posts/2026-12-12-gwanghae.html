@@ -230,15 +230,15 @@
      Touch behaviour + .mp-gesture-toast styles come from map_gesture_shared.GESTURE_CSS. */
   .mini-map { position: relative; width: 100%; height: 190px; background: var(--surface-soft); overflow: hidden; }
 
-  /* Cooperative map gestures (2026-12-29): one finger scrolls the page, two fingers pan/zoom.
+  /* Cooperative map gestures (2026-12-29, v7 2026-12-30): one finger scrolls the page, two fingers pan/zoom.
      Shared by /map.html (4 languages) and every mini map via map_gesture_shared.py. */
   .mp-gesture-toast { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); z-index: 1200; max-width: calc(100% - 28px); margin: 0; padding: 4px 11px; border-radius: 999px; background: rgba(36, 38, 40, 0.62); color: #fff; font-size: 11px; font-weight: 700; line-height: 1.5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; opacity: 0; transition: opacity 0.2s ease; }
   .mp-gesture-toast.is-on { opacity: 1; }
   @media (max-width: 820px), (pointer: coarse) {
-    /* 2026-12-30 v6 (Android WebView compositor fix, user): on the dedicated /map.html page the
-       map container is STATICALLY touch-action:none — the browser/app compositor cannot start a
-       whole-page pinch before JS sees the 2nd finger. One-finger map drag and two-finger pinch
-       are both handled inside Leaflet on /map.html (dragging:true, touchZoom:true). */
+    /* 2026-12-30 v7 — STATIC touch-action:none on the dedicated /map.html surface is kept from v6:
+       the Android WebView compositor can never start a whole-page pinch (do NOT change to pan-y).
+       One-finger drags are scrolled by __mpCoopGestures (window.scrollBy) and two-finger drag/pinch
+       is handled by the same helper, because Leaflet dragging/touchZoom are off on coarse pointers. */
     .mp-map, .mp-map .leaflet-container { touch-action: none !important; }
     /* Detail mini map keeps one-finger page scrolling (touch-action:pan-y); a 2-finger pinch
        is cancelled in the capture phase by ZOOM_LOCK_JS (touchstart + touchmove preventDefault). */
@@ -470,16 +470,15 @@
 </script>
 <script>
 (function () {
-  /* Cooperative map gestures (2026-12-29) — shared by map.html (4 languages) and every mini map.
-     Touch: one finger scrolls the page (touch-action: pan-y); two fingers pan + pinch-zoom at once.
+  /* Cooperative map gestures (2026-12-29, v7 2026-12-30) — shared by map.html (4 languages) and every mini map.
+     Touch: one finger scrolls the page — from JS (window.scrollBy) on the static touch-action:none
+     /map.html surface, natively on touch-action:pan-y mini maps — and two fingers pan + pinch-zoom
+     the map at once. Short taps are never prevented so marker popups keep opening.
      Desktop: Leaflet mouse drag + wheel zoom remain enabled by the map options in the caller. */
   function __mpCoopGestures(map, el, opts) {
     if (!map || !el || el.__mpCoopReady) return;
     el.__mpCoopReady = true;
     opts = opts || {};
-    /* 2026-12-30 v6: /map.html uses native Leaflet dragging + touchZoom on a static
-       touch-action:none surface (no custom pinch maths, no double handling). */
-    if (opts.native) return;
     var msg = opts.toast || el.getAttribute('data-gesture-msg') || '';
     var toastEl = document.createElement('div');
     toastEl.className = 'mp-gesture-toast';
@@ -502,6 +501,27 @@
     }
     var coarse = !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
     if (!coarse) return;
+
+    /* 2026-12-30 v7: on a static touch-action:none surface the browser cannot scroll the page
+       itself, so one-finger drags are turned into document scrolls here. On pan-y surfaces
+       (detail mini maps) the scroll stays native and only the toast is shown — never both. */
+    var jsScroll = false;
+    if (opts.scrollPage) {
+      try { jsScroll = getComputedStyle(el).touchAction === 'none'; } catch (err) { jsScroll = false; }
+    }
+    function scrollPageBy(dy) {
+      var before = window.pageYOffset;
+      try {
+        window.scrollBy({ top: dy, left: 0, behavior: 'instant' });
+      } catch (err) {
+        window.scrollBy(0, dy);
+      }
+      if (window.pageYOffset === before) {
+        /* legacy WebKit ignores the options form (or scroll-behavior interfered) — nudge scrollTop */
+        var se = document.scrollingElement || document.documentElement;
+        if (se) se.scrollTop = se.scrollTop + dy;
+      }
+    }
 
     var zooming = false, moved = false, zoom = 0, center = null, animRequest = null;
     var pinchStartLatLng = null, startDist = 0, startZoom = 0, centerPoint = null, single = null;
@@ -527,6 +547,7 @@
       if (e.touches && e.touches.length === 2 && !zooming) {
         if (e.cancelable) e.preventDefault();
         hideToast();
+        /* v7: a 2nd finger immediately cancels the one-finger page scroll and starts map pan/pinch */
         single = null;
         var p1 = pointOf(e.touches[0]), p2 = pointOf(e.touches[1]);
         centerPoint = map.getSize().divideBy(2);
@@ -545,8 +566,9 @@
         return;
       }
       if (e.touches && e.touches.length === 1 && !zooming) {
-        var p = pointOf(e.touches[0]);
-        single = { x: p.x, y: p.y, fired: false };
+        /* v7: no preventDefault on touchstart — a short tap must still reach markers/popups */
+        var t0 = e.touches[0];
+        single = { x: t0.clientX, y: t0.clientY, lastY: t0.clientY, fired: false };
       }
     }
     function onMove(e) {
@@ -565,9 +587,16 @@
       }
       if (!zooming && single && e.touches && e.touches.length === 1) {
         var t = e.touches[0];
-        var r = el.getBoundingClientRect();
-        var dx = (t.clientX - r.left) - single.x, dy = (t.clientY - r.top) - single.y;
+        var dx = t.clientX - single.x, dy = t.clientY - single.y;
         if (!single.fired && (dx * dx + dy * dy) > 25) { single.fired = true; showToast(); }
+        if (single.fired && jsScroll) {
+          /* v7: touch-action:none surface → scroll the document ourselves (finger up = page down).
+             Below the 5px threshold nothing is prevented, so taps still click the markers. */
+          if (e.cancelable) e.preventDefault();
+          var step = single.lastY - t.clientY;
+          single.lastY = t.clientY;
+          if (step) scrollPageBy(step);
+        }
       }
     }
     function onEnd(e) {
@@ -661,7 +690,7 @@
 </script>
 <script>
 /* ZOOM_LOCK_JS_START */
-(function(){function zlBlock(e){if(e.touches&&e.touches.length>1&&e.cancelable){e.preventDefault();}}document.addEventListener('gesturestart',function(e){e.preventDefault();},{passive:false,capture:true});document.addEventListener('gesturechange',function(e){e.preventDefault();},{passive:false,capture:true});document.addEventListener('touchstart',zlBlock,{passive:false,capture:true});document.addEventListener('touchmove',zlBlock,{passive:false,capture:true});})();
+(function(){function zlBlock(e){if(e.touches&&e.touches.length>1&&e.cancelable){e.preventDefault();}}document.addEventListener('gesturestart',function(e){e.preventDefault();},{passive:false,capture:true});document.addEventListener('gesturechange',function(e){e.preventDefault();},{passive:false,capture:true});document.addEventListener('gestureend',function(e){e.preventDefault();},{passive:false,capture:true});document.addEventListener('touchstart',zlBlock,{passive:false,capture:true});document.addEventListener('touchmove',zlBlock,{passive:false,capture:true});})();
 /* ZOOM_LOCK_JS_END */
 </script>
 </body>

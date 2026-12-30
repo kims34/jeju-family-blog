@@ -340,7 +340,7 @@
 </div>
 <script>
 /* ZOOM_LOCK_JS_START */
-(function(){function zlBlock(e){if(e.touches&&e.touches.length>1&&e.cancelable){e.preventDefault();}}document.addEventListener('gesturestart',function(e){e.preventDefault();},{passive:false,capture:true});document.addEventListener('gesturechange',function(e){e.preventDefault();},{passive:false,capture:true});document.addEventListener('touchstart',zlBlock,{passive:false,capture:true});document.addEventListener('touchmove',zlBlock,{passive:false,capture:true});})();
+(function(){function zlBlock(e){if(e.touches&&e.touches.length>1&&e.cancelable){e.preventDefault();}}document.addEventListener('gesturestart',function(e){e.preventDefault();},{passive:false,capture:true});document.addEventListener('gesturechange',function(e){e.preventDefault();},{passive:false,capture:true});document.addEventListener('gestureend',function(e){e.preventDefault();},{passive:false,capture:true});document.addEventListener('touchstart',zlBlock,{passive:false,capture:true});document.addEventListener('touchmove',zlBlock,{passive:false,capture:true});})();
 /* ZOOM_LOCK_JS_END */
 </script>
 </body>
