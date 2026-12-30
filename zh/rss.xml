@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 10:23:38 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:34:19 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -280,6 +280,14 @@
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州一餐</category>
       <description>周五晚上，去了道莲一洞的水产打包店。한우육회+탕탕이 26,800韩元、멍게회一盒15,000韩元是招牌。买回家吃没有比这更合适的。周转快所以够新鲜，老板也亲切。楼后只能停2~3辆，周一休息。</description>
+    </item>
+    <item>
+      <title>济州涯月 고이정 — 大麦秸秆火初烤的黑猪肉厚切，店员全程帮烤</title>
+      <link>https://doldamjeju.com/zh/posts/2026-12-10-goijeong.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-10-goijeong.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <category>济州一餐</category>
+      <description>初冬傍晚去涯月汉潭海边吹风，顺路进了这家店。用大麦秸秆火初烤过的黑猪梅花肉和五花肉又厚又嫩，店员全程帮忙烤，一直开到半夜12点。只是근고기 600g 75,000韩元，价格偏高一点，最后几块肉会放凉。</description>
     </item>
     <item>
       <title>老衡 만강촌옛날칼국수 — 整只鸡腿的칼국수，보리밥和面条无限续</title>

@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 10:23:38 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:34:19 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -280,6 +280,14 @@
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 한 끼</category>
       <description>금요일 저녁, 도련일동 수산물 포장집에 다녀왔다. 한우육회+탕탕이 26,800원, 멍게회 한 접시 15,000원이 시그니처다. 집에서 먹으려면 이만한 데가 없다. 회전율이 빠른 편이라 회가 신선하고 사장님이 친절하다. 건물 뒤 주차는 2~3대뿐이고 월요일은 쉰다.</description>
+    </item>
+    <item>
+      <title>제주 애월 고이정 — 보리짚불 향 입은 흑돼지 근고기, 직원이 다 구워 준다</title>
+      <link>https://doldamjeju.com/posts/2026-12-10-goijeong.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-10-goijeong.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>초겨울 저녁에 애월 한담 쪽으로 바람 쐬러 나갔다가 들른 집이다. 보리짚불로 한 번 초벌한 흑돼지 목살·삼겹살이 두툼한데 속도 부드럽다. 직원이 다 구워 주고 밤 12시까지 연다. 다만 근고기 600g 75,000원, 가격대는 있는 편이고 끝쪽 고기는 좀 식는다.</description>
     </item>
     <item>
       <title>노형 만강촌옛날칼국수 — 보리밥·면사리 무한리필, 가성비 확실한 도민 한 그릇</title>
