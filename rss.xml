@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 08:52:30 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:11:19 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -192,6 +192,14 @@
       <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 한 끼</category>
       <description>일요일 아침 남원포구 쪽 볼일을 보고 들렀다. 이름은 분식집인데 떡볶이도 김밥도 없이 순대백반과 막창 찹쌀순대만 나온다. 들깨가루가 듬뿍 들어간 뚝배기 국물은 추어탕처럼 걸쭉하고 구수하다. 깻잎지에 순대를 싸 먹으면 딱이고, 가게가 작아 점심 무렵엔 기다릴 때가 있다.</description>
+    </item>
+    <item>
+      <title>성산일출봉 청운식당 — 1994년부터 성산일출봉 아래, 갈치회·통갈치조림 한 상에 값은 관광지값</title>
+      <link>https://doldamjeju.com/posts/2026-12-19-cheongun.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-19-cheongun.html</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>토요일 낮, 성산일출봉에 올랐다가 내려와 점심을 먹었다. 1994년부터 성산일출봉 바로 아래 자리를 지킨 해물당이다. 얼음 올린 접시에 나오는 갈치회는 쫄깃하고 비리지 않다. 통갈치조림은 매콤한 양념에 문어·전복까지 들어간다. 다만 갈치조림(소) 45,000원, 특선 세트 2인 170,000원이라 값은 관광지값이다.</description>
     </item>
     <item>
       <title>연동 돈떵이 — 연탄불 향 진한 근고기, 주차는 포기하는 셈 치자</title>

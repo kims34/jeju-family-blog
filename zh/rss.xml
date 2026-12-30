@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 08:52:30 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:11:19 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -192,6 +192,14 @@
       <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州一餐</category>
       <description>周日早上在南原浦附近办完事顺路进来。名字叫小吃店，却没有炒年糕也没有紫菜包饭，只卖米肠套餐和牛肠糯米米肠。紫苏粉放得足，砂锅汤像泥鳅汤一样浓稠又香。用芝麻叶酱菜包米肠吃正合适；店小，中午前后可能要等。</description>
+    </item>
+    <item>
+      <title>城山日出峰 清云食堂 — 1994年就在日出峰脚下，带鱼生鱼片到整条带鱼炖锅一桌全齐，价格是景区价</title>
+      <link>https://doldamjeju.com/zh/posts/2026-12-19-cheongun.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-19-cheongun.html</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+      <category>济州一餐</category>
+      <description>周六中午，爬完城山日出峰下来吃午饭。这家海产店从1994年起就一直守在日出峰脚下同一个位置。铺在冰上的带鱼生鱼片弹牙不腥，整条带鱼炖锅是甜辣酱汁，里面还有章鱼和鲍鱼。只是炖带鱼(小)45,000韩元、特选套餐2人170,000韩元，确实是景区价。</description>
     </item>
     <item>
       <title>新济州 연동 돈떵이 — 炭火香浓的근고기，停车就别想了</title>

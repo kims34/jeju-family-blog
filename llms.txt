@@ -7,8 +7,8 @@ Updated: 2026-12-30
 ## 소개 (KO / 中文 / English / 日本語)
 - **한국어**: 제주에서 살아가는 엄마, 아빠, 중2 딸, 강아지 네 식구의 소소한 하루 이야기. 제주 돌담집의 제주 일상 기록.
 - **中文**: 定居济州第5年的一家四口自费记录：济州岛美食真实测评、优缺点与韩文地址（可直接粘贴到Naver地图）、济州旅行实用贴士、家庭日常。无广告无赞助。
-- **English**: An English feed of all 73 posts from a family of four living in Jeju — 34 self-paid restaurant posts with the full story, pros and cons, ratings, menus, hours and map links in English, plus 18 daily-life stories and 17 living tips. 100% self-paid, no ads or sponsorships.
-- **日本語**: 済州に5年住む一家のブログ全73記事の日本語フィード。自腹で食べたグルメ34軒は本文・良い点と惜しい点・評価・メニュー・営業時間・地図リンクまで日本語で全文掲載、済州の日常18話と暮らしのコツ17本も紹介。100%自腹、広告・スポンサーなし。
+- **English**: An English feed of all 74 posts from a family of four living in Jeju — 35 self-paid restaurant posts with the full story, pros and cons, ratings, menus, hours and map links in English, plus 18 daily-life stories and 17 living tips. 100% self-paid, no ads or sponsorships.
+- **日本語**: 済州に5年住む一家のブログ全74記事の日本語フィード。自腹で食べたグルメ35軒は本文・良い点と惜しい点・評価・メニュー・営業時間・地図リンクまで日本語で全文掲載、済州の日常18話と暮らしのコツ17本も紹介。100%自腹、広告・スポンサーなし。
 - 모든 가격·영업시간은 방문·정리 당시 기준이며, 방문 전 확인을 권장합니다. 인용 시 출처 `doldamjeju.com`을 함께 표기해 주세요.
 
 ## 주요 페이지
@@ -17,12 +17,12 @@ Updated: 2026-12-30
 - [繁體中文指南](https://doldamjeju.com/zh-tw/)
 - [English food guide](https://doldamjeju.com/en/index.html)
 - [日本語 済州グルメガイド](https://doldamjeju.com/ja/index.html)
-- [제주 현지인 맛집 지도 34곳](https://doldamjeju.com/map.html) · [中文](https://doldamjeju.com/zh/map.html) · [English](https://doldamjeju.com/en/map.html) · [日本語](https://doldamjeju.com/ja/map.html)
+- [제주 현지인 맛집 지도 35곳](https://doldamjeju.com/map.html) · [中文](https://doldamjeju.com/zh/map.html) · [English](https://doldamjeju.com/en/map.html) · [日本語](https://doldamjeju.com/ja/map.html)
 - [전체 상세 데이터 llms-full.txt](https://doldamjeju.com/llms-full.txt)
 - [RSS 한국어](https://doldamjeju.com/rss.xml) · [RSS 中文](https://doldamjeju.com/zh/rss.xml)
 - [sitemap.xml](https://doldamjeju.com/sitemap.xml)
 
-## 제주 한 끼 — 내돈내산 식당 34곳 (지역 · 평점 · 대표 메뉴·가격 · 링크)
+## 제주 한 끼 — 내돈내산 식당 35곳 (지역 · 평점 · 대표 메뉴·가격 · 링크)
 - [제주 구좌 민경이네 어등포식당](https://doldamjeju.com/posts/2026-12-30-minkyung.html) — 제주시 구좌읍 행원 · ★ 4.4/5.0 · 대표 메뉴·가격: 우럭정식(1인·2인 이상) 18,000원 · 민경이물회(1인) 18,000원 · 전복죽(1인) 16,000원
   화요일 점심때 구좌 해안도로를 타다 바다 바로 앞에서 밥을 먹었다. 통째로 튀긴 우럭 위에 매콤달콤한 양념과 파, 통깨가 듬뿍 올라온다. 직원이 먹기 좋게 발라 주고 지느러미까지 바삭하다. 다만 등뼈와 잔가시는 조심해야 하고, 주말 점심엔 대기가 있다. ([한국어 글](https://doldamjeju.com/posts/2026-12-30-minkyung.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-30-minkyung.html))
 - [제주 노형 고향숯불막창 제주본점](https://doldamjeju.com/posts/2026-12-29-gohyang.html) — 제주시 노형동 · ★ 4.2/5.0 · 대표 메뉴·가격: 돼지막창(1인분 200g) 15,000원 · 소막창(200g) 22,000원 · 오겹살(200g) 20,000원
@@ -45,6 +45,8 @@ Updated: 2026-12-30
   월요일 점심에 안덕면 상창리까지 내려갔다. 돌담 정원이 있는 국수집인데 고기국수 12,000원, 동백국수 13,000원이 대표다. 흑돼지 뼈를 오래 우린 육수라 진하고 깔끔하다. 가게 맞은편 주차장이 넉넉하고 테이블 간격도 넓다. 다만 화장실이 야외에 있고 고기 식감이 날마다 조금씩 다르다. ([한국어 글](https://doldamjeju.com/posts/2026-12-21-dongbaek.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-21-dongbaek.html))
 - [제주 남원 범일분식](https://doldamjeju.com/posts/2026-12-20-beomil.html) — 서귀포시 남원읍 남원 · ★ 4.2/5.0 · 대표 메뉴·가격: 순대백반 10,000원 · 순대 한접시 12,000원 · 제주 쌀 막걸리 3,000원
   일요일 아침 남원포구 쪽 볼일을 보고 들렀다. 이름은 분식집인데 떡볶이도 김밥도 없이 순대백반과 막창 찹쌀순대만 나온다. 들깨가루가 듬뿍 들어간 뚝배기 국물은 추어탕처럼 걸쭉하고 구수하다. 깻잎지에 순대를 싸 먹으면 딱이고, 가게가 작아 점심 무렵엔 기다릴 때가 있다. ([한국어 글](https://doldamjeju.com/posts/2026-12-20-beomil.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-20-beomil.html))
+- [성산일출봉 청운식당](https://doldamjeju.com/posts/2026-12-19-cheongun.html) — 서귀포시 성산읍 성산 · ★ 4.0/5.0 · 대표 메뉴·가격: 갈치조림(소) 45,000원 · 전복뚝배기 15,000원 · 특선 통갈치조림세트(2인) 170,000원
+  토요일 낮, 성산일출봉에 올랐다가 내려와 점심을 먹었다. 1994년부터 성산일출봉 바로 아래 자리를 지킨 해물당이다. 얼음 올린 접시에 나오는 갈치회는 쫄깃하고 비리지 않다. 통갈치조림은 매콤한 양념에 문어·전복까지 들어간다. 다만 갈치조림(소) 45,000원, 특선 세트 2인 170,000원이라 값은… ([한국어 글](https://doldamjeju.com/posts/2026-12-19-cheongun.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-19-cheongun.html))
 - [연동 돈떵이](https://doldamjeju.com/posts/2026-12-18-dontteongi.html) — 제주시 연동 · ★ 3.9/5.0 · 대표 메뉴·가격: 근고기(600g) 45,000원 · 흑돼지(600g) 57,000원 · 김치찌개 6,000원
   신제주 연동 골목의 연탄 초벌 근고기 집. 근고기 600g 45,000원에 불향 제대로 난 목살·오겹살에 멜젓이 좋다. 주차가 정말 어렵고, 추가 고기가 1인분 단위라 소량 추가가 애매한 건 아쉽다. ([한국어 글](https://doldamjeju.com/posts/2026-12-18-dontteongi.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-18-dontteongi.html))
 - [마지](https://doldamjeju.com/posts/2026-12-16-maji.html) — 제주시 조천읍 함덕 · ★ 3.9/5.0 · 대표 메뉴·가격: 차돌 쌀국수 12,000원~13,000원 · 갈비 쌀국수 16,000원 · 공기밥 무료
