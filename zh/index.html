@@ -9,13 +9,16 @@
   <meta name="geo.region" content="KR-49">
   <meta name="geo.placename" content="Jeju-si, Jeju-do">
 <link rel="canonical" href="https://doldamjeju.com/zh/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "济州石墙之家",
   "alternateName": ["濟州石牆之家", "제주 돌담집", "doldamjeju"],
-  "url": "https://doldamjeju.com/zh/"
+  "url": "https://doldamjeju.com/zh/",
+  "image": "https://doldamjeju.com/gureum-avatar.jpg"
 }
 </script>
 <link rel="alternate" hreflang="ko" href="https://doldamjeju.com/">
@@ -70,6 +73,11 @@
   .masthead { display: flex; flex-direction: column; gap: 10px; padding: 18px 4px 22px; border-bottom: 1.5px solid var(--ink); margin-bottom: 20px; }
   .masthead-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
   .blog-title { margin: 0; font-size: clamp(26px, 5.8vw, 36px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+  /* 看板头像（2026-12-30）：手机 48px / 桌面 60px */
+  .masthead-brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .brand-avatar { display: block; flex: 0 0 auto; width: 48px; height: 48px; border-radius: 50%; object-fit: cover; background: #d7dfea; border: 2px solid #FFFFFF; box-shadow: 0 2px 7px rgba(36, 38, 40, 0.14); }
+  @media (min-width: 720px) { .brand-avatar { width: 60px; height: 60px; } }
+  @media (prefers-color-scheme: dark) { .brand-avatar { border-color: rgba(242, 238, 230, 0.30); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45); } }
   .blog-sub { margin: 0; font-size: 15px; color: var(--ink-muted); }
   /* Live Jeju weather capsule in the masthead (2026-12-29) — hidden until a reading arrives */
   .weather-pill {
@@ -333,7 +341,10 @@
 <div class="wrap">
   <header class="masthead">
     <div class="masthead-top">
-      <h1 class="blog-title">济州石墙之家</h1>
+      <div class="masthead-brand">
+        <img class="brand-avatar" src="/gureum-avatar.jpg" alt="云朵" width="48" height="48" decoding="async">
+        <h1 class="blog-title">济州石墙之家</h1>
+      </div>
       <div class="masthead-right">
         <a class="map-link" href="map.html">🗺️ 美食地图</a>
         <nav class="lang-switch" aria-label="语言切换">

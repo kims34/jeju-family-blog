@@ -9,6 +9,8 @@
 <meta name="geo.region" content="KR-49">
 <meta name="geo.placename" content="Jeju-si, Jeju-do">
 <link rel="canonical" href="https://doldamjeju.com/en/index.html">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" hreflang="ko" href="https://doldamjeju.com/">
 <link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/index.html">
 <link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/index.html">
@@ -528,7 +530,8 @@
     "제주 돌담집",
     "doldamjeju"
   ],
-  "url": "https://doldamjeju.com/en/"
+  "url": "https://doldamjeju.com/en/",
+  "image": "https://doldamjeju.com/gureum-avatar.jpg"
 }
 </script>
 <style>
@@ -611,6 +614,11 @@
     letter-spacing: -0.02em;
     line-height: 1.2;
   }
+  /* Mascot avatar beside the masthead title (2026-12-30, user: "너무 크게 올리지는 말고") — 48px mobile / 60px desktop */
+  .masthead-brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .brand-avatar { display: block; flex: 0 0 auto; width: 48px; height: 48px; border-radius: 50%; object-fit: cover; background: #d7dfea; border: 2px solid #FFFFFF; box-shadow: 0 2px 7px rgba(36, 38, 40, 0.14); }
+  @media (min-width: 720px) { .brand-avatar { width: 60px; height: 60px; } }
+  @media (prefers-color-scheme: dark) { .brand-avatar { border-color: rgba(242, 238, 230, 0.30); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45); } }
   .issue-meta {
     font-size: 13px;
     font-weight: 600;
@@ -1386,7 +1394,10 @@
 <div class="wrap">
   <header class="masthead">
     <div class="masthead-top">
-      <h1 class="blog-title">Jeju Stone Wall House</h1>
+      <div class="masthead-brand">
+        <img class="brand-avatar" src="/gureum-avatar.jpg" alt="Gureumi" width="48" height="48" decoding="async">
+        <h1 class="blog-title">Jeju Stone Wall House</h1>
+      </div>
       <div class="masthead-right">
         <a class="map-link" href="map.html">🗺️ Food Map</a>
         <nav class="lang-switch" aria-label="Language">
