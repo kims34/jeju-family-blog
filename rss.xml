@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 10:06:16 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:23:38 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -264,6 +264,14 @@
       <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 일상</category>
       <description>딸이 이집트 전시를 보러 가자고 했다. 몇 달 전부터 고대 이집트 영상을 보더니 파라오 이름을 줄줄 외우기 시작했다. 아내는 “애가 갑자기 왜 저러냐” 했고, 나는 “가자” 했다. 서울 빛의 시어터에서 한 이집트 특별전이다.</description>
+    </item>
+    <item>
+      <title>제주 애월 제주광해 애월점 — 통갈치구이 한 상에 전복·새우장까지, 바다 보며 밥 비웠다</title>
+      <link>https://doldamjeju.com/posts/2026-12-12-gwanghae.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-12-gwanghae.html</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>토요일 점심, 애월해안로를 타다 한라봉 조형물이 붙은 2층 매장으로 올라갔다. 창밖이 그대로 애월 바다다. 통갈치구이는 껍질이 바삭하고 속은 촉촉하다. 고등어구이, 전복·새우장, 뚝배기, 흑미밥까지 상이 꽉 찬다. 주말 점심은 웨이팅이 길고 가격대는 높은 편이다.</description>
     </item>
     <item>
       <title>삼화수산 — 금요일 저녁 도련동 회 포장집, 한우육회+탕탕이에 멍게회 한 접시</title>

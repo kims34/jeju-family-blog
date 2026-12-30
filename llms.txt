@@ -7,8 +7,8 @@ Updated: 2026-12-30
 ## 소개 (KO / 中文 / English / 日本語)
 - **한국어**: 제주에서 살아가는 엄마, 아빠, 중2 딸, 강아지 네 식구의 소소한 하루 이야기. 제주 돌담집의 제주 일상 기록.
 - **中文**: 定居济州第5年的一家四口自费记录：济州岛美食真实测评、优缺点与韩文地址（可直接粘贴到Naver地图）、济州旅行实用贴士、家庭日常。无广告无赞助。
-- **English**: An English feed of all 77 posts from a family of four living in Jeju — 38 self-paid restaurant posts with the full story, pros and cons, ratings, menus, hours and map links in English, plus 18 daily-life stories and 17 living tips. 100% self-paid, no ads or sponsorships.
-- **日本語**: 済州に5年住む一家のブログ全77記事の日本語フィード。自腹で食べたグルメ38軒は本文・良い点と惜しい点・評価・メニュー・営業時間・地図リンクまで日本語で全文掲載、済州の日常18話と暮らしのコツ17本も紹介。100%自腹、広告・スポンサーなし。
+- **English**: An English feed of all 78 posts from a family of four living in Jeju — 39 self-paid restaurant posts with the full story, pros and cons, ratings, menus, hours and map links in English, plus 18 daily-life stories and 17 living tips. 100% self-paid, no ads or sponsorships.
+- **日本語**: 済州に5年住む一家のブログ全78記事の日本語フィード。自腹で食べたグルメ39軒は本文・良い点と惜しい点・評価・メニュー・営業時間・地図リンクまで日本語で全文掲載、済州の日常18話と暮らしのコツ17本も紹介。100%自腹、広告・スポンサーなし。
 - 모든 가격·영업시간은 방문·정리 당시 기준이며, 방문 전 확인을 권장합니다. 인용 시 출처 `doldamjeju.com`을 함께 표기해 주세요.
 
 ## 주요 페이지
@@ -17,12 +17,12 @@ Updated: 2026-12-30
 - [繁體中文指南](https://doldamjeju.com/zh-tw/)
 - [English food guide](https://doldamjeju.com/en/index.html)
 - [日本語 済州グルメガイド](https://doldamjeju.com/ja/index.html)
-- [제주 현지인 맛집 지도 38곳](https://doldamjeju.com/map.html) · [中文](https://doldamjeju.com/zh/map.html) · [English](https://doldamjeju.com/en/map.html) · [日本語](https://doldamjeju.com/ja/map.html)
+- [제주 현지인 맛집 지도 39곳](https://doldamjeju.com/map.html) · [中文](https://doldamjeju.com/zh/map.html) · [English](https://doldamjeju.com/en/map.html) · [日本語](https://doldamjeju.com/ja/map.html)
 - [전체 상세 데이터 llms-full.txt](https://doldamjeju.com/llms-full.txt)
 - [RSS 한국어](https://doldamjeju.com/rss.xml) · [RSS 中文](https://doldamjeju.com/zh/rss.xml)
 - [sitemap.xml](https://doldamjeju.com/sitemap.xml)
 
-## 제주 한 끼 — 내돈내산 식당 38곳 (지역 · 평점 · 대표 메뉴·가격 · 링크)
+## 제주 한 끼 — 내돈내산 식당 39곳 (지역 · 평점 · 대표 메뉴·가격 · 링크)
 - [제주 구좌 민경이네 어등포식당](https://doldamjeju.com/posts/2026-12-30-minkyung.html) — 제주시 구좌읍 행원 · ★ 4.4/5.0 · 대표 메뉴·가격: 우럭정식(1인·2인 이상) 18,000원 · 민경이물회(1인) 18,000원 · 전복죽(1인) 16,000원
   화요일 점심때 구좌 해안도로를 타다 바다 바로 앞에서 밥을 먹었다. 통째로 튀긴 우럭 위에 매콤달콤한 양념과 파, 통깨가 듬뿍 올라온다. 직원이 먹기 좋게 발라 주고 지느러미까지 바삭하다. 다만 등뼈와 잔가시는 조심해야 하고, 주말 점심엔 대기가 있다. ([한국어 글](https://doldamjeju.com/posts/2026-12-30-minkyung.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-30-minkyung.html))
 - [제주 노형 고향숯불막창 제주본점](https://doldamjeju.com/posts/2026-12-29-gohyang.html) — 제주시 노형동 · ★ 4.2/5.0 · 대표 메뉴·가격: 돼지막창(1인분 200g) 15,000원 · 소막창(200g) 22,000원 · 오겹살(200g) 20,000원
@@ -59,6 +59,8 @@ Updated: 2026-12-30
   제주에 일품순두부 지점이 많아도 맛은 다 같지 않다. 여러 군데 다녀 본 기준으로는 노형점이 제일 낫다. 24시간이라 아침 일찍 가기 좋고, 점심 웨이팅과 주차 만차만 피하면 된다. ([한국어 글](https://doldamjeju.com/posts/2026-12-14-ilpum.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-14-ilpum.html))
 - [모슬포 부두식당](https://doldamjeju.com/posts/2026-12-13-budu.html) — 서귀포 대정 모슬포 · ★ 4.1/5.0 · 대표 메뉴·가격: 고등어회(대) 90,000원 · 대방어회(대) 100,000원 · 모슬포 특대방어(대) 140,000원 · 갈치국 15,000원
   일요일 점심, 모슬포항에 들렀다가 ‘Since 1964’ 간판이 붙은 부두식당에 들어갔다. 은빛 껍질을 남긴 고등어회는 고소하고 쫄깃하다. 김에 양념밥·묵은지·양파절임을 올려 싸 먹으면 접시가 금방 빈다. 겨울 대방어회도 두툼하고 기름져 입에서 녹는다. 피크엔 웨이팅이 길고 응대가 거칠 때가 있다. ([한국어 글](https://doldamjeju.com/posts/2026-12-13-budu.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-13-budu.html))
+- [제주 애월 제주광해 애월점](https://doldamjeju.com/posts/2026-12-12-gwanghae.html) — 제주시 애월읍 · ★ 4.5/5.0 · 대표 메뉴·가격: 갈치구이 세트 79,000원 · 광해모둠 小 108,000원 · 항공모함 왕갈치조림 199,000원 · 해물뚝배기 14,000원
+  토요일 점심, 애월해안로를 타다 한라봉 조형물이 붙은 2층 매장으로 올라갔다. 창밖이 그대로 애월 바다다. 통갈치구이는 껍질이 바삭하고 속은 촉촉하다. 고등어구이, 전복·새우장, 뚝배기, 흑미밥까지 상이 꽉 찬다. 주말 점심은 웨이팅이 길고 가격대는 높은 편이다. ([한국어 글](https://doldamjeju.com/posts/2026-12-12-gwanghae.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-12-gwanghae.html))
 - [삼화수산](https://doldamjeju.com/posts/2026-12-11-samhwa.html) — 제주시 도련일동 · ★ 4.2/5.0 · 대표 메뉴·가격: 한우육회+탕탕이 26,800원 · 멍게회 15,000원 · 모듬회 한 접시 32,000원
   금요일 저녁, 도련일동 수산물 포장집에 다녀왔다. 한우육회+탕탕이 26,800원, 멍게회 한 접시 15,000원이 시그니처다. 집에서 먹으려면 이만한 데가 없다. 회전율이 빠른 편이라 회가 신선하고 사장님이 친절하다. 건물 뒤 주차는 2~3대뿐이고 월요일은 쉰다. ([한국어 글](https://doldamjeju.com/posts/2026-12-11-samhwa.html) · [中文](https://doldamjeju.com/zh/posts/2026-12-11-samhwa.html))
 - [노형 만강촌옛날칼국수](https://doldamjeju.com/posts/2026-12-09-mangangchon.html) — 제주시 노형동 · ★ 4.0/5.0 · 대표 메뉴·가격: 닭반마리 칼국수 9,900원 · 닭칼국수 8,500원 · 옛날통닭(한마리) 11,000원

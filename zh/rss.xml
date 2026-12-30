@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 10:06:16 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:23:38 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -264,6 +264,14 @@
       <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
       <category>济州日常</category>
       <description>女儿最近迷上古埃及，天天背法老的名字。到了海报前，她往图坦卡蒙和图特摩斯正中间一站，认真比了个耶。平时叫她拍照就跑。</description>
+    </item>
+    <item>
+      <title>济州涯月 제주광해 애월점 — 整条烤带鱼配鲍鱼虾酱，看着大海吃完一桌</title>
+      <link>https://doldamjeju.com/zh/posts/2026-12-12-gwanghae.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-12-gwanghae.html</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+      <category>济州一餐</category>
+      <description>周六中午沿着涯月海岸路开，看到柑橘造型雕塑就上了二楼。窗外就是涯月大海。整条烤带鱼外皮酥脆，鱼肉软嫩。还有烤青花鱼、酱鲍鱼虾、砂锅汤、黑米饭，一桌摆得满满当当。周末中午排队久，价格偏高。</description>
     </item>
     <item>
       <title>삼화수산 — 周五晚上道莲洞的生鱼片打包店，韩牛生拌牛肉+탕탕이配一盒海鞘</title>
