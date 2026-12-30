@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 09:11:19 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:21:23 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -208,6 +208,14 @@
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
       <category>제주 한 끼</category>
       <description>신제주 연동 골목의 연탄 초벌 근고기 집. 근고기 600g 45,000원에 불향 제대로 난 목살·오겹살에 멜젓이 좋다. 주차가 정말 어렵고, 추가 고기가 1인분 단위라 소량 추가가 애매한 건 아쉽다.</description>
+    </item>
+    <item>
+      <title>표선 당케올레국수 — 걸쭉하고 칼칼한 보말칼국수, 면 아래에 밥이 숨어 있다</title>
+      <link>https://doldamjeju.com/posts/2026-12-17-dangkae.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-17-dangkae.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 한 끼</category>
+      <description>아침 일찍 표선까지 내려온 김에 들른 집이다. 보말을 갈아 넣은 국물이 걸쭉하고 청양고추로 칼칼하다. 면을 다 건져 먹고 나면 그릇 아래 밥알이 남아 있어 죽처럼 마무리하게 된다. 보말칼국수 12,000원. 다만 점심때는 대기가 길고 간이 센 편이다.</description>
     </item>
     <item>
       <title>마지 — 함덕 수요일 점심, 사골 육수 차돌 쌀국수와 연두부튀김 분짜</title>

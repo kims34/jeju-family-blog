@@ -358,6 +358,18 @@
     </image:image>
   </url>
   <url>
+    <loc>https://doldamjeju.com/posts/2026-12-17-dangkae.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-17-dangkae.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-17-dangkae.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/food-2026-12-17-dangkae.jpg</image:loc>
+      <image:title>표선 당케올레국수 — 걸쭉하고 칼칼한 보말칼국수, 면 아래에 밥이 숨어 있다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://doldamjeju.com/posts/2026-12-16-maji.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-16-maji.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-16-maji.html"/>
@@ -1243,6 +1255,18 @@
     <image:image>
       <image:loc>https://doldamjeju.com/dontteongi-1.jpg</image:loc>
       <image:title>新济州 연동 돈떵이 — 炭火香浓的근고기，停车就别想了</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://doldamjeju.com/zh/posts/2026-12-17-dangkae.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-17-dangkae.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-17-dangkae.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/food-2026-12-17-dangkae.jpg</image:loc>
+      <image:title>表善 당케올레국수 — 浓稠微辣的海螺刀削面，面条底下还藏着饭</image:title>
     </image:image>
   </url>
   <url>
