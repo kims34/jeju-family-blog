@@ -7,8 +7,8 @@ Updated: 2026-12-30
 ## 소개 (KO / 中文 / English / 日本語)
 - **한국어**: 제주에서 살아가는 엄마, 아빠, 중2 딸, 강아지 네 식구의 소소한 하루 이야기. 제주 돌담집의 제주 일상 기록.
 - **中文**: 定居济州第5年的一家四口自费记录：济州岛美食真实测评、优缺点与韩文地址（可直接粘贴到Naver地图）、济州旅行实用贴士、家庭日常。无广告无赞助。
-- **English**: An English feed of all 78 posts from a family of four living in Jeju — 39 self-paid restaurant posts with the full story, pros and cons, ratings, menus, hours and map links in English, plus 18 daily-life stories and 17 living tips. 100% self-paid, no ads or sponsorships.
-- **日本語**: 済州に5年住む一家のブログ全78記事の日本語フィード。自腹で食べたグルメ39軒は本文・良い点と惜しい点・評価・メニュー・営業時間・地図リンクまで日本語で全文掲載、済州の日常18話と暮らしのコツ17本も紹介。100%自腹、広告・スポンサーなし。
+- **English**: An English feed of all 79 posts from a family of four living in Jeju — 39 self-paid restaurant posts with the full story, pros and cons, ratings, menus, hours and map links in English, plus 19 daily-life stories and 17 living tips. 100% self-paid, no ads or sponsorships.
+- **日本語**: 済州に5年住む一家のブログ全79記事の日本語フィード。自腹で食べたグルメ39軒は本文・良い点と惜しい点・評価・メニュー・営業時間・地図リンクまで日本語で全文掲載、済州の日常19話と暮らしのコツ17本も紹介。100%自腹、広告・スポンサーなし。
 - 모든 가격·영업시간은 방문·정리 당시 기준이며, 방문 전 확인을 권장합니다. 인용 시 출처 `doldamjeju.com`을 함께 표기해 주세요.
 
 ## 주요 페이지
@@ -142,6 +142,7 @@ Updated: 2026-12-30
 - [제주 동쪽 vs 서쪽, 주말 하루 나들이 동선 잡는 법](https://doldamjeju.com/posts/2026-03-14.html) — 한라산을 사이에 두고 제주 동쪽과 서쪽은 분위기가 꽤 다르다. 조용한 숲이랑 오름, 성산 쪽 바다를 보고 싶으면 동쪽, 탁 트인 노을이랑 협재·애월 해안 드라이브를 즐기고 싶으면 서쪽 코스가 잘 맞는다. 같은 제주라도 하루에 동쪽이랑 서쪽을 오가면 차 안에서 보내는 시간이 길어지니 오늘 기분과 날씨에… ([中文](https://doldamjeju.com/zh/posts/2026-03-14.html))
 
 ## 제주 일상
+- [7월 캠핑카 사진 속 구름이는 아내만 올려다보고 있었다](https://doldamjeju.com/posts/2026-12-30.html) — 수요일 오후, 제주는 9도에 흐림이다. 해가 없는 만큼 바람이 더 차게 느껴지더라. 밤에는 이슬비가 온다고 해서 캠핑카 문이나 한번 여닫아 보고 들어왔다. 한 해 마무리한다고 폰 앨범을 정리하다가 검색창에 ‘구름’을 쳤더니 사진이 한 줄로 쫙 나왔다. 제일 위가 7월 17일 금요일, 점심 12시 9분.…
 - [구름이 전용 담요인 줄 알았는데, 원래 주인이 따로 있었다](https://doldamjeju.com/posts/2026-12-29.html) — 화요일 낮에 집에 잠깐 들어왔더니 거실 소파 위가 평소랑 달랐다. 담요가 뭉쳐진 채로 아래까지 흘러내려 있다. 아내가 또 어디 놔둔 건가 싶어 집어 올리려는데, 담요 속에서 하얀 털 뭉치가 슬쩍 나왔다. 구름이다. 파스텔 줄무늬 담요를 이불 삼아 머리까지 덮고, 턱만 소파에 대고 나를 빤히 본다. 그…
 - [시내엔 비가 부슬부슬, 1100도로는 눈꽃 터널이었다](https://doldamjeju.com/posts/2026-12-28.html) — 월요일 오전, 시내 볼일 보고 올라오는 길이었다. 시내는 7도에 비가 부슬부슬 오더라. 앞유리에 뭐가 묻었나 싶어 와이퍼를 한 번 돌렸는데 진짜 빗방울이었음. 이 날씨에 위로 올라가면 뭐가 나올지 짐작은 했는데, 이 정도일 줄은 몰랐다.
 - [바다 차박 가려고 캠핑카 싣던 날, 눈이 먼저 왔다](https://doldamjeju.com/posts/2026-12-27-camper-snow.html) — 토요일 저녁에 캠핑카에 이불이랑 그릇, 라면 박스까지 실었다. 일요일 아침에 바다로 나갈 생각이었다. 아내가 “일기예보 보니까 비 온다던데” 했다. 나는 “제주 비는 금방 그친다”고 했다. 이 말이 화근이었다.

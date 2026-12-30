@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 12:07:56 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:03:19 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -17,6 +17,14 @@
       <title>济州石墙之家</title>
       <link>https://doldamjeju.com/zh/</link>
     </image>
+    <item>
+      <title>7月房车里的那张照片，云朵只抬头盯着老婆</title>
+      <link>https://doldamjeju.com/zh/posts/2026-12-30.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2026-12-30.html</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>济州日常</category>
+      <description>周三下午济州9度、阴天。整理手机相册时搜了一下“云朵”，最上面跳出来的是7月17日在房车床上拍的照片：云朵坐在靠垫上，只抬头盯着老婆，舌头还悄悄伸出来一点。</description>
+    </item>
     <item>
       <title>济州旧左 민경이네 어등포식당 — 海边整条炸黑鲪，甜辣酱汁拌饭全吃光</title>
       <link>https://doldamjeju.com/zh/posts/2026-12-30-minkyung.html</link>

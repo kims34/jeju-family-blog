@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 12:07:56 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:03:19 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -17,6 +17,14 @@
       <title>제주 돌담집</title>
       <link>https://doldamjeju.com/</link>
     </image>
+    <item>
+      <title>7월 캠핑카 사진 속 구름이는 아내만 올려다보고 있었다</title>
+      <link>https://doldamjeju.com/posts/2026-12-30.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2026-12-30.html</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>수요일 오후, 제주는 9도에 흐림이다. 해가 없는 만큼 바람이 더 차게 느껴지더라. 밤에는 이슬비가 온다고 해서 캠핑카 문이나 한번 여닫아 보고 들어왔다. 한 해 마무리한다고 폰 앨범을 정리하다가 검색창에 ‘구름’을 쳤더니 사진이 한 줄로 쫙 나왔다. 제일 위가 7월 17일 금요일, 점심 12시 9분. 캠핑카 침대 위에서 찍은 사진이었다.</description>
+    </item>
     <item>
       <title>제주 구좌 민경이네 어등포식당 — 바다 앞에서 통째로 튀긴 우럭, 매콤달콤 양념에 밥 다 비웠다</title>
       <link>https://doldamjeju.com/posts/2026-12-30-minkyung.html</link>

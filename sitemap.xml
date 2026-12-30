@@ -70,6 +70,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://doldamjeju.com/posts/2026-12-30.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-30.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-30.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/day-2026-12-30.jpg</image:loc>
+      <image:title>7월 캠핑카 사진 속 구름이는 아내만 올려다보고 있었다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://doldamjeju.com/posts/2026-12-30-minkyung.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-30-minkyung.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-30-minkyung.html"/>
@@ -1003,6 +1015,18 @@
     <image:image>
       <image:loc>https://doldamjeju.com/tip-2026-03-14-west-east.jpg</image:loc>
       <image:title>제주 동쪽 vs 서쪽, 주말 하루 나들이 동선 잡는 법</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://doldamjeju.com/zh/posts/2026-12-30.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-30.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-30.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/day-2026-12-30.jpg</image:loc>
+      <image:title>7月房车里的那张照片，云朵只抬头盯着老婆</image:title>
     </image:image>
   </url>
   <url>
