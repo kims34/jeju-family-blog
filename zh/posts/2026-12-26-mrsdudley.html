@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -281,6 +298,7 @@
           <span class="price-main">菲力 39,000韩元 · 肋排 39,900韩元</span>
           <span class="price-sub">角虾奶油意面 18,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">菲力39,000韩元、双人套餐6~10万，价格不轻</span></div>
         <div class="post-text">
           <p>周五晚上，想着一年快收尾了，一家人吃顿西餐吧。家里还有云朵，不想在外面坐太久，就打包回家吃。店在西归浦东烘洞居民中心对面、동홍로99번길 的<strong>미세스더들리스테이크하우스</strong>（Mrs. Dudley Steakhouse）。一次点了不少。</p>
           <p>肉还不错。黄漆熟成菲力不柴、很嫩；烤肋排酱不冲，肉一碰就脱骨。角虾奶油意面、青橘酱肋排这种把济州食材放进西餐的菜，也挺有意思。</p>
@@ -299,7 +317,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>菲力 39,000 韩元、双人套餐 6~10 万韩元，价格不轻</li>
+                <li><strong>菲力 39,000 韩元、双人套餐 6~10 万韩元</strong>，价格不轻</li>
                 <li>每月第2、4个周二店休，撞上就白跑一趟</li>
                 <li>打包后炸物脆度和意面温度会掉</li>
                 <li>菜单多，第一次点单有点麻烦</li>

@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -277,6 +294,7 @@
           <span class="price-main">흑돼지 삼겹살·목살·항정살·가브리살·갈매기살·양념구이 각 22,000원</span>
           <span class="price-sub">늘봄정식 15,000원 · 생갈비 26,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">1인분 22,000~26,000원, 가벼운 가격 아님</span></div>
         <div class="post-text">
           <p>8월 초 저녁, 공항 쪽에 볼일이 끝나고 그대로 노형동으로 넘어가 저녁을 먹었다. 한라대학로 큰길가의 <strong>늘봄흑돼지</strong>. 한라대입구 사거리에서 한라대 쪽으로 조금 들어가면 나오는 2층 단독 건물이라 밤에는 간판 불빛이 멀리서도 보인다. 건물 앞뒤로 주차장이 넓어 차로 가기 편하다.</p>
           <p>앉자마자 참숯을 담은 화로에 석쇠가 올라오고, 칼집이 촘촘히 들어간 흑돼지 생고기랑 새송이버섯이 나온다. 숯불 화력이 세서 고기는 금방 익는다. 한눈을 팔면 가장자리가 금세 타니 뒤집는 타이밍을 놓치면 안 됨. 껍데기를 석쇠 가장자리에 올려 노릇하게 구워 먹으면 쫀득한 식감이 별미다. 고기는 멜젓에 찍어 양파절임·파절이랑 함께 먹으면 느끼함이 확 잡힌다. 기본 반찬으로 나오는 양념게장이랑 연두부, 열무김치도 밥을 부른다.</p>
@@ -296,7 +314,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>1인분 22,000~26,000원 — 가벼운 가격이 아니다</li>
+                <li><strong>1인분 22,000~26,000원</strong> — 가벼운 가격이 아니다</li>
                 <li>숯불 화력이 세서 뒤집는 타이밍을 놓치면 탄다</li>
                 <li>홀이 넓고 시끌벅적, 피크엔 대기와 연기</li>
                 <li>직접 구워야 한다</li>

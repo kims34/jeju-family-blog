@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -274,6 +291,7 @@
           <span class="price-main">정성 한줄 3,500원 · 제주 톳/키토/유부/멸치 한줄 4,500원</span>
           <span class="price-sub">어묵 700원(3꼬치 2,000원)</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">매운 어묵 한 줄은 꽤 맵다</span></div>
         <div class="post-text">
           <p>공항이나 서귀포로 넘어가는 평화로 초입에 있는 <strong>노랑해바라기김밥</strong>. 새벽 5시에 문을 연다. 이른 아침 공항 갈 일 있는 날 아침 겸 들르기 딱 좋다. 김밥은 기본 정성 한줄(3,500원)부터 구성이 알차다. 700원짜리 따뜻한 어묵도 꼭 곁들여야 한다. 국물이 얼큰해서 해장에 좋다.</p>
           <p>튀긴 유부가 들어가 은근히 고소하고, 무료 주차가 되는 게 큰 장점. 다만 매운 어묵 한줄은 생각보다 꽤 맵다. 매운 걸 잘 못 먹으면 주의해야 한다. 매장이 아담해서 피크엔 포장이 편하고, 오후 늦게 가면 재료가 소진돼 원하는 김밥이 없을 수 있음. 수요일은 쉰다. 시간대에 따라 응대가 무뚝뚝하게 느껴질 때가 있다.</p>
@@ -290,7 +308,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>매운 어묵 한줄은 꽤 맵다</li>
+                <li><strong>매운 어묵 한줄은 꽤 맵다</strong></li>
                 <li>매장이 아담해 피크엔 포장이 낫고, 늦게 가면 조기 소진</li>
                 <li>응대가 다소 무뚝뚝할 때가 있다</li>
                 <li>수요일 휴무</li>

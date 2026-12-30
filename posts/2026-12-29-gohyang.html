@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -278,6 +295,7 @@
           <span class="price-main">돼지막창(1인분 200g) 15,000원 · 소막창(200g) 22,000원</span>
           <span class="price-sub">오겹살(200g) 20,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">막창·생갈비는 외국산, 제주산은 돼지만</span></div>
         <div class="post-text">
           <p>월요일 저녁, 아내가 막창이 땡긴다고 해서 노형까지 나갔다. 노형오거리 근처 월랑로4길 골목, <strong>고향숯불막창 제주본점</strong>이다. 검은 간판에 빨간 ‘숯불’ 글씨, 아래로 파란 차양막이 딱 눈에 띈다. 간판 밑에 ‘이야기가 있는 막창 전문점’이라는 문구가 붙어 있는데, 오래된 골목 가게 냄새가 났음.</p>
           <p>저녁 7시쯤 들어갔더니 테이블 절반 넘게 차 있었다. 안이 아주 넓진 않고 테이블이 열두 개쯤 빡빡하게 들어서 있다. 주방이 오픈형이라 고기 굽는 냄새가 바로 올라온다. 겉옷은 차에 두고 들어왔는데 그걸 잘했더라. 숯불 냄새가 옷에 진하게 밴다.</p>
@@ -303,7 +321,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>막창·소막창·생갈비는 캐나다·미국산 혼합, 제주산은 오겹살·항정살·가브리살뿐</li>
+                <li><strong>막창·소막창·생갈비는 캐나다·미국산 혼합</strong>, 제주산은 오겹살·항정살·가브리살뿐</li>
                 <li>주말 저녁엔 대기가 있고 자리 간격이 좁아 시끌벅적하다</li>
                 <li>일요일 휴무, 오후 4시에 열어 점심에는 못 먹는다</li>
                 <li>혼자 가면 200g 한 판이라 양이 꽤 부담된다</li>

@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -278,6 +295,7 @@
           <span class="price-main">炖带鱼 14,000韩元 · 炖青花鱼 12,000韩元</span>
           <span class="price-sub">加饭 1,000韩元 · 牛岛花生米酒 5,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">店小，开门后和午饭时间排队久</span></div>
         <div class="post-text">
           <p>工作日早上在城山日出峰这边办完事出来，肚子正饿。听说有家早上8点半就开门的店，马上掉头过去。西归浦市城山邑东流岩路41号，从大路拐进一小段，白色平房就是<strong>맛나식당</strong>。1990年开门的老店。招牌下面的玻璃窗上贴着大大的“갈치조림”“고등어조림”，门边立着一块黄色“禁止停车”的牌子。</p>
           <p>店不大，四人桌也就几张。不过翻台快，一坐下小菜很快就上。菜单只有炖带鱼和炖青花鱼两样。炖带鱼14,000韩元，炖青花鱼12,000韩元。也可以要把带鱼和青花鱼各一半混着做，但要2人份起。加饭1,000韩元，水、小菜和餐具都是自助。</p>
@@ -305,7 +323,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>店小，开门后和午饭时间排队久</li>
+                <li><strong>店小</strong>，开门后和午饭时间排队久</li>
                 <li>材料售完或停止取号时会提前关门</li>
                 <li>周三·周日休息，14:30收档（部分地图写14:00）</li>
                 <li>带鱼块大小有时偏小</li>

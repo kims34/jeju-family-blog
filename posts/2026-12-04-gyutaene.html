@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -274,6 +291,7 @@
           <span class="price-main">양곱창모듬 70,000원 · 특양 80,000원</span>
           <span class="price-sub">차돌박이 25,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">양곱창모듬 70,000원·특양 80,000원 부담</span></div>
         <div class="post-text">
           <p>한 주 마무리한 금요일 저녁, 아내랑 노연로까지 나가 양곱창을 먹기로 했다. <strong>규태네양곱창 본점</strong>은 오래된 동네 노포 분위기가 물씬 난다. 실내가 아담하고 주방을 마주 보는 다찌 테이블 구조라, 앉아 있으면 차돌박이부터 양·곱창·대창·막창까지 직원분이 처음부터 끝까지 알맞은 굽기로 구워 준다. 굽는 걸 신경 안 써도 된다는 게 이 집 제일 큰 장점.</p>
           <p>마늘 양념 덕분에 누린내가 거의 잡혀 있다. 빨리 익는 차돌박이로 입맛을 돋우고, 노릇하게 익은 특양이랑 곱이 꽉 찬 곱창을 특제 소스·상추겉절이에 곁들이면 저녁 한 끼로도 술안주로도 충분하다. 배춧국도 잘 어울리고.</p>
@@ -291,7 +309,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>양곱창모듬 70,000원·특양 80,000원 — 가볍게 먹기엔 부담</li>
+                <li><strong>양곱창모듬 70,000원·특양 80,000원</strong> — 가볍게 먹기엔 부담</li>
                 <li>전용 주차장이 없다</li>
                 <li>저녁 피크엔 대기·기름 냄새·단체석 부족</li>
                 <li>직원 응대가 무뚝뚝하게 느껴질 때가 있다</li>

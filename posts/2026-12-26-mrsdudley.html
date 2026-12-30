@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -280,6 +297,7 @@
           <span class="price-main">안심스테이크 39,000원 · 폭립 39,900원</span>
           <span class="price-sub">딱새우 크림파스타 18,000원</span>
         </div>
+<div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">안심 39,000원, 2인 세트 6만~10만 원대로 부담</span></div>
 <div class="post-text">
           <p>금요일 저녁. 한 해 마무리 기분도 낼 겸 가족끼리 양식 먹자고 정했다. 구름이도 있고 해서 밖에서 오래 앉아 있기보다는 포장해 와 집에서 먹는 쪽으로. 서귀포 동홍동 주민센터 맞은편, 동홍로99번길 <strong>미세스더들리스테이크하우스</strong>다. 메뉴를 꽤 푸짐하게 담아 왔다.</p>
           <p>고기는 괜찮았다. 황칠숙성 안심 스테이크는 퍽퍽하지 않고 부드러웠고, 바비큐 폭립도 양념이 과하게 자극적이지 않으면서 살이 잘 발렸다. 딱새우 크림파스타, 청귤청 폭립처럼 제주 재료를 양식에 녹인 메뉴도 눈에 띄었고.</p>
@@ -298,7 +316,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>안심 39,000원·2인 세트 6만~10만 원대로 가격이 가볍지 않다</li>
+                <li><strong>안심 39,000원·2인 세트 6만~10만 원대</strong>로 가격이 가볍지 않다</li>
                 <li>매월 2·4주 화요일은 휴무라 그날 걸리면 헛걸음</li>
                 <li>포장하면 튀김 바삭함·파스타 온기가 떨어진다</li>
                 <li>메뉴가 많아 처음 주문할 때 번거롭다</li>

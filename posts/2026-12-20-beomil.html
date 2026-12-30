@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -277,6 +294,7 @@
           <span class="price-main">순대백반 10,000원 · 순대 한접시 12,000원</span>
           <span class="price-sub">제주 쌀 막걸리 3,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">들깨 향 진하고 국물 걸쭉, 호불호 갈려</span></div>
         <div class="post-text">
           <p>일요일 아침, 남원포구 쪽 볼일을 보고 나오는데 공기가 차서 뜨끈한 게 땡겼다. 남원읍 태위로 658, 포구로 내려가는 길목에 오래된 단층 가게가 있다. 청록색 간판에 큼직하게 ‘범일분식’. 이름만 보면 떡볶이 파는 동네 분식집 같지만 창문에 붙은 건 ‘막창 찹쌀순대’, ‘순대백반 전문’, 이 두 장뿐이다. 떡볶이도 김밥도 없다.</p>
           <p>문을 열고 들어가니 가게는 아담하다. 왼쪽에 입식 테이블 몇 개, 안쪽에는 좌식 자리가 있다. 테이블 수가 많지 않아 혼자 가면 옆자리에 합석할 수도 있다. 아기의자는 없고, 벽에는 오래된 연예인 싸인과 명함이 붙어 있다. 메뉴는 사실상 세 가지다. 순대백반, 순대 한접시, 그리고 제주 쌀 막걸리.</p>
@@ -304,7 +322,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>들깨 향이 진하고 국물이 걸쭉해 맑은 순대국을 생각하면 호불호</li>
+                <li><strong>들깨 향이 진하고 국물이 걸쭉해</strong> 맑은 순대국을 생각하면 호불호</li>
                 <li>막창순대 특유의 내장 향이 날 수 있다</li>
                 <li>가게가 아담해 점심 무렵엔 대기·합석</li>
                 <li>재료 소진 시 조기 마감 (지도엔 평일 13시까지로 적힌 곳도)</li>

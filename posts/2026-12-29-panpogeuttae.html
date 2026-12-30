@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -274,6 +291,7 @@
           <span class="price-main">제주 흑돼지 반반 세트(500g) 59,000원 · 제주 흑돼지 오겹살 세트(750g) 88,000원</span>
           <span class="price-sub">제주 백돼지 오겹살 세트(500g) 51,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">흑돼지 세트 500g 59,000원, 가볍지 않은 가격</span></div>
         <div class="post-text">
           <p>협재 쪽 나들이 다녀오는 길에 저녁을 어디서 먹을까 하다가 판포포구 쪽으로 내려갔다. 한경면 판포1길 44-1, 바다 바로 앞은 아니고 포구가 내려다보이는 자리다. 창가에 앉으면 판포포구랑 풍차, 멀리 바다까지 한 번에 보인다. 해 질 무렵에 앉으면 그게 이 집 반이다.</p>
           <p>그때그집은 제주에 지점이 엄청 많다. 애월, 함덕, 세화, 한림, 공항, 노형, 시청, 중문, 판포, 색달, 표선까지. 그때그집 흑돼지 집은 체인점이라 전체적으로 엄청 많다. 나도 여러 군데를 가 봤는데, 여러 중에서 여기가 개인적으로 제일 괜찮더라.</p>
@@ -299,7 +317,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>흑돼지 세트 500g 59,000원 · 750g 88,000원 — 가볍지 않은 가격</li>
+                <li><strong>흑돼지 세트 500g 59,000원 · 750g 88,000원</strong> — 가볍지 않은 가격</li>
                 <li>화요일 휴무, 지금은 12/29~1/4 휴무 안내 (방문 전 확인)</li>
                 <li>주말 저녁·성수기엔 예약하고 가는 게 좋다</li>
                 <li>바쁠 땐 직접 뒤집어야 할 때가 있다</li>

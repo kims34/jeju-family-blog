@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -278,6 +295,7 @@
           <span class="price-main">핑크슈페너 7,500원 · 핸드드립 7,500원</span>
           <span class="price-sub">스콘 4,000원 · 바스크 치즈케이크 6,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">10세 이하 노키즈존, 아이 동반 어려워</span></div>
         <div class="post-text">
           <p>일요일 오후, 아내랑 둘이 강정 쪽 볼 일을 보고 바람 쐴 겸 해안도로 끝까지 내려갔다. 말질로가 바다 앞에서 딱 끝나는 지점, 막다른 길 위에 <strong>제주카페 스르륵</strong>이 있다. 돌담 위 하얀 간판에 새겨진 ‘제주카페 스르륵’, 옆에 분홍색 우체통이 작게 서 있다. 간판이 크지 않아서 빠르게 지나치면 놓치기 쉽다.</p>
           <p>가게는 1층이 카운터와 로스팅 기계가 있는 바 공간이고, 2층이 손님 자리다. 계단이 조금 가파르니 올라갈 때 조심해야 한다. 2층에 올라서자마자 전면 통유리로 바다가 꽉 찬다. 앞이 막힌 게 아니라 카페 바로 앞이 해안도로고, 그 너머가 그대로 바다다. 흐린 날도 바다색이 깊어서 한참을 보고 있어도 지겹지 않았다.</p>
@@ -303,7 +321,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>10세 이하 노키즈존이라 아이와 동반하기 어렵다</li>
+                <li><strong>10세 이하 노키즈존</strong>이라 아이와 동반하기 어렵다</li>
                 <li>1인 1메뉴 필수, 음료가 6,500~8,500원대라 부담 없는 가격은 아니다</li>
                 <li>2층 계단이 가파르고 화장실 동선이 길다</li>
                 <li>월요일 정기휴무(공휴일 예외)</li>

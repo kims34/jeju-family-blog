@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -278,6 +295,7 @@
           <span class="price-main">青花鱼刺身(大) 90,000韩元 · 大鰤鱼刺身(大) 100,000韩元</span>
           <span class="price-sub">摹瑟浦特大鰤鱼(大) 140,000韩元 · 带鱼汤 15,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">午饭、晚饭高峰排队久</span></div>
         <div class="post-text">
           <p>周日午饭时，和老婆一起开车去了摹瑟浦那边。既然来看海，就顺便在港口前吃一顿。下摹港口路 62 号，码头正前方挂着一块“Since 1964 모슬포부두식당”的招牌。厨房上方贴着横幅：“1964년부터 모슬포의 맛을 지켜온 부두식당 · 매일 사장님이 직접 잡아온 신선한 생선으로 정성껏 조리합니다”（1964年起守护摹瑟浦味道的부두식당，每天用老板亲手捕来的鲜鱼用心料理）。旁边还写着“승찬호로 직접 잡은 싱싱한 해산물”。</p>
           <p>店里比想象的大。一楼大厅桌子不少，楼上好像也有位子。过了午饭点才到，还是一半以上的桌子坐了人。团体客人也多，大厅一直热热闹闹的。可以预约，也能打包。</p>
@@ -305,7 +323,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>午饭、晚饭高峰排队久</li>
+                <li><strong>午饭、晚饭高峰排队久</strong></li>
                 <li>忙时上菜慢，服务有时粗糙</li>
                 <li>老店年头久，碗碟和鱼缸有时不够干净</li>
                 <li>有的日子鱼骨偏硬</li>

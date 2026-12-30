@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -277,6 +294,7 @@
           <span class="price-main">고등어회(대) 90,000원 · 대방어회(대) 100,000원</span>
           <span class="price-sub">모슬포 특대방어(대) 140,000원 · 갈치국 15,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">점심·저녁 피크 웨이팅 길다</span></div>
         <div class="post-text">
           <p>일요일 점심때, 아내와 둘이 모슬포 쪽으로 차를 몰았다. 바다를 보러 온 김에 항구 앞에서 밥을 먹기로 했다. 하모항구로 62, 부두 바로 앞 자리에 ‘Since 1964 모슬포부두식당’이라는 간판이 붙어 있다. 주방 위에는 ‘1964년부터 모슬포의 맛을 지켜온 부두식당 · 매일 사장님이 직접 잡아온 신선한 생선으로 정성껏 조리합니다’라는 현수막이 걸려 있었다. 옆에는 ‘승찬호로 직접 잡은 싱싱한 해산물’이라고 적힌 안내도 붙어 있다.</p>
           <p>가게는 생각보다 크다. 1층 홀에 테이블이 꽤 많고, 위층에도 자리가 있는 듯했다. 점심시간을 조금 지나 도착했는데도 테이블 절반이 넘게 차 있었다. 단체 손님도 많이 오는 집이라 홀이 계속 북적였다. 예약과 포장도 된다.</p>
@@ -304,7 +322,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>점심·저녁 피크에는 웨이팅이 길다</li>
+                <li><strong>점심·저녁 피크에는 웨이팅이 길다</strong></li>
                 <li>바쁠 때 음식이 늦게 나오고 응대가 거칠 때가 있다</li>
                 <li>오래된 가게라 식기·수조가 깔끔해 보이지 않는 날이 있다</li>
                 <li>회에 따라 생선 뼈가 억센 날이 있다</li>

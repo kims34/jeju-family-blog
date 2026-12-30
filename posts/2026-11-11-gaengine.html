@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -274,6 +291,7 @@
           <span class="price-main">보말칼국수 14,000원 · 보말죽 13,000원</span>
           <span class="price-sub">접시고기 10,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">응대가 무뚝뚝·단호해 원칙적으로 느껴짐</span></div>
         <div class="post-text">
           <p>평일 점심, 이도이동에 일이 있어 들른 김에 <strong>갱이네보말칼국수</strong>로 갔다. 조용한 골목 안에 있고 점심시간에만 짧게 여는 집이다. 신제주보말칼국수가 보말을 곱게 갈아 국물이 묵직한 스타일이면, 여기는 국물이 비교적 연하고 맑은 미역국처럼 시원하다. 대신 보말 알갱이가 곳곳에서 뽀득하게 씹힌다.</p>
           <p>칼국수를 시키면 입가심용 보말죽이 조금 나오고, 항아리에서 덜어 먹는 김치와 쫄깃한 면발도 잘 어울린다. 솔직히 사장님 응대는 무뚝뚝하고 단호한 편이라 호불호가 갈린다. 매장도 아담해서 점심엔 웨이팅과 주차 불편이 따름. 그래도 한 그릇 비우고 나면 ‘맛 때문에 한 번 더 오겠다’는 생각이 드는 집이다.</p>
@@ -289,7 +307,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>응대가 무뚝뚝하고 단호한 편이라 원칙적으로 느껴질 수 있다</li>
+                <li><strong>응대가 무뚝뚝하고 단호해</strong> 원칙적으로 느껴진다</li>
                 <li>10:10~15:00, 일요일 휴무라 영업시간이 짧다</li>
                 <li>자리가 적어 점심 대기가 잦다</li>
                 <li>전용 주차장이 없어 공영주차장을 써야 한다</li>

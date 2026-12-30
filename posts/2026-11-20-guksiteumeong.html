@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -274,6 +291,7 @@
           <span class="price-main">고기국수 10,000원 · 제주 돈쌈 15,000원</span>
           <span class="price-sub">멸치국수 7,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">수육 얇게 썰려 묵직한 스타일 기대하면 가벼움</span></div>
         <div class="post-text">
           <p>평일 아침 일찍 노형에서 볼일 있어 나갔다가, 9시에 문을 여는 <strong>국시트멍</strong>을 찾았다. 제주제일고 근처 진군길의 깔끔한 가게다. 뽀얀 고기국수 한 그릇에 파·당근채·유부·얇은 수육이 정갈하게 올라온다. 국물이 생각보다 기름지지 않고 담백해서 끝까지 부담 없이 넘어갔다.</p>
           <p>테이블 위 김가루·고춧가루를 넣거나 다진고추·마라소스를 요청해 취향껏 바꿔 먹을 수 있다. 서비스 공기밥까지 말아 먹으면 만 원 한 장이면 꽤 든든함. 다만 두툼한 수육이 올라간 묵직한 고기국수를 생각하고 가면 고기 두께나 유부 조합이 가볍게 느껴질 수 있다. 점심 피크엔 웨이팅이 있고, 원노형 푸른 제3공영주차장은 30분만 무료라 그것도 살짝 아쉽다.</p>
@@ -291,7 +309,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>수육이 얇게 썰려 나와 묵직한 스타일을 기대하면 가볍다</li>
+                <li><strong>수육이 얇게 썰려 나와</strong> 묵직한 스타일을 기대하면 가볍다</li>
                 <li>유부 고명과 은은한 단맛은 호불호가 갈린다</li>
                 <li>점심 피크엔 웨이팅, 공영주차장 무료는 30분뿐</li>
               </ul>

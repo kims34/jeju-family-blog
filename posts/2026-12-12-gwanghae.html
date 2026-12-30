@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -277,6 +294,7 @@
           <span class="price-main">갈치구이 세트 79,000원 · 광해모둠 小 108,000원</span>
           <span class="price-sub">항공모함 왕갈치조림 199,000원 · 해물뚝배기 14,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">주말 점심 웨이팅 30분~1시간</span></div>
         <div class="post-text">
           <p>토요일 점심때, 아내와 둘이 애월 쪽으로 차를 몰았다. 바다 보러 나온 김에 점심을 여기서 하기로. 애월해안로 867, 길가 2층 건물 벽에 주황색 한라봉 조형물이 큼직하게 붙어 있어서 멀리서도 눈에 띈다. 간판엔 ‘광해 애월점’, 아래에는 ‘일반음식점 T 064)713-4789’. 1층은 기념품점 ‘샵제주’고, 식당은 2층이다. 엘리베이터를 타고 올라갔다.</p>
           <p>홀은 생각보다 훨씬 넓다. 창이 벽 한쪽을 통째로 차지해서 어느 자리에 앉아도 바다가 걸린다. 토요일 점심이라 사람이 꽤 많았다. 12시를 조금 넘긴 시간이었는데 안쪽 테이블은 대부분 차 있었고, 입구 쪽엔 기다리는 팀도 보였다. 캐치테이블로 원격 줄서기를 걸어 둘 수 있다. 기다리는 동안 1층을 구경하거나 바로 앞 바다라도 보고 있으면 된다.</p>
@@ -304,7 +322,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>주말 점심은 웨이팅이 30분~1시간까지 길다</li>
+                <li><strong>주말 점심은 웨이팅이 30분~1시간까지 길다</strong></li>
                 <li>주문 후 음식이 나오기까지 20~30분 걸리는 날이 있다</li>
                 <li>세트 가격대가 7만~19만 원으로 높은 편이다</li>
                 <li>지하주차장은 만차가 잦고 건물 뒤편 입구가 좁다</li>

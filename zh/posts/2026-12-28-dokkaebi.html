@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -281,6 +298,7 @@
           <span class="price-main">牛排骨炖菜（酱油味·辣味·1人）26,000韩元 · 猪排骨炖菜（1人）20,000韩元</span>
           <span class="price-sub">牛排骨汤 15,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">排骨炖菜1人26,000韩元，米饭另算偏贵</span></div>
         <div class="post-text">
           <p>周一中午，在鬼怪道路（도깨비도로）那边办完事往回走，想着随便吃口午饭就进了这家<strong>도깨비갈비찜</strong>。老衡洞 1100路 2933-20，灰色砖墙的楼上有块画着鬼脸的黑招牌。大落地窗把里面看得清清楚楚，店也宽敞，一个人进去不怎么别扭。</p>
           <p>点的是牛排骨汤（갈비탕）15,000 韩元。黑色砂锅端上来，清汤上铺着细细的鸡蛋丝，还有葱、粉丝和几块带骨肉。汤不漂油，清淡里带点咸鲜，不过对我来说盐味稍微重了一点，配饭或喝水更顺口。肉好脱骨，软而不腥。砂锅保温，吃到后面还是热的，这点不错。</p>
@@ -302,7 +320,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>排骨炖菜一人 26,000 韩元，米饭另算，两个人吃不算便宜</li>
+                <li><strong>排骨炖菜一人 26,000 韩元，米饭另算</strong>，两个人吃不算便宜</li>
                 <li>牛排骨、牛排骨汤的牛肉是美国产，济州产只有猪肉</li>
                 <li>在鬼怪道路外围的 1100 路边，不开车来不太方便</li>
                 <li>一个人喝碗牛排骨汤也要 15,000 韩元</li>

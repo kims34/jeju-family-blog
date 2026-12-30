@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -277,6 +294,7 @@
           <span class="price-main">고기국수 12,000원 · 동백국수 13,000원</span>
           <span class="price-sub">돔베고기 19,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">화장실이 건물 밖 야외에 있음</span></div>
         <div class="post-text">
           <p>월요일 점심, 안덕 쪽 볼 일이 있어서 겸사겸사 내려갔다. 한창로110번길을 들어가면 돌담 건물 앞으로 정원이 나온다. <strong>동백국수 서귀포점</strong>이다. 가게 맞은편에 주차장이 넓게 있어서 차 대는 데 스트레스가 없다. 정원에 작은 연못도 있고 산책길이 있어서 들어가기 전부터 마음이 차분해진다.</p>
           <p>안은 나무 인테리어에 테이블이 열 개쯤, 간격이 넓다. 통창 밖으로 정원이 보인다. 국수집이 이렇게 조용해도 되나 싶을 정도다. 기본 반찬은 김치와 양파 장아찌가 나오고 셀프 바에서 얼마든지 리필할 수 있다. 김치가 담근 지 얼마 안 된 새김치라 아삭하고 좋았다.</p>
@@ -302,7 +320,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>화장실이 건물 밖 야외에 있다</li>
+                <li><strong>화장실이 건물 밖 야외에 있다</strong></li>
                 <li>고기국수 12,000원으로 예전보다 가격이 올랐다</li>
                 <li>점심 12시가 넘으면 사람이 많아진다</li>
                 <li>재료 소진 시 조기 마감, 17:00에 닫아 저녁엔 못 먹는다</li>

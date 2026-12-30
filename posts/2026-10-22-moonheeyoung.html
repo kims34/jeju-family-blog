@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -274,6 +291,7 @@
           <span class="price-main">아구찜 소 35,000원 · 중 45,000원</span>
           <span class="price-sub">해물아구찜 중 55,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">포장하면 양념 식어 겉 굳고 튀김 바삭함 떨어짐</span></div>
         <div class="post-text">
           <p>딸이 아구찜을 먹고 싶다고 해서 퇴근길에 노형동 월랑로4길 <strong>문희영해물아구찜 노형점</strong>에 들러 포장했다. 천마빌딩 1층이라 찾기 쉽다. 1인 메뉴인 순살많이에 통새우 5마리 추가를 넣었는데, 뚜껑을 열자 붉고 윤기 도는 양념에 콩나물과 아귀살이 가득하고 위로 통새우 다섯 마리가 올라와 있었다. 종이 용기에 담겨 와서 그릇째 식탁에 놓고 먹기 편했다.</p>
           <p>아귀살은 살만 발라낸 순살이라 뼈 골라낼 번거로움이 없다. 콩나물로 부피를 채운 게 아니라 콩나물 사이사이에 아귀살이 꽤 넉넉하다. ‘콩나물보다 아귀가 많은 아구찜’이라는 가게 설명이 과장이 아니었음. 양념은 매콤하지만 자극적이지 않고 감칠맛이 진하다.</p>
@@ -293,7 +311,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>포장하면 양념이 식어 겉이 굳고 튀김 바삭함이 떨어진다</li>
+                <li><strong>포장하면 양념이 식어 겉이 굳고</strong> 튀김 바삭함이 떨어진다</li>
                 <li>아구찜 소 35,000원·해물아구찜 중 55,000원 — 혼자 먹기엔 부담</li>
                 <li>매장 앞 주차 3대뿐</li>
                 <li>매주 수요일 휴무</li>

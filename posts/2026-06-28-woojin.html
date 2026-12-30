@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -274,6 +291,7 @@
           <span class="price-main">고사리육개장 11,000원 · 몸국 11,000원</span>
           <span class="price-sub">녹두빈대떡 17,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">죽 같은 걸쭉한 식감은 호불호 갈림</span></div>
         <div class="post-text">
           <p>전날 저녁 술을 조금 마신 다음 날 아침, 해장하러 구도심 서사로의 <strong>우진해장국</strong>으로 갔다. 새벽 6시에 문을 여니 이른 시간에도 손님이 꽤 있다. 간판 메뉴는 고사리육개장(11,000원)이다.</p>
           <p>일반적인 맑은 육개장과 달리 고사리랑 잘게 찢은 돼지고기를 오래 끓여 죽처럼 걸쭉하고 녹진하다. 처음 먹으면 꽤 놀랄 수 있는 식감. 바삭한 녹두빈대떡이랑 몸국도 같이 시켜 먹기 좋다.</p>
@@ -290,7 +308,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>죽 같은 걸쭉한 식감은 호불호가 갈린다</li>
+                <li><strong>죽 같은 걸쭉한 식감은 호불호가 갈린다</strong></li>
                 <li>아침·점심 피크엔 웨이팅이 길다</li>
                 <li>피크엔 주차장 입구에 차 줄이 생긴다</li>
               </ul>

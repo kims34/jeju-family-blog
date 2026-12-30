@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -274,6 +291,7 @@
           <span class="price-main">해전물회 1인분 27,000원 · 물회 19,000원</span>
           <span class="price-sub">2인분 48,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">1인분 19,000~27,000원, 1인 2~3만 원</span></div>
         <div class="post-text">
           <p>11월 초 주말, 아내랑 애월 한담해안산책로 걷다가 점심으로 물회 먹으러 <strong>청초수물회 제주점</strong>에 들어갔다. 곽지해수욕장이랑 한담해안산책로 사이, 한담공원에서 걸어서 5분 거리다. 통창 너머로 애월 바다가 펼쳐져 있어서 앉자마자 기분이 좋아졌다.</p>
           <p>해전물회(1인분 27,000원)는 황동 그릇에 살얼음 낀 육수가 담기고, 위에 활전복·해삼·성게알·한치에 새싹채소, 무절임이 소복하게 올라온다. 사골육수 베이스라 국물이 자극적이지 않고 진하면서 감칠맛이 깊다. 해삼은 쫀득하고 성게알은 고소하게 퍼지고 한치는 쫄깃함. 남은 양념에 밥이랑 소면 말아 먹으면 한 그릇으로도 든든하다.</p>
@@ -294,7 +312,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>1인분 19,000~27,000원, 여럿이 먹으면 1인당 2만~3만 원대</li>
+                <li><strong>1인분 19,000~27,000원, 여럿이 먹으면 1인당 2만~3만 원대</strong></li>
                 <li>밥·소면을 곁들여야 배가 찬다</li>
                 <li>주말 점심·성수기엔 대기와 북적임, 라스트오더 19:50</li>
                 <li>양념이 살짝 매콤하다</li>

@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -279,6 +296,7 @@
           <span class="price-main">핑크슈페너 7,500韩元 · 手冲 7,500韩元</span>
           <span class="price-sub">司康 4,000韩元 · 巴斯克芝士蛋糕 6,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">10岁以下禁入，带孩子不方便</span></div>
         <div class="post-text">
           <p>周日下午，和老婆在江汀办完事，顺路兜风开到海岸路尽头。말질로在海边正好到头，这条断头路的尽头上就是<strong>제주카페 스르륵</strong>。石墙上白色的招牌刻着“제주카페 스르륵”，旁边立着一个小小的粉色邮筒。招牌不大，开快了容易错过。</p>
           <p>一楼是柜台和烘豆机的吧台区，二楼是客人座位。楼梯有点陡，上去的时候要小心。一上二楼，整面落地窗就全被海填满。前面不是挡着的，店门口就是海岸路，路那边直接就是大海。阴天海水颜色也很深，看很久也不觉得腻。</p>
@@ -304,7 +322,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>10岁以下禁入，带孩子不方便</li>
+                <li><strong>10岁以下禁入</strong>，带孩子不方便</li>
                 <li>每人必须点一杯，饮品6,500~8,500韩元不算便宜</li>
                 <li>二楼楼梯陡，去洗手间的动线长</li>
                 <li>周一休息（公休日除外）</li>

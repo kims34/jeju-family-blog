@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -274,6 +291,7 @@
           <span class="price-main">일품·해물·섞어·차돌박이·해장·김치돼지순두부 각 10,000원</span>
           <span class="price-sub">매생이굴·소곱창순두부 각 11,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">점심 피크(12시 전후) 대기 길다</span></div>
         <div class="post-text">
           <p>제주에 일품순두부 지점이 워낙 많아서 아내랑 ‘오늘은 어디 가냐’ 하고 고르기도 하는데, 여러 곳 다녀 보면 맛이 다 똑같진 않다. 그중 내 입맛에 제일 맞는 데가 노형동 <strong>일품순두부 제주노형점</strong>이다. 스스로 매니아라 할 만큼 안 가 본 지점이 거의 없는데, 여기는 순두부가 몽글하고 국물이 깊고 칼칼하다. 갓 지어 나오는 돌솥밥에 구수한 숭늉까지, 언제 가도 한결같음.</p>
           <p>아침 일찍 일정 있는 날도, 늦게 퇴근한 밤도 24시간 연중무휴라 시간 안 가리고 갈 수 있는 게 제일 좋다. 셀프바 반찬도 알차서 밥 한 공기 금방 비운다. 다만 점심 피크(12시 전후)엔 대기가 꽤 길고, 건물 뒤편 주차장도 금방 차고. 반찬이 좀 짭짤하게 느껴질 날도 있다.</p>
@@ -289,7 +307,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>점심 피크(12시 전후)엔 대기가 길다</li>
+                <li><strong>점심 피크(12시 전후)엔 대기가 길다</strong></li>
                 <li>뒤편 주차장이 식사 시간엔 만차가 잦다</li>
                 <li>밑반찬 간이 살짝 짭짤한 편</li>
               </ul>

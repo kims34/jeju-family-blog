@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -275,6 +292,7 @@
           <span class="price-main">活青花鱼刺身 中 70,000韩元 · 小 60,000韩元</span>
           <span class="price-sub">大 90,000韩元 · 特大 120,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">小份60,000韩元起，不便宜且不含炖鱼</span></div>
         <div class="post-text">
           <p>周日下午跟老婆去西归浦偶来市场逛了一圈，晚饭定下来吃青花鱼刺身。店就在离市场几步路的 중앙로79번길 巷子里，<strong>제일수산횟집</strong>。下午 4 点才开门，只做晚市，我们早早过去占座等着。点完单师傅从水槽里现抓青花鱼处理，刺身大概 20~30 分钟才上。这中间贻贝汤、饺子、白泡菜、玉米芝士、青花鱼寿司一样样先端上来，倒也不无聊。</p>
           <p>主角是<strong>活青花鱼刺身</strong>。肉厚，表面油亮亮的。几乎不腥，又香又糯。把苏子叶上的鱼片配上<strong>调味饭、韭菜凉拌、海苔</strong>包着吃，咸香的饭和脆韭菜正好压住腻。单吃鱼、换着花样包着吃，都挺有意思。</p>
@@ -295,7 +313,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>小份 60,000 韩元起步，不便宜，小份还不含炖鱼</li>
+                <li><strong>小份 60,000 韩元起步，不便宜</strong>，小份还不含炖鱼</li>
                 <li>晚市本地客人多，很快没位</li>
                 <li>公营停车场只有下午 5 点后和周末、公休日能用</li>
                 <li>周二休息、4 点开门，午餐吃不到</li>

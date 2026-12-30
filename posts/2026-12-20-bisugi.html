@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -278,6 +295,7 @@
           <span class="price-main">구좌당근주스 8,500원 · 구좌당근케이크 8,500원</span>
           <span class="price-sub">아메리카노 6,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">인기 많아 바다 쪽 좋은 자리 금방 참</span></div>
         <div class="post-text">
           <p>일요일 아침, 구좌 쪽으로 드라이브 겸 나갔다. 한동리 해안도로변 해녀작업장 건물 2층이 <strong>비수기애호가</strong>다. 1층은 해녀들이 물질하고 작업하는 공간이라 오토바이가 많이 서 있는 날이면 해녀들이 나오는 날이다. 건물 외관은 조금 허름해서 처음엔 여기가 맞나 싶다. 계단으로 2층 올라가면 생각이 바뀐다.</p>
           <p>2층에 올라서면 창이 삼면이다. 격자 창문마다 바다가 액자처럼 걸려 있다. 날씨 좋은 날에는 바다색이 파랗게 올라오고, 흐린 날도 검은 돌 해안이 보여서 다른 맛이 난다. 실내는 아이보리 톤에 오렌지색 선반이 포인트로 들어가 있다. 운이 좋으면 해녀들이 바다에 들어갔다 나오는 모습도 창밖으로 보인다.</p>
@@ -302,7 +320,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>인기라 바다 쪽 좋은 자리는 금방 찬다</li>
+                <li><strong>인기라 바다 쪽 좋은 자리는 금방 찬다</strong></li>
                 <li>해녀들이 나오는 날엔 건물 앞 주차가 막힌다</li>
                 <li>해변으로 내려가는 바위가 미끄럽다</li>
                 <li>18시에 닫아서 해 질 무렵까지 있으려면 일찍 가야 한다</li>

@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -274,6 +291,7 @@
           <span class="price-main">고기국수 11,000원 (단일 메뉴)</span>
           <span class="price-sub">음료 2,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">점심 피크 수기 명부 대기 길고 실내 정신없음</span></div>
         <div class="post-text">
           <p>1998년부터 고기국수 한 가지만 파는 연동 골목 <strong>올래국수 본점</strong>. 아침 8시에 열어서 공항 가는 길에 들르기 좋다. 국물은 뽀얗게 걸쭉한 스타일이 아니라, 고기를 따로 삶아 올려 기름기를 뺀 맑고 진한 곰탕 같은 사골 국물이다. 두툼한 수육이 마지막 한 젓가락까지 넉넉하게 들어 있다.</p>
           <p>직접 담근 김치에 청양고추·쌈장 곁들이면 국물이 더 깔끔하게 넘어간다. 단일 메뉴라 회전이 빠른데도 점심엔 수기 명부 대기가 길어지고 실내는 조금 정신없다. 전용 주차장이 없어 인근 유료주차장을 써야 하는데 계산할 때 1,000원을 공제해 준다. 일요일은 쉰다.</p>
@@ -290,7 +308,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>점심 피크엔 수기 명부 대기가 길고 실내가 정신없다</li>
+                <li><strong>점심 피크엔 수기 명부 대기가 길고</strong> 실내가 정신없다</li>
                 <li>전용 주차장이 없어 유료주차장(1,000원 공제)을 써야 한다</li>
                 <li>단일 메뉴 — 다른 선택지가 없다</li>
                 <li>오후 3시 마감, 일요일 휴무</li>

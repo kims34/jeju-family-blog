@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -279,6 +296,7 @@
           <span class="price-main">구좌당근주스 8,500韩元 · 구좌당근케이크 8,500韩元</span>
           <span class="price-sub">美式 6,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">人气高，靠海好位置很快就满</span></div>
         <div class="post-text">
           <p>周日上午，顺路开车去旧左兜风。汉东里海岸路边的海女作业场二楼就是<strong>비수기애호가</strong>。一楼是海女们下水作业的空间，楼下停满摩托车的那天就是海女出海的日子。楼外看着有点旧，一开始还怀疑是不是这里。顺着楼梯上到二楼，想法就变了。</p>
           <p>上到二楼，三面都是窗。每扇格子窗都像画框一样挂着大海。天气好时海水蓝得发亮，阴天也能看到黑色礁石海岸，是另一种味道。室内是米白色调，橙色置物架做点缀。运气好还能从窗里看到海女下水又上岸。</p>
@@ -303,7 +321,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>人气高，靠海好位置很快就满</li>
+                <li><strong>人气高，靠海好位置很快就满</strong></li>
                 <li>海女出海那天楼前不能停车</li>
                 <li>下到海边的礁石很滑</li>
                 <li>18点关门，想待到日落得早去</li>

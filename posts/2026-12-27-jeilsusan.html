@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -274,6 +291,7 @@
           <span class="price-main">활고등어회 中 70,000원 · 小 60,000원</span>
           <span class="price-sub">大 90,000원 · 특大 120,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">소 60,000원부터, 가볍게 먹기엔 부담</span></div>
         <div class="post-text">
           <p>일요일 오후, 아내랑 서귀포 올레시장 구경하러 갔다가 저녁은 고등어회로 정했다. 올레시장에서 걸어서 금방 닿는 중앙로79번길 골목, <strong>제일수산횟집</strong>이다. 오후 4시에 열어서 저녁 장사만 하는 집. 일찍 가서 자리 잡고 기다렸다. 주문하니 수조에서 고등어를 바로 잡아 손질하기 시작했고, 회는 20~30분쯤 뒤에 나왔다. 그사이 홍합탕, 물만두, 백김치, 콘치즈, 고등어초밥이 차례로 나와서 그렇게 지루하진 않았음.</p>
           <p>핵심은 <strong>활 고등어회</strong>. 살이 도톰하고 윤기가 좀 돈다. 비린 맛은 거의 없고 고소하면서 쫀득하고. 깻잎에 올린 회를 양념밥·부추무침·조미김에 싸 먹으면 짭조름한 밥에 아삭한 부추가 느끼함을 잡아 준다. 회만 먹다가 이렇게 조합 바꿔 가며 먹는 재미가 있다.</p>
@@ -294,7 +312,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>소 60,000원부터라 가볍게 먹기엔 부담, 소자엔 조림이 빠진다</li>
+                <li><strong>소 60,000원부터</strong>라 가볍게 먹기엔 부담, 소자엔 조림이 빠진다</li>
                 <li>저녁엔 현지 손님으로 금세 자리가 찬다</li>
                 <li>공영주차장은 오후 5시 이후와 주말·공휴일에만</li>
                 <li>화요일 휴무, 4시 오픈이라 점심엔 못 먹는다</li>

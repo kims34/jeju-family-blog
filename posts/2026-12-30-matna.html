@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -277,6 +294,7 @@
           <span class="price-main">갈치조림 14,000원 · 고등어조림 12,000원</span>
           <span class="price-sub">공기밥 추가 1,000원 · 우도땅콩막걸리 5,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">가게가 작아 오픈 직후·점심 대기 길다</span></div>
         <div class="post-text">
           <p>평일 아침 성산일출봉 쪽 볼일을 보고 나오니 배가 고팠다. 아침 여덟 시 반이면 문을 여는 집이 있다길래 바로 차를 돌렸다. 성산읍 동류암로 41, 도로에서 한 블록 들어간 자리에 흰 건물 <strong>맛나식당</strong>이 있다. 1990년에 문을 연 노포다. 간판 아래 유리창에 ‘갈치조림’, ‘고등어조림’이라고 큼직하게 써 붙어 있고, 문 옆에는 노란 ‘주차금지’ 안내판이 서 있다.</p>
           <p>가게는 작다. 네 사람 앉는 테이블이 몇 개 안 된다. 대신 회전이 빨라서 자리에 앉으면 반찬이 먼저 금방 나온다. 메뉴는 갈치조림과 고등어조림 둘뿐이다. 갈치조림 14,000원, 고등어조림 12,000원. 갈치랑 고등어를 반반 섞어 달라고도 할 수 있는데 2인분부터다. 공기밥 추가는 1,000원이고, 물과 반찬, 수저는 셀프다.</p>
@@ -304,7 +322,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>가게가 작아 오픈 직후·점심시간 대기 줄이 길다</li>
+                <li><strong>가게가 작아</strong> 오픈 직후·점심시간 대기 줄이 길다</li>
                 <li>재료 소진·대기 마감 때 영업시간 전에 닫는다</li>
                 <li>수·일 정기휴무, 14:30 마감(지도에 14:00 표기도)</li>
                 <li>갈치 조각 크기가 날에 따라 작을 수 있다</li>

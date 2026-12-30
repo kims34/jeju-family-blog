@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -275,6 +292,7 @@
           <span class="price-main">特选套餐(1人) 100,000韩元 · 基本套餐 2人 150,000韩元</span>
           <span class="price-sub">3人 220,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">上菜快，想慢慢喝酒会有点赶</span></div>
         <div class="post-text">
           <p>跟老婆想安静吃顿晚饭，提前打电话预约的地方。西门公设市场里的 서문로4길 <strong>제주서문수산</strong>。只有五六张桌子的小店，按时令出熟成刺身和海鲜套餐。分 17:00 第一场、19:00 第二场，全预约制。人越多人均越便宜，聚会来也不心疼。</p>
           <p>最喜欢的是：柔软筋道的熟成刺身可以直接吃，也能放在另上的醋饭上做自助寿司。接着딱새우장、보말죽、꽃게볶음우동、炒饭和清汤一路端上来，吃得饱饱的。</p>
@@ -291,7 +309,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>上菜快，想慢慢喝酒会有点赶</li>
+                <li><strong>上菜快</strong>，想慢慢喝酒会有点赶</li>
                 <li>热菜占比大，只冲着刺身量来会觉得不够</li>
                 <li>必须电话预约并先付订金</li>
                 <li>市场里的入口和停车动线有点绕</li>

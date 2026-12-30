@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -275,6 +292,7 @@
           <span class="price-main">原味猪蹄 31,000/36,000/42,000韩元</span>
           <span class="price-sub">猪蹄&辣猪蹄(中) 42,000韩元 · 荞麦冷面(小) 7,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">晚市高峰要等位，店里吵</span></div>
         <div class="post-text">
           <p>为晚饭吃什么纠结半天，最后还是定了猪蹄。老衡洞济州第一高中对面的<strong>바로족발보쌈</strong>，一到晚市本馆、别馆都挤满人。猪蹄是一天分 6 次煮的济州生猪蹄，几乎没腥味，皮弹肉嫩。点主菜送一碗辣嫩的순두부찌개，正好解腻。</p>
           <p>这天点了上面堆着大块年糕的 족발·불족발 各半（中 42,000 韩元）。个人觉得比起辣的불족발，原味족발 的软嫩更好；불족발 的肉有时偏硬。配 막국수和주먹밥就很实在。</p>
@@ -292,7 +310,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>晚市高峰要等位，店里吵</li>
+                <li><strong>晚市高峰要等位</strong>，店里吵</li>
                 <li>辣猪蹄有时比原味猪蹄硬</li>
                 <li>别馆前只有几个车位，得停附近公营停车场</li>
               </ul>

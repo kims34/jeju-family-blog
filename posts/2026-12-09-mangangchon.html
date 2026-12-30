@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -274,6 +291,7 @@
           <span class="price-main">닭반마리 칼국수 9,900원 · 닭칼국수 8,500원</span>
           <span class="price-sub">옛날통닭(한마리) 11,000원</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 핵심 아쉬운 점</span><span class="con-txt">뒤편 주차 2~3칸뿐, 공영주차장이 편해</span></div>
         <div class="post-text">
           <p>지난주 평일 점심, 공항 쪽 볼일 있다가 돌아오는 길에 요기하려고 노형동 월랑로 <strong>만강촌옛날칼국수</strong>에 들렀다. 제주 물가에 매뉴판 볼 때마다 마음이 편해지는 집이다.</p>
           <p>앉으면 먼저 작은 보리밥이 나온다. 셀프바 무생채랑 열무김치에 초고추장 슥슥 비벼 먹다 보면 메인이 나옴. 이날은 <strong>닭반마리 칼국수(9,900원)</strong>. 큼직한 닭다리가 그릇 밖으로 삐죽 나와 있다. 국물은 담백하면서 진하고. 1인 1메뉴 주문하면 보리밥·쌀밥·칼국수 면사리가 무한리필이라 양 걱정은 없다. 옛날통닭 곁들이는 테이블도 많더라.</p>
@@ -292,7 +310,7 @@
             <div class="review-box cons">
               <h3>아쉬운 점</h3>
               <ul>
-                <li>뒤편 주차 2~3칸뿐 — 공영주차장을 쓰는 게 편하다</li>
+                <li><strong>뒤편 주차 2~3칸뿐</strong> — 공영주차장을 쓰는 게 편하다</li>
                 <li>피크엔 15~20분 대기, 매장이 시끌벅적하다</li>
                 <li>닭반마리 살코기가 조금 질기다</li>
                 <li>진한 삼계탕 국물을 기대하면 밍밍하다</li>

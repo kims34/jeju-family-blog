@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -275,6 +292,7 @@
           <span class="price-main">招牌 꼬신김밥 3,500韩元 · 芝士炸猪排 5,000韩元</span>
           <span class="price-sub">汤年糕 5,500韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">想要重口紫菜包饭会觉得淡</span></div>
         <div class="post-text">
           <p>送女儿上学、上班前还有点空，就去老衡洞小巷的<strong>꼬신김밥 노형점</strong>吃了早饭。不用普通腌黄萝卜，而是自家腌的萝卜、油豆腐、黄瓜、胡萝卜和鸡蛋，现点现卷。饭不咸，先尝到的是清爽。</p>
           <p>配汤年糕（5,500 韩元）或自助拉面（3,500 韩元）正合适。反过来，想要火腿、蟹棒满满的重口小吃店紫菜包饭，或者酸甜黄萝卜那种，可能会觉得淡。黄瓜和醋饭的组合也看人。以外带为主，不另送汤或小菜，也没有专用停车场。周日休息，周二、周五是 9 点到 3 点。</p>
@@ -291,7 +309,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>想要重口紫菜包饭会觉得淡</li>
+                <li><strong>想要重口紫菜包饭会觉得淡</strong></li>
                 <li>黄瓜、醋饭看个人口味</li>
                 <li>以外带为主，无汤无小菜</li>
                 <li>无专用停车场，周日休息、各天营业时间不同</li>

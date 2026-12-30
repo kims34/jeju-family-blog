@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -279,6 +296,7 @@
           <span class="price-main">슬로우 말차 라떼 6,500韩元 · 말차 유자 몽블랑 11,000韩元</span>
           <span class="price-sub">美式 5,500韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">拿铁6,500·蒙布朗11,000韩元，价格偏高</span></div>
         <div class="post-text">
           <p>周二上午，因为要早去西归浦那边，走1100路下来时顺道去了WE酒店济州。二楼有<strong>슬로우 말차</strong>。不住酒店也能进，停在酒店停车场免费。坐扶梯上去，落地窗前就是咖啡店。</p>
           <p>窗外不是大海，是庭园。草坪、树木和散步路整面映在玻璃里。层高很高不压抑，桌距也宽。窗边座位阳光好，白天会有点暖。原木和米色调的内饰里摆着器皿和抹茶工具，看着也有意思。</p>
@@ -304,7 +322,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>拿铁 6,500韩元、蒙布朗 11,000韩元，价格偏高</li>
+                <li>拿铁 6,500韩元、蒙布朗 11,000韩元，<strong>价格偏高</strong></li>
                 <li>抹茶拿铁不甜，不加糖浆可能觉得寡淡</li>
                 <li>유자 몽블랑柚子味重，盖住了抹茶本味</li>
                 <li>下午窗边阳光反光强</li>

@@ -175,6 +175,23 @@
   .site-footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: 13px; color: var(--ink-muted); }
   .site-footer a { color: var(--sea); font-weight: 600; text-decoration: none; }
   .site-footer a:hover { text-decoration: underline; }
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 
   .share-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; min-height: 44px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
@@ -275,6 +292,7 @@
           <span class="price-main">青花鱼刺身 小 + 汤 70,000韩元 · 青花鱼刺身 大 + 汤 95,000韩元</span>
           <span class="price-sub">鰤鱼刺身（冬季当季·1人）35,000韩元 · 烤青花鱼 15,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">晚饭高峰排队久，只能现场取号</span></div>
         <div class="post-text">
           <p>周二下午，在济州西归浦大静邑办完事，和老婆顺路拐到了摹瑟浦港。海就在眼前，不吃一顿再走实在可惜。下摹港口路 42 号，一进港口路就是木质外墙的<strong>미영이네</strong>。招牌上写着“고등어회 전문 미영이네 · T. 064-792-0077”，门前摆着户外木桌和济州地图牌。</p>
           <p>进屋一看，大厅挺宽敞，四人桌摆了不少，也接团体客。下午去的时候人还不少，每桌都坐了人。门口有 Catchtable 现场取号机，填手机号、顺便把菜点好，排到跟前会发通知提醒。不能在线上预约，得自己到店取号等着。</p>
@@ -302,7 +320,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>晚饭高峰排队久，只能在店里现场取号</li>
+                <li><strong>晚饭高峰排队久</strong>，只能在店里现场取号</li>
                 <li>食材卖完或停止取号时会提前关门</li>
                 <li>每周三固定休息</li>
                 <li>青花鱼汤是奶白谷物汤，想喝辣鱼汤的会不习惯</li>

@@ -333,6 +333,23 @@
   .dist-chip[hidden] { display: none !important; }
   .feed.detail-mode .dist-chip { display: none !important; }
   /* SORT_BAR_CSS_END */
+/* CON_CHIP_CSS_START */
+  /* 2026-12-30 con chip (user): 1-line biggest real complaint — list card + detail (under rating/price cards) */
+  .con-line { display: flex; align-items: baseline; gap: 6px; background: rgba(190, 138, 48, 0.11); border: 1px solid rgba(168, 116, 34, 0.26); color: #6E4E1F; border-radius: 10px; padding: 6px 10px; margin: 0 0 16px; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: -0.01em; }
+  .con-line .con-label { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: #8A5E1E; white-space: nowrap; }
+  .con-line .con-txt { min-width: 0; }
+  .con-line-list { display: none; }
+  .feed.list-mode .con-line-list { display: flex; margin: 0; padding: 3px 8px; border-radius: 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; overflow: hidden; }
+  .feed.list-mode .con-line-list .con-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed.list-mode .con-line-detail { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .con-line { background: rgba(240, 180, 92, 0.13); border-color: rgba(240, 180, 92, 0.30); color: #E6C592; }
+    .con-line .con-label { color: #F0C98F; }
+  }
+  @media (max-width: 520px) {
+    .feed.list-mode .con-line-list { font-size: 11.5px; padding: 3px 7px; }
+  }
+/* CON_CHIP_CSS_END */
 </style>
 <script data-goatcounter="https://doldamjeju.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
@@ -442,11 +459,13 @@
           </div>
         </div>
         <p class="post-excerpt">周二午饭时间在旧左海岸公路开车，正好就在海边吃了顿饭。整条炸黑鲪上铺满甜辣酱汁、葱花和白芝麻，店员会帮忙剔好，连鱼鳍都酥脆。只是中骨和细刺要当心，周末午饭要排队。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">中骨粗、细刺多，小孩牙口不好要当心</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">炸黑鲪定食（1人·2人起）18,000韩元 · 民京生鱼片冷汤（1人）18,000韩元</span>
           <span class="price-sub">鲍鱼粥（1人）16,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">中骨粗、细刺多，小孩牙口不好要当心</span></div>
         <div class="post-text">
           <p>周二午饭时间在旧左办完事出来，肚子正饿。直接回济州市又觉得可惜，就拐上了海岸公路。过了月汀里，紧挨着海边、隔着一条马路就是浪声的地方，就是<strong>민경이네 어등포식당</strong>。招牌上写的是“민경이네 어등포해녀촌”。这家店1999年开门，2017年搬到现在这个位置。</p>
           <p>进去一看，大厅挺宽敞，桌子之间也不挤，整面玻璃窗朝着大海。靠窗坐下，吃饭全程都能看着海。午饭时间也坐了差不多一半，周末12点到1点之间有时要在外面等上15~30分钟。停车场在店前店后都很宽，开大车或租车来也好停。</p>
@@ -474,7 +493,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>中骨粗、细刺多，小孩和牙口不好的人要当心</li>
+                <li><strong>中骨粗、细刺多</strong>，小孩和牙口不好的人要当心</li>
                 <li>光吃酱汁偏咸，要配饭</li>
                 <li>周末午饭12~13点要等15~30分钟</li>
                 <li>炸得透，可能觉得有点硬</li>
@@ -552,11 +571,13 @@
           </div>
         </div>
         <p class="post-excerpt">周一晚上老婆说想吃烤肠，就跟着去了老衡。初烤过的猪肠没有一点腥味、很有嚼劲，在韭菜蘸酱里一蘸，酒就顺着下去了。只是周末晚上要排队、桌子挨得近；肠是外国产，济州产的只有五花肉、猪颈肉和盖板肉。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">猪肠、牛排骨是美加产，济州产只有猪肉</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">猪肠（1人份200g）15,000韩元 · 牛肠（200g）22,000韩元</span>
           <span class="price-sub">五花肉（200g）20,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">猪肠、牛排骨是美加产，济州产只有猪肉</span></div>
         <div class="post-text">
           <p>周一晚上，老婆说想吃烤肠，就跟着去了老衡。老衡五街附近月浪路4街的小巷里，就是<strong>고향숯불막창 제주본점</strong>（故乡炭火牛肠 济州本店）。黑色招牌上红色的“숯불”两个字，下面一排蓝色遮阳棚，一眼就能看到。招牌下面写着“이야기가 있는 막창 전문점（有故事的烤肠专门店）”，一看就是老巷子里做了不少年的店。</p>
           <p>晚上7点左右进去，桌子已经坐了一大半。店里不算宽敞，十二张桌子摆得挺满。厨房是开放式的，肉一烤香味就往上窜。外套脱在车里才进来，这点做对了——炭火味会沾得整件衣服都是。</p>
@@ -582,7 +603,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>猪肠、牛肠、牛排骨是加拿大·美国产混合，济州产只有五花肉、猪颈肉、盖板肉</li>
+                <li><strong>猪肠、牛肠、牛排骨是加拿大·美国产混合</strong>，济州产只有五花肉、猪颈肉、盖板肉</li>
                 <li>周末晚上要排队，桌距窄、比较吵</li>
                 <li>周日休息，下午4点才开门，中午吃不到</li>
                 <li>一个人去也要点200g一份，分量有点多</li>
@@ -641,11 +662,13 @@
           </div>
         </div>
         <p class="post-excerpt">周二上午，去了1100路旁WE酒店济州二楼的抹茶专门咖啡店。落地窗外是庭园和树林，抹茶拿铁分Mild·Deep Green·Smoky三种可选。招牌슬로우 말차 라떼 6,500韩元，还有말차 유자 몽블랑等甜点。用酒店停车场停车也方便。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">拿铁6,500·蒙布朗11,000韩元，价格偏高</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">슬로우 말차 라떼 6,500韩元 · 말차 유자 몽블랑 11,000韩元</span>
           <span class="price-sub">美式 5,500韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">拿铁6,500·蒙布朗11,000韩元，价格偏高</span></div>
         <div class="post-text">
           <p>周二上午，因为要早去西归浦那边，走1100路下来时顺道去了WE酒店济州。二楼有<strong>슬로우 말차</strong>。不住酒店也能进，停在酒店停车场免费。坐扶梯上去，落地窗前就是咖啡店。</p>
           <p>窗外不是大海，是庭园。草坪、树木和散步路整面映在玻璃里。层高很高不压抑，桌距也宽。窗边座位阳光好，白天会有点暖。原木和米色调的内饰里摆着器皿和抹茶工具，看着也有意思。</p>
@@ -671,7 +694,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>拿铁 6,500韩元、蒙布朗 11,000韩元，价格偏高</li>
+                <li>拿铁 6,500韩元、蒙布朗 11,000韩元，<strong>价格偏高</strong></li>
                 <li>抹茶拿铁不甜，不加糖浆可能觉得寡淡</li>
                 <li>유자 몽블랑柚子味重，盖住了抹茶本味</li>
                 <li>下午窗边阳光反光强</li>
@@ -787,11 +810,13 @@
           </div>
         </div>
         <p class="post-excerpt">周一中午在鬼怪道路附近办完事，顺路进的老衡洞 도깨비갈비찜，点了一碗牛排骨汤。汤清、肉软不腥，不过盐味稍微重一点；小菜收拾得干净，泡菜以熟辛奇为主。排骨炖菜一人份 20,000~26,000 韩元，米饭另算，实际人均会贵一些。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">排骨炖菜1人26,000韩元，米饭另算偏贵</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">牛排骨炖菜（酱油味·辣味·1人）26,000韩元 · 猪排骨炖菜（1人）20,000韩元</span>
           <span class="price-sub">牛排骨汤 15,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">排骨炖菜1人26,000韩元，米饭另算偏贵</span></div>
         <div class="post-text">
           <p>周一中午，在鬼怪道路（도깨비도로）那边办完事往回走，想着随便吃口午饭就进了这家<strong>도깨비갈비찜</strong>。老衡洞 1100路 2933-20，灰色砖墙的楼上有块画着鬼脸的黑招牌。大落地窗把里面看得清清楚楚，店也宽敞，一个人进去不怎么别扭。</p>
           <p>点的是牛排骨汤（갈비탕）15,000 韩元。黑色砂锅端上来，清汤上铺着细细的鸡蛋丝，还有葱、粉丝和几块带骨肉。汤不漂油，清淡里带点咸鲜，不过对我来说盐味稍微重了一点，配饭或喝水更顺口。肉好脱骨，软而不腥。砂锅保温，吃到后面还是热的，这点不错。</p>
@@ -813,7 +838,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>排骨炖菜一人 26,000 韩元，米饭另算，两个人吃不算便宜</li>
+                <li><strong>排骨炖菜一人 26,000 韩元，米饭另算</strong>，两个人吃不算便宜</li>
                 <li>牛排骨、牛排骨汤的牛肉是美国产，济州产只有猪肉</li>
                 <li>在鬼怪道路外围的 1100 路边，不开车来不太方便</li>
                 <li>一个人喝碗牛排骨汤也要 15,000 韩元</li>
@@ -869,11 +894,13 @@
           </div>
         </div>
         <p class="post-excerpt">周日下午在西归浦偶来市场附近吃的 제일수산횟집 活青花鱼刺身。不腥、又香又糯，小菜也给得多。就是 6万~12万韩元的价格、晚饭排队、停车要5点以后才好停，去之前心里得有数。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">小份60,000韩元起，不便宜且不含炖鱼</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">活青花鱼刺身 中 70,000韩元 · 小 60,000韩元</span>
           <span class="price-sub">大 90,000韩元 · 特大 120,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">小份60,000韩元起，不便宜且不含炖鱼</span></div>
         <div class="post-text">
           <p>周日下午跟老婆去西归浦偶来市场逛了一圈，晚饭定下来吃青花鱼刺身。店就在离市场几步路的 중앙로79번길 巷子里，<strong>제일수산횟집</strong>。下午 4 点才开门，只做晚市，我们早早过去占座等着。点完单师傅从水槽里现抓青花鱼处理，刺身大概 20~30 分钟才上。这中间贻贝汤、饺子、白泡菜、玉米芝士、青花鱼寿司一样样先端上来，倒也不无聊。</p>
           <p>主角是<strong>活青花鱼刺身</strong>。肉厚，表面油亮亮的。几乎不腥，又香又糯。把苏子叶上的鱼片配上<strong>调味饭、韭菜凉拌、海苔</strong>包着吃，咸香的饭和脆韭菜正好压住腻。单吃鱼、换着花样包着吃，都挺有意思。</p>
@@ -894,7 +921,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>小份 60,000 韩元起步，不便宜，小份还不含炖鱼</li>
+                <li><strong>小份 60,000 韩元起步，不便宜</strong>，小份还不含炖鱼</li>
                 <li>晚市本地客人多，很快没位</li>
                 <li>公营停车场只有下午 5 点后和周末、公休日能用</li>
                 <li>周二休息、4 点开门，午餐吃不到</li>
@@ -972,11 +999,13 @@
           </div>
         </div>
         <p class="post-excerpt">周日下午，开到西归浦江汀海岸路刚好到头的地方。路尽头孤零零地开着一家咖啡店。二楼落地窗外就是海浪，人不算多，很安静。핑크슈페너 7,500韩元，司康 4,000韩元。10岁以下儿童勿入，每人需点一杯，周一休息。冬天风是冷，但位置也因此很宽松。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">10岁以下禁入，带孩子不方便</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">핑크슈페너 7,500韩元 · 手冲 7,500韩元</span>
           <span class="price-sub">司康 4,000韩元 · 巴斯克芝士蛋糕 6,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">10岁以下禁入，带孩子不方便</span></div>
         <div class="post-text">
           <p>周日下午，和老婆在江汀办完事，顺路兜风开到海岸路尽头。말질로在海边正好到头，这条断头路的尽头上就是<strong>제주카페 스르륵</strong>。石墙上白色的招牌刻着“제주카페 스르륵”，旁边立着一个小小的粉色邮筒。招牌不大，开快了容易错过。</p>
           <p>一楼是柜台和烘豆机的吧台区，二楼是客人座位。楼梯有点陡，上去的时候要小心。一上二楼，整面落地窗就全被海填满。前面不是挡着的，店门口就是海岸路，路那边直接就是大海。阴天海水颜色也很深，看很久也不觉得腻。</p>
@@ -1002,7 +1031,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>10岁以下禁入，带孩子不方便</li>
+                <li><strong>10岁以下禁入</strong>，带孩子不方便</li>
                 <li>每人必须点一杯，饮品6,500~8,500韩元不算便宜</li>
                 <li>二楼楼梯陡，去洗手间的动线长</li>
                 <li>周一休息（公休日除外）</li>
@@ -1082,11 +1111,13 @@
           </div>
         </div>
         <p class="post-excerpt">周五晚上一家人想吃西餐，打包了西归浦 Mrs. Dudley 的牛排和烤肋排。肉嫩、地方也宽敞，但菲力 39,000 韩元、双人套餐 6~10 万韩元，不是随便能去的价。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">菲力39,000韩元、双人套餐6~10万，价格不轻</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">菲力 39,000韩元 · 肋排 39,900韩元</span>
           <span class="price-sub">角虾奶油意面 18,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">菲力39,000韩元、双人套餐6~10万，价格不轻</span></div>
         <div class="post-text">
           <p>周五晚上，想着一年快收尾了，一家人吃顿西餐吧。家里还有云朵，不想在外面坐太久，就打包回家吃。店在西归浦东烘洞居民中心对面、동홍로99번길 的<strong>미세스더들리스테이크하우스</strong>（Mrs. Dudley Steakhouse）。一次点了不少。</p>
           <p>肉还不错。黄漆熟成菲力不柴、很嫩；烤肋排酱不冲，肉一碰就脱骨。角虾奶油意面、青橘酱肋排这种把济州食材放进西餐的菜，也挺有意思。</p>
@@ -1105,7 +1136,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>菲力 39,000 韩元、双人套餐 6~10 万韩元，价格不轻</li>
+                <li><strong>菲力 39,000 韩元、双人套餐 6~10 万韩元</strong>，价格不轻</li>
                 <li>每月第2、4个周二店休，撞上就白跑一趟</li>
                 <li>打包后炸物脆度和意面温度会掉</li>
                 <li>菜单多，第一次点单有点麻烦</li>
@@ -1177,11 +1208,13 @@
           </div>
         </div>
         <p class="post-excerpt">窗外就是板浦港口大海的黑猪肉店。黑猪肉半半套餐 500g 59,000韩元，带虾、香肠、蕨菜、泡菜汤和鱼酱，套餐很实在，初烤好的肉由店员放上烤盘。不过黑猪肉套餐 5万~8万韩元不算轻，周二休息，现在还有年末休业的告示，去之前得先确认。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">黑猪套餐500g 59,000韩元起，价格不轻</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">济州黑猪肉半半套餐(500g) 59,000韩元 · 济州黑猪五花套餐(750g) 88,000韩元</span>
           <span class="price-sub">济州白猪五花套餐(500g) 51,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">黑猪套餐500g 59,000韩元起，价格不轻</span></div>
         <div class="post-text">
           <p>去挟才那边玩完回来的路上，晚饭去哪儿吃琢磨了一会儿，就往板浦港口方向下去了。翰京面 판포1길 44-1，不是紧贴海边，是在能俯瞰港口的坡上。坐窗边的话，板浦港口、风车和远处的大海一眼全收。日落前后坐下，这顿饭就成了一半。</p>
           <p>그때그집 在济州分店特别多。涯月、咸德、细花、翰林、机场、老衡、市厅、中文、板浦、色达、表善……说 그때그집 黑猪肉店是连锁，谁都会点头。我也去过好几家，个人觉得这家最好。</p>
@@ -1207,7 +1240,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>黑猪套餐 500g 59,000韩元 · 750g 88,000韩元——价格不轻</li>
+                <li><strong>黑猪套餐 500g 59,000韩元 · 750g 88,000韩元</strong>——价格不轻</li>
                 <li>周二休息，现在 12/29~1/4 有休业告示（去之前确认）</li>
                 <li>周末晚上、旺季建议预约</li>
                 <li>忙的时候得自己翻肉</li>
@@ -1266,11 +1299,13 @@
           </div>
         </div>
         <p class="post-excerpt">周四过了午饭，躲风钻进咸德巷子里的石仓库咖啡店。进去后长条瓷砖桌中央流着海浪影像，每到整点和半点地面会涌起白雾。롱 블랙 6,000韩元、바스크 치즈케이크 6,000韩元。院子里只能停三辆左右的车，周二休息，去之前最好确认。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">院子只能停3辆，其余停对面路边</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">롱 블랙 6,000韩元 · 바스크 치즈케이크 6,000韩元</span>
           <span class="price-sub">플랫 크림 7,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">院子只能停3辆，其余停对面路边</span></div>
         <div class="post-text">
           <p>周四吃完午饭，躲风钻进了咸德的小巷。离咸德海水浴场不远的함덕남4길，石墙之间有一栋低矮的石仓库。门上小小写着“해무”，开快了可能就错过了。外面看只是老石仓，走进去气氛完全不一样。</p>
           <p>里面以一张长长的瓷砖桌为中心，窗边座位和桌子围在四周。桌子中央像屏幕一样发光，上面流着海浪画面，时候一到就涌起白雾。雾在整点和半点各出来大约五分钟。坐着等一会儿，雾会从地面慢慢升起来盖住桌面。</p>
@@ -1295,7 +1330,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>院子只能停3辆，其余要停对面路边</li>
+                <li><strong>院子只能停3辆</strong>，其余要停对面路边</li>
                 <li>室内不大，人多时不好久坐</li>
                 <li>雾半小时一次，中间只是普通咖啡店</li>
                 <li>周二休息（季节变动，需确认）</li>
@@ -1351,11 +1386,13 @@
           </div>
         </div>
         <p class="post-excerpt">工作日早上在城山办完事，正好赶上8点半开门进去。一盘炖带鱼里大块萝卜，酱汁又甜又辣。带鱼肉软嫩，一拨就离骨。只是店小，开门后也很快排起队，材料卖完就提前关门。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">店小，开门后和午饭时间排队久</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">炖带鱼 14,000韩元 · 炖青花鱼 12,000韩元</span>
           <span class="price-sub">加饭 1,000韩元 · 牛岛花生米酒 5,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">店小，开门后和午饭时间排队久</span></div>
         <div class="post-text">
           <p>工作日早上在城山日出峰这边办完事出来，肚子正饿。听说有家早上8点半就开门的店，马上掉头过去。西归浦市城山邑东流岩路41号，从大路拐进一小段，白色平房就是<strong>맛나식당</strong>。1990年开门的老店。招牌下面的玻璃窗上贴着大大的“갈치조림”“고등어조림”，门边立着一块黄色“禁止停车”的牌子。</p>
           <p>店不大，四人桌也就几张。不过翻台快，一坐下小菜很快就上。菜单只有炖带鱼和炖青花鱼两样。炖带鱼14,000韩元，炖青花鱼12,000韩元。也可以要把带鱼和青花鱼各一半混着做，但要2人份起。加饭1,000韩元，水、小菜和餐具都是自助。</p>
@@ -1383,7 +1420,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>店小，开门后和午饭时间排队久</li>
+                <li><strong>店小</strong>，开门后和午饭时间排队久</li>
                 <li>材料售完或停止取号时会提前关门</li>
                 <li>周三·周日休息，14:30收档（部分地图写14:00）</li>
                 <li>带鱼块大小有时偏小</li>
@@ -1437,11 +1474,13 @@
           </div>
         </div>
         <p class="post-excerpt">西归浦偶来市场附近的 오는정김밥。饭里夹的炸油豆腐又香又脆，米饭调味不重，一口接一口停不下来。오는정김밥一卷4,500韩元，还有芝士、苏子叶、金枪鱼等几种。不过只做打包、两卷起订，也没有停车位，这些得先知道。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">只做打包，没有坐着吃的位置</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">오는정김밥 4,500韩元 · 年糕排骨김밥 6,000韩元</span>
           <span class="price-sub">两卷起 · 只限打包</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">只做打包，没有坐着吃的位置</span></div>
         <div class="post-text">
           <p>那天早上因为西归浦偶来市场那边有事，一早就下去了。老婆早就念叨过 오는정김밥，我前一天先打了电话预约。西归浦东门环岛往偶来市场走的入口，동문동로 2 一层。楼角挂着蓝色霓虹招牌，不难找。</p>
           <p>这家店不能在店里坐着吃，只能打包。点单最少两卷起，入口的黄色告示上写着预约时间超过 30 分钟可能会取消。可以前一天预约，也可以当天预约。早上 9 点开门，差不多那个点打电话才行，占线时间长，得重拨好几次才接通。有人干脆路过时先到店订第二天的。</p>
@@ -1468,7 +1507,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>只做打包，没有坐着吃的位置</li>
+                <li><strong>只做打包</strong>，没有坐着吃的位置</li>
                 <li>两卷起订，一个人想随便来一卷不行</li>
                 <li>电话难打，开门时间得拨好几次</li>
                 <li>预约时间超过 30 分钟可能被取消</li>
@@ -1526,11 +1565,13 @@
           </div>
         </div>
         <p class="post-excerpt">周一中午开车去了安德面上仓里。一家带石墙庭园的汤面店，고기국수 12,000韩元、동백국수 13,000韩元是招牌。黑猪骨熬的汤头浓而干净。对面停车场宽敞，桌距也宽。不过洗手间在户外，肉的口感每天略有差别。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">洗手间在楼外户外</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">고기국수 12,000韩元 · 동백국수 13,000韩元</span>
           <span class="price-sub">돔베고기 19,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">洗手间在楼外户外</span></div>
         <div class="post-text">
           <p>周一中午，因为安德那边有事情顺路下去了。拐进한창로110번길，石墙建筑前就是庭园。<strong>동백국수 西归浦店</strong>就在这里。店对面有一大片停车场，停车完全不费劲。庭园里有小池塘和散步路，进去之前心情就先静下来了。</p>
           <p>店里是原木内饰，十张桌子左右，间距很宽。落地窗外是庭园。面馆能这么安静还真少见。基本小菜是辛奇和洋葱酱菜，自助台可以随时续。辛奇是刚腌不久的新辛奇，脆脆的很好吃。</p>
@@ -1556,7 +1597,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>洗手间在楼外户外</li>
+                <li><strong>洗手间在楼外户外</strong></li>
                 <li>고기국수涨到12,000韩元，比以前贵了</li>
                 <li>过了12点人就多</li>
                 <li>材料卖完提前关门，17点打烊晚上吃不到</li>
@@ -1612,11 +1653,13 @@
           </div>
         </div>
         <p class="post-excerpt">周日上午，去了旧左汉东里海女作业场二楼的咖啡店。每扇格子窗都像画框一样框着大海，三面海景。구좌당근주스 8,500韩元是不加糖直接榨的味道，구좌당근케이크 8,500韩元清淡不甜。楼前或对面空地可免费停车，海女出海那天楼前不能停。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">人气高，靠海好位置很快就满</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">구좌당근주스 8,500韩元 · 구좌당근케이크 8,500韩元</span>
           <span class="price-sub">美式 6,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">人气高，靠海好位置很快就满</span></div>
         <div class="post-text">
           <p>周日上午，顺路开车去旧左兜风。汉东里海岸路边的海女作业场二楼就是<strong>비수기애호가</strong>。一楼是海女们下水作业的空间，楼下停满摩托车的那天就是海女出海的日子。楼外看着有点旧，一开始还怀疑是不是这里。顺着楼梯上到二楼，想法就变了。</p>
           <p>上到二楼，三面都是窗。每扇格子窗都像画框一样挂着大海。天气好时海水蓝得发亮，阴天也能看到黑色礁石海岸，是另一种味道。室内是米白色调，橙色置物架做点缀。运气好还能从窗里看到海女下水又上岸。</p>
@@ -1641,7 +1684,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>人气高，靠海好位置很快就满</li>
+                <li><strong>人气高，靠海好位置很快就满</strong></li>
                 <li>海女出海那天楼前不能停车</li>
                 <li>下到海边的礁石很滑</li>
                 <li>18点关门，想待到日落得早去</li>
@@ -1718,11 +1761,13 @@
           </div>
         </div>
         <p class="post-excerpt">周日早上在南原浦附近办完事顺路进来。名字叫小吃店，却没有炒年糕也没有紫菜包饭，只卖米肠套餐和牛肠糯米米肠。紫苏粉放得足，砂锅汤像泥鳅汤一样浓稠又香。用芝麻叶酱菜包米肠吃正合适；店小，中午前后可能要等。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">紫苏味重、汤浓稠，清汤派可能不合口</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">米肠套餐(순대백반) 10,000韩元 · 米肠一盘(순대 한접시) 12,000韩元</span>
           <span class="price-sub">济州大米米酒 3,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">紫苏味重、汤浓稠，清汤派可能不合口</span></div>
         <div class="post-text">
           <p>周日早上，在南原浦这边办完事出来，空气有点冷，就想吃点热乎的。南原邑泰尉路658号，往浦口下去的路口有一栋旧平房。蓝绿色招牌上大大地写着“범일분식”。光看名字以为是卖炒年糕的街坊小吃店，可窗户上贴的只有两张——“막창 찹쌀순대”“순대백반 전문”。没有炒年糕，也没有紫菜包饭。</p>
           <p>推门进去，店不大。左边几张桌座，里间有席地坐的位置。桌子不多，一个人去可能会并桌。没有儿童椅，墙上贴满了老旧的明星签名和名片。菜单其实就三样：米肠套餐、米肠一盘、济州大米米酒。</p>
@@ -1750,7 +1795,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>紫苏味重、汤浓稠，想吃清汤米肠的会不合口</li>
+                <li><strong>紫苏味重、汤浓稠</strong>，想吃清汤米肠的会不合口</li>
                 <li>牛肠米肠特有的内脏香可能会有</li>
                 <li>店小，中午前后要等位、可能并桌</li>
                 <li>材料卖完提前关门（有的地图写平日13:00）</li>
@@ -1807,11 +1852,13 @@
           </div>
         </div>
         <p class="post-excerpt">周六中午，爬完城山日出峰下来吃午饭。这家海产店从1994年起就一直守在日出峰脚下同一个位置。铺在冰上的带鱼生鱼片弹牙不腥，整条带鱼炖锅是甜辣酱汁，里面还有章鱼和鲍鱼。只是炖带鱼(小)45,000韩元、特选套餐2人170,000韩元，确实是景区价。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">景区价格——炖带鱼(小)45,000韩元</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">炖带鱼(小) 45,000韩元 · 鲍鱼砂锅 15,000韩元</span>
           <span class="price-sub">特选整条带鱼炖锅套餐(2人) 170,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">景区价格——炖带鱼(小)45,000韩元</span></div>
         <div class="post-text">
           <p>周六中午，我们爬了城山日出峰。孩子走到一半的台阶就嚷嚷累，最后还是跟到了山顶。下山时已经过十二点，肚子饿得咕咕叫。从停车场入口顺着坡往下走30秒，就能看到白墙瓦檐的招牌上写着“청운식당 · 靑雲食堂”。这家店1994年开业，在城山同一个位置守了三十多年。</p>
           <p>走进去，大厅挺宽敞。桌子一排排摆着，靠窗的位置也多。里间还有席地坐的位置，儿童椅也单独备着。能接待团体客人，所以午饭时间游客很快就坐满。一个人也能吃，确实看到有人独自坐着吃。</p>
@@ -1839,7 +1886,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>景区正中心的价 — 炖带鱼(小)45,000韩元、特选套餐(2人)170,000韩元</li>
+                <li><strong>景区正中心的价</strong> — 炖带鱼(小)45,000韩元、特选套餐(2人)170,000韩元</li>
                 <li>想找性价比的会失望</li>
                 <li>酱汁偏咸，汤很难喝完</li>
                 <li>赶上订单扎堆的日子，带鱼没熟透发腥的情况也有</li>
@@ -1893,11 +1940,13 @@
           </div>
         </div>
         <p class="post-excerpt">新济州 연동 巷子里的炭火근고기 店。근고기 600g 45,000 韩元，炭火味足的목살·오겹살 配멜젓 很香。没地方停车，加肉一份太多，这个提前有个数。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">没有专用停车场，연동小巷开车不方便</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">白猪近肉 600g 45,000韩元 · 黑猪 600g 57,000韩元</span>
           <span class="price-sub">泡菜锅 6,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">没有专用停车场，연동小巷开车不方便</span></div>
         <div class="post-text">
           <p>下班后想在 연동 吃晚饭，排队的游客黑猪肉店不想等，就拐进了巷子里的<strong>돈떵이</strong>。一进门，本地客人热热闹闹的老店气氛先扑面过来。这种店待着舒服。</p>
           <p>肉在后厨先烤过一遍才上桌，坐下只要把表面烤到焦黄。목살 纹理紧实，肥瘦正好；오겹살 弹牙。烤盘一边咕嘟咕嘟煮着的멜젓里放点青阳辣椒，蘸着吃，不腥，鲜味一下出来。配葱丝和豆芽也很搭。백돼지 근고기 600g 45,000 韩元，在新济州中心这价不算贵。</p>
@@ -1917,7 +1966,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>没有专用停车场 —— 연동 小巷，开车来很麻烦</li>
+                <li><strong>没有专用停车场</strong> —— 연동 小巷，开车来很麻烦</li>
                 <li>加肉单位大，想少量加不方便</li>
                 <li>炭火火力弱了以后肉容易柴</li>
                 <li>晚市高峰要等 10~15 分钟</li>
@@ -1973,11 +2022,13 @@
           </div>
         </div>
         <p class="post-excerpt">一大早要去表善办事，顺路进了这家店。海螺磨进汤里，汤头浓稠，青辣椒带点微辣。面条吃完，碗底还铺着一层米饭，正好像海螺粥一样收尾。海螺刀削面 12,000 韩元。只是饭点排队久，口味偏咸。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">饭点和周末排队很久（现场取号）</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">海螺刀削面 12,000韩元 · 海螺粥 13,000韩元</span>
           <span class="price-sub">海胆刀削面 13,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">饭点和周末排队很久（现场取号）</span></div>
         <div class="post-text">
           <p>一大早要去表善办事，和老婆两个人开车出了门。8点刚过到店，招牌灯已经亮了。就在济州民俗村对面、去表善海水浴场的路口。早饭连午饭就在这儿解决了。</p>
           <p>店门口没有停车位。停到对面的济州民俗村免费停车场，过条马路就行。店后面也有几个车位，不过早上对面空得很，就停那边了。</p>
@@ -2005,7 +2056,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>饭点和周末排队很久（现场取号）</li>
+                <li><strong>饭点和周末排队很久</strong>（现场取号）</li>
                 <li>口味偏咸，可能觉得咸</li>
                 <li>所有菜都默认放青辣椒</li>
                 <li>一人一份，米饭不单卖</li>
@@ -2065,11 +2116,13 @@
           </div>
         </div>
         <p class="post-excerpt">周三中午去了咸德巷子里的越南米粉店。차돌 쌀국수 12,000韩元，还有연두부튀김 분짜、갈비 쌀국수。牛骨汤清爽，烤牛肉片和豆芽给得很足。先排队点餐的自主模式，米饭免费。跑者有1,000韩元优惠。午休14:30~17:30，周日、周一休息。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">一碗米粉12,000~16,000韩元，价格偏高</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">차돌 쌀국수 12,000~13,000韩元 · 갈비 쌀국수 16,000韩元</span>
           <span class="price-sub">米饭免费</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">一碗米粉12,000~16,000韩元，价格偏高</span></div>
         <div class="post-text">
           <p>周三中午，因为在咸德海水浴场附近有事，拐进了巷子里。함덕14길 16 一楼就是<strong>마지</strong>。招牌不大，很容易开过。店门口贴着跑者优惠1,000韩元的告示，说是最近3天内跑过3公里以上记录的话能便宜1,000韩元。</p>
           <p>点单方式有点不同。先进去在前面点餐付款，叫到号自己去取的自助方式。水和泡菜（萝卜块、辣椒酱菜）也是自助，米饭免费。第一次去可能有点绕，知道了就很简单。</p>
@@ -2093,7 +2146,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>一碗米粉12,000~16,000韩元，价格偏高</li>
+                <li>一碗米粉12,000~16,000韩元，<strong>价格偏高</strong></li>
                 <li>光吃米粉男生稍显不够，一定要配米饭</li>
                 <li>午休14:30~17:30比较长</li>
                 <li>周日·周一休息</li>
@@ -2145,11 +2198,13 @@
           </div>
         </div>
         <p class="post-excerpt">周二下午去摹瑟浦港办事，顺便吃了顿晚午饭。保留银色鱼皮的青花鱼刺身一点不腥，又香又糯。海苔上放调味饭、鱼片和蔬菜调味酱包着吃，一盘很快就见底。冬天还有当季鰤鱼刺身，排队久，早点来吃早晚饭更稳。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">晚饭高峰排队久，只能现场取号</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">青花鱼刺身 小 + 汤 70,000韩元 · 青花鱼刺身 大 + 汤 95,000韩元</span>
           <span class="price-sub">鰤鱼刺身（冬季当季·1人）35,000韩元 · 烤青花鱼 15,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">晚饭高峰排队久，只能现场取号</span></div>
         <div class="post-text">
           <p>周二下午，在济州西归浦大静邑办完事，和老婆顺路拐到了摹瑟浦港。海就在眼前，不吃一顿再走实在可惜。下摹港口路 42 号，一进港口路就是木质外墙的<strong>미영이네</strong>。招牌上写着“고등어회 전문 미영이네 · T. 064-792-0077”，门前摆着户外木桌和济州地图牌。</p>
           <p>进屋一看，大厅挺宽敞，四人桌摆了不少，也接团体客。下午去的时候人还不少，每桌都坐了人。门口有 Catchtable 现场取号机，填手机号、顺便把菜点好，排到跟前会发通知提醒。不能在线上预约，得自己到店取号等着。</p>
@@ -2177,7 +2232,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>晚饭高峰排队久，只能在店里现场取号</li>
+                <li><strong>晚饭高峰排队久</strong>，只能在店里现场取号</li>
                 <li>食材卖完或停止取号时会提前关门</li>
                 <li>每周三固定休息</li>
                 <li>青花鱼汤是奶白谷物汤，想喝辣鱼汤的会不习惯</li>
@@ -2260,11 +2315,13 @@
           </div>
         </div>
         <p class="post-excerpt">济州的一品嫩豆腐分店不少，可味道真不一样。几乎都吃遍之后，最对我的还是老衡店。24 小时营业，早上早点去也方便，避开午饭高峰和停满车的停车场就行。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">午饭高峰（12点前后）排队久</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">招牌/海鲜/混合/肥牛/解酒嫩豆腐 各10,000韩元</span>
           <span class="price-sub">牛肠嫩豆腐 11,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">午饭高峰（12点前后）排队久</span></div>
         <div class="post-text">
           <p>济州的一品嫩豆腐分店实在多，跟老婆也常纠结“今天去哪家”；去过多家才发现味道并不全一样。其中最合我口味的，是老衡洞的<strong>一品嫩豆腐 济州老衡店</strong>。我自称算个粉丝，几乎没漏过哪家分店；这家豆腐嫩得成团、汤头深又带点辣。现煮的石锅饭配上香喷喷的锅巴水，什么时候去都一个样。</p>
           <p>早上有早安排的日子、很晚下班的夜里，24 小时全年无休，不挑时间随时能来，这点最好。自助小菜台的菜也实在，一碗饭很快就见底。只是午饭高峰（12 点前后）排队挺长，楼后的停车场也很快停满；小菜偶尔会觉得偏咸。</p>
@@ -2280,7 +2337,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>午饭高峰（12点前后）排队久</li>
+                <li><strong>午饭高峰（12点前后）排队久</strong></li>
                 <li>饭点后面停车场常满</li>
                 <li>小菜偏咸一点</li>
               </ul>
@@ -2332,11 +2389,13 @@
           </div>
         </div>
         <p class="post-excerpt">周日午饭时顺路去了摹瑟浦港，进了挂着“Since 1964”招牌的부두식당。留着银皮的青花鱼刺身又香又糯，一点不腥。海苔上放调味饭、老泡菜、洋葱小菜包着吃，一盘很快就见底。冬天的大鰤鱼刺身厚实油润，入口即化。饭点排队久，忙的时候服务也会有点粗。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">午饭、晚饭高峰排队久</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">青花鱼刺身(大) 90,000韩元 · 大鰤鱼刺身(大) 100,000韩元</span>
           <span class="price-sub">摹瑟浦特大鰤鱼(大) 140,000韩元 · 带鱼汤 15,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">午饭、晚饭高峰排队久</span></div>
         <div class="post-text">
           <p>周日午饭时，和老婆一起开车去了摹瑟浦那边。既然来看海，就顺便在港口前吃一顿。下摹港口路 62 号，码头正前方挂着一块“Since 1964 모슬포부두식당”的招牌。厨房上方贴着横幅：“1964년부터 모슬포의 맛을 지켜온 부두식당 · 매일 사장님이 직접 잡아온 신선한 생선으로 정성껏 조리합니다”（1964年起守护摹瑟浦味道的부두식당，每天用老板亲手捕来的鲜鱼用心料理）。旁边还写着“승찬호로 직접 잡은 싱싱한 해산물”。</p>
           <p>店里比想象的大。一楼大厅桌子不少，楼上好像也有位子。过了午饭点才到，还是一半以上的桌子坐了人。团体客人也多，大厅一直热热闹闹的。可以预约，也能打包。</p>
@@ -2364,7 +2423,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>午饭、晚饭高峰排队久</li>
+                <li><strong>午饭、晚饭高峰排队久</strong></li>
                 <li>忙时上菜慢，服务有时粗糙</li>
                 <li>老店年头久，碗碟和鱼缸有时不够干净</li>
                 <li>有的日子鱼骨偏硬</li>
@@ -2441,11 +2500,13 @@
           </div>
         </div>
         <p class="post-excerpt">周六中午沿着涯月海岸路开，看到柑橘造型雕塑就上了二楼。窗外就是涯月大海。整条烤带鱼外皮酥脆，鱼肉软嫩。还有烤青花鱼、酱鲍鱼虾、砂锅汤、黑米饭，一桌摆得满满当当。周末中午排队久，价格偏高。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">周末中午要排30分钟到1小时</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">烤带鱼套餐 79,000韩元 · 광해모둠 小 108,000韩元</span>
           <span class="price-sub">航空母舰王带鱼炖锅 199,000韩元 · 海鲜砂锅 14,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">周末中午要排30分钟到1小时</span></div>
         <div class="post-text">
           <p>周六中午，和老婆两个人开车往涯月方向去。既然出来看海，午饭就决定在这儿吃。涯月海岸路 867 号，路边两层楼的墙上粘着一个大大的橘色柑橘雕塑，老远就能看见。招牌上写着“광해 애월점”，下面一行是“일반음식점 T 064)713-4789”。一楼是纪念品店“샵제주”，餐厅在二楼。坐电梯上去。</p>
           <p>大厅比想象中大得多。一面墙全是窗，坐在哪儿都能看到海。周六中午人挺多，过了十二点，里面的桌子大半都坐了人，门口还有排队的。可以在 Catchtable 上远程排队，等的时候逛逛一楼，或者就在店前看看海。</p>
@@ -2473,7 +2534,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>周末中午要排 30 分钟到 1 小时</li>
+                <li><strong>周末中午要排 30 分钟到 1 小时</strong></li>
                 <li>有的日子点完菜要等 20~30 分钟</li>
                 <li>套餐 7 万~19 万韩元，价格偏高</li>
                 <li>地下停车场常满，大楼后面入口窄</li>
@@ -2531,11 +2592,13 @@
           </div>
         </div>
         <p class="post-excerpt">周五晚上，去了道莲一洞的水产打包店。한우육회+탕탕이 26,800韩元、멍게회一盒15,000韩元是招牌。买回家吃没有比这更合适的。周转快所以够新鲜，老板也亲切。楼后只能停2~3辆，周一休息。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">楼后只能停2~3辆</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">한우육회+탕탕이 26,800韩元 · 멍게회一盒 15,000韩元</span>
           <span class="price-sub">모듬회一盒 32,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">楼后只能停2~3辆</span></div>
         <div class="post-text">
           <p>周五晚上，说好在家吃生鱼片，就开车去了道莲一洞。건주로6길 52 一楼<strong>삼화수산</strong>。这是水产打包专门店，没有堂食座位，买了带走。楼前水槽上画着一大片大海，就算没招牌也好找。</p>
           <p>进去后水族箱里满是鱼，台面上有海鞘、活虾、海参、章鱼、鲍鱼还有各种贝类。老板和아라수산是同一个老板。说要什么，他看看状态称重给你。提前打电话预约比较稳，周五晚上热门品类先卖完。</p>
@@ -2559,7 +2622,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>楼后只能停2~3辆</li>
+                <li><strong>楼后只能停2~3辆</strong></li>
                 <li>晚饭高峰客人扎堆要等一下</li>
                 <li>只做打包，不能在店里吃</li>
                 <li>周一休息</li>
@@ -2615,11 +2678,13 @@
           </div>
         </div>
         <p class="post-excerpt">初冬傍晚去涯月汉潭海边吹风，顺路进了这家店。用大麦秸秆火初烤过的黑猪梅花肉和五花肉又厚又嫩，店员全程帮忙烤，一直开到半夜12点。只是근고기 600g 75,000韩元，价格偏高一点，最后几块肉会放凉。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">价格偏高——400g 53,000韩元起</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">最上厚切黑猪근고기（3~4人 600g）75,000韩元 · 最上黑猪梅花肉/五花肉（2~3人 400g）53,000韩元</span>
           <span class="price-sub">最上济州猪颈肉（150g）22,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">价格偏高——400g 53,000韩元起</span></div>
         <div class="post-text">
           <p>初冬的傍晚，在涯月办完事，就开车往汉潭海边去了。想着出来吹吹风，顺便吃了晚饭再回去，进的这家店就是<strong>고이정</strong>。涯月路6号，就在进汉潭海边的路口入口，从大路上一眼就能看见。招牌旁边写着“제주보리짚불구이 · KOREAN B.B.Q | 黑猪专卖店”。</p>
           <p>进去一看，大厅还挺宽敞。桌子之间隔得开，不太用在意旁边的人。深色调的装修，灯光也比较柔和。只是人多的时候会变得挺吵。周末晚上去的话，提前订位会舒服些。</p>
@@ -2647,7 +2712,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>价格偏高 — 400g 53,000韩元，600g 75,000韩元</li>
+                <li><strong>价格偏高</strong> — 400g 53,000韩元，600g 75,000韩元</li>
                 <li>按2~3人·3~4人份卖，人数不对想加点不容易</li>
                 <li>一次全烤好，最后几块肉会凉</li>
                 <li>周末晚上可能要排队，最好先订位</li>
@@ -2700,11 +2765,13 @@
           </div>
         </div>
         <p class="post-excerpt">去机场那边办事回来顺路吃的老衡 월랑로 만강촌옛날칼국수。顶着大鸡腿的 닭반마리 칼국수（9,900 韩元）配보리밥、面条无限续。店后只有 2~3 个车位，高峰要等 15~20 分钟，这点有点可惜。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">后面只有2~3个车位，建议停公营停车场</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">半只鸡刀削面 9,900韩元 · 鸡肉刀削面 8,500韩元</span>
           <span class="price-sub">老式炸鸡 11,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">后面只有2~3个车位，建议停公营停车场</span></div>
         <div class="post-text">
           <p>上周工作日中午，去机场那边办事，回来路上想吃点东西，就进了老衡洞 월랑로 的<strong>만강촌옛날칼국수</strong>。在济州看菜单总是一紧，翻这家的会松口气。</p>
           <p>一坐下先上一小碗보리밥。自助台的무생채和열무김치拌醋辣酱，吃着吃着主菜就来了。这天的<strong>닭반마리 칼국수（9,900 韩元）</strong>，大鸡腿直接从碗边伸出来。汤清爽但够味。点一份主餐，보리밥、쌀밥、面条都能无限续，不怕吃不饱。旁边桌很多都加了옛날통닭。</p>
@@ -2723,7 +2790,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>后面只有 2~3 个车位 —— 建议停公营停车场</li>
+                <li><strong>后面只有 2~3 个车位</strong> —— 建议停公营停车场</li>
                 <li>高峰要等 15~20 分钟，店里喧闹</li>
                 <li>닭반마리 瘦肉略韧</li>
                 <li>期待浓稠参鸡汤汤头会觉得淡</li>
@@ -2795,11 +2862,13 @@
           </div>
         </div>
         <p class="post-excerpt">노연로 老店氛围，坐在吧台位由店员全程代烤的 양곱창모듬。蒜味腌料压住腥味，곱창 里곱满。但 양곱창모듬 70,000 韩元起、没有停车场、晚市要等位，心里先有个数。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">牛肚肠拼盘70,000·特牛肚80,000韩元偏贵</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">牛肚肠拼盘 70,000韩元 · 特牛肚 80,000韩元</span>
           <span class="price-sub">肥牛 25,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">牛肚肠拼盘70,000·特牛肚80,000韩元偏贵</span></div>
         <div class="post-text">
           <p>周五晚上，跟老婆去 노연로 吃烤牛肠。규태네양곱창 本店是老店气氛，店面不大，是面对厨房的吧台位。一坐下，从차돌박이到양·곱창·대창·막창，店员从头到尾按火候烤好，不用自己操心——这是这家最大的好处。</p>
           <p>蒜味腌料把腥味压得很好。先用熟得快的차돌박이开胃，再把烤得焦黄的특양和满是곱的곱창配上特制酱和상추겉절이吃，当晚饭或下酒菜都够。배춧국 也很搭。</p>
@@ -2817,7 +2886,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>牛肚肠拼盘 70,000 韩元、特牛肚 80,000 韩元，随便吃一顿负担不小</li>
+                <li><strong>牛肚肠拼盘 70,000 韩元、特牛肚 80,000 韩元</strong>，随便吃一顿负担不小</li>
                 <li>没有专用停车场</li>
                 <li>晚市高峰要等位，油烟味重，也没大桌</li>
                 <li>店员招呼有时显得冷淡</li>
@@ -2919,11 +2988,13 @@
           </div>
         </div>
         <p class="post-excerpt">工作日 9 点就开门的老衡洞 국시트멍。清淡的奶白猪肉汤面还送一碗米饭，一万韩元就吃得饱。肉片偏薄、口味偏轻，可能看个人喜好。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">肉片切得薄，想要厚重口感会觉得轻</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">猪肉汤面 10,000韩元 · 济州猪肉包菜 15,000韩元</span>
           <span class="price-sub">鳀鱼面 7,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">肉片切得薄，想要厚重口感会觉得轻</span></div>
         <div class="post-text">
           <p>工作日一早去老衡办事，正好赶上 9 点开门的<strong>국시트멍</strong>。在济州第一高中附近的 진군길，店面干净。奶白的고기국수 上整齐摆着葱、胡萝卜丝、豆皮和薄薄的猪肉片。汤比想象中不油，清淡，能一路喝到最后。</p>
           <p>桌上的海苔碎、辣椒粉可以加，也能要切碎青椒和麻辣酱，按自己口味调。还送一碗米饭，泡着吃，一万韩元就挺顶。不过要是期待厚厚的肉片那种厚重风格，这里的肉薄、配豆皮，会觉得偏轻。午饭高峰要排队，旁边 원노형 第三公营停车场只免费 30 分钟，这点也可惜。</p>
@@ -2941,7 +3012,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>肉片切得薄，想要厚重口感会觉得轻</li>
+                <li><strong>肉片切得薄</strong>，想要厚重口感会觉得轻</li>
                 <li>豆皮配菜和淡淡的甜味看个人</li>
                 <li>午饭高峰要排队，公营停车场只免 30 分钟</li>
               </ul>
@@ -3010,11 +3081,13 @@
           </div>
         </div>
         <p class="post-excerpt">不去磨碎海螺、做成清爽汤头的 이도이동 갱이네보말칼국수。海螺颗粒嚼着脆弹，海螺粥和缸腌泡菜也不错。服务冷淡、营业时间短，要有心理准备。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">老板招呼偏直，会让人觉得生硬</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">海螺刀削面 14,000韩元 · 海螺粥 13,000韩元</span>
           <span class="price-sub">白切肉 10,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">老板招呼偏直，会让人觉得生硬</span></div>
         <div class="post-text">
           <p>工作日中午去二徒二洞办事，顺路去了<strong>갱이네보말칼국수</strong>。店在安静的小巷里，只做午饭这一小段时间。新济州海螺刀削面是把海螺磨碎、汤头浓稠的路子，这里汤偏清、像海带汤一样爽口，但海螺颗粒到处都是，嚼着脆弹。</p>
           <p>点刀削面会先上一点海螺粥，缸里舀出来的泡菜和筋道的面也很搭。说实话老板态度偏冷淡、说话直，看人；店也小，午饭要排队、停车也不方便。但一碗吃完，还是会想“为了这口味道再来一次”。</p>
@@ -3030,7 +3103,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>老板招呼偏直，可能觉得生硬</li>
+                <li><strong>老板招呼偏直</strong>，会让人觉得生硬</li>
                 <li>只做 10:10~15:00，周日休息，营业时间短</li>
                 <li>座位少，午饭常要等</li>
                 <li>没有专用停车场，得停公营停车场</li>
@@ -3100,11 +3173,13 @@
           </div>
         </div>
         <p class="post-excerpt">11 月初在翰潭海岸步道散步，顺路吃的涯月 청초수물회 제주점。海参、鲍鱼、海胆堆得满满的水脍，汤浓味深。海景和停车不错；两万韩元起的价格和午餐排队要有数。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">1人份19,000~27,000韩元，人均两三万</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">海鲜物脍(해전물회) 1人份 27,000韩元 · 物脍 19,000韩元</span>
           <span class="price-sub">2人份 48,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">1人份19,000~27,000韩元，人均两三万</span></div>
         <div class="post-text">
           <p>11 月初的周末，跟老婆在涯月翰潭海岸步道散步，午饭就进了<strong>청초수물회 제주점</strong>吃水脍。店在郭支海水浴场和翰潭海岸步道之间，翰潭公园走 5 分钟。整面落地窗外就是涯月大海，一坐下心情就好。</p>
           <p>해전물회（1人份 27,000 韩元）用黄铜碗盛着带冰碴的汤，上面堆着活鲍鱼、海参、海胆、鱿鱼，还有嫩芽菜和腌萝卜。汤底是牛骨汤，不冲，又浓又鲜。海参弹、海胆香、鱿鱼筋道。剩下的汤加饭和细面，一碗就很顶。</p>
@@ -3125,7 +3200,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>1人份 19,000~27,000 韩元，几个人吃人均两三万韩元</li>
+                <li><strong>1人份 19,000~27,000 韩元，几个人吃人均两三万韩元</strong></li>
                 <li>要加饭或细面才吃得饱</li>
                 <li>周末中午、旺季排队人多，最后点单 19:50</li>
                 <li>酱汁有点辣</li>
@@ -3177,11 +3252,13 @@
           </div>
         </div>
         <p class="post-excerpt">早上 8 点开门的莲洞 신제주보말칼국수 제주본점。海螺磨得细，汤头浓稠又香。和 갱이네 不一样，口味柔和；想找浓烈海味的可能觉得淡。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">味道柔和，想要浓烈海味会觉得淡</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">海螺刀削面 12,000韩元 · 特大海螺刀削面 15,000韩元</span>
           <span class="price-sub">黑猪手工饺子 9,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">味道柔和，想要浓烈海味会觉得淡</span></div>
         <div class="post-text">
           <p>早上 8 点就开门，一早有约的日子顺路来吃早饭正合适。莲洞小巷里的<strong>신제주보말칼국수 제주본점</strong>。海螺磨得足，汤头稠而香，是招牌。不久前去了二徒二洞的 갱이네，那家汤清、海螺颗粒嚼得到；这家浓得多、重得多。</p>
           <p>把海带和浒苔磨进去自己压的面很筋道，辣拌白菜、洋葱腌菜、炒银鱼也清爽。用 CatchTable 排队，旁边公营停车场免费 30 分钟，过去也方便。不过期待浓烈海味的话，这里其实接近海带汤、鲍鱼粥的柔和味道，看人。必须一人点一份，下午 3 点关门（最后点单 14:30），周日休息。黑猪肉蒸饺之类的小吃没面那么出彩。</p>
@@ -3198,7 +3275,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>味道柔和，想要浓烈海味会觉得淡</li>
+                <li><strong>味道柔和</strong>，想要浓烈海味会觉得淡</li>
                 <li>黑猪肉手工饺等小菜中规中矩</li>
                 <li>一人必须点一份，15:00 收档（最后点单 14:30），周日休息</li>
               </ul>
@@ -3247,11 +3324,13 @@
           </div>
         </div>
         <p class="post-excerpt">女儿说想吃辣炖安康鱼，下班顺路去老衡 문희영해물아구찜 노형점 打包。순살많이（多肉）加 5 只整虾，鱼肉满满、虾也弹。打包带回去炸物不脆了，店前只有 3 个车位。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">打包后酱汁会凉、表面发硬，炸物不脆</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">辣炖安康鱼 小 35,000韩元 · 中 45,000韩元</span>
           <span class="price-sub">海鲜辣炖安康鱼 中 55,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">打包后酱汁会凉、表面发硬，炸物不脆</span></div>
         <div class="post-text">
           <p>女儿说想吃辣炖安康鱼，下班路上就去老衡洞 월랑로4길 的<strong>문희영해물아구찜 노형점</strong>打包了。천마빌딩 1 楼，好找。点了 1 人份的 순살많이，再加 5 只整虾。掀开盖，红亮的酱汁里豆芽和安康鱼肉满满，上面躺着 5 只整虾。装在纸盒里，连盒端上桌吃也方便。</p>
           <p>安康鱼全是去骨净肉，不用挑刺。不是拿豆芽凑体积，豆芽缝里塞满了鱼肉——店里那句“豆芽比不过安康鱼多”没夸张。酱汁辣但不冲，鲜味浓。</p>
@@ -3271,7 +3350,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>打包后酱汁会凉、表面发硬，炸物不脆</li>
+                <li><strong>打包后酱汁会凉、表面发硬</strong>，炸物不脆</li>
                 <li>아구찜 小 35,000 韩元·해물아구찜 中 55,000 韩元，一个人吃偏贵</li>
                 <li>店前只有 3 个车位</li>
                 <li>每周三休息</li>
@@ -3373,11 +3452,13 @@
           </div>
         </div>
         <p class="post-excerpt">周六白跑一趟、周日早上又去的 이도이동 김재훈고사리육개장。荞麦粉熬得稠稠的汤，喝着胃里舒服。店面宽敞干净、免费停车；但周六休息、下午 3 点关门，去之前先确认。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">稠稠的口感有时觉得重，咸淡偶尔偏咸</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">蕨菜辣牛肉汤 11,000韩元 · 马尾藻汤 11,000韩元</span>
           <span class="price-sub">烤青花鱼 15,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">稠稠的口感有时觉得重，咸淡偶尔偏咸</span></div>
         <div class="post-text">
           <p>上周六早上去解酒，结果门关着白跑一趟——原来每周六休息。第二天周日早上又去了一趟。二徒二洞住宅区里的<strong>김재훈고사리육개장</strong>，早上 8 点开门。</p>
           <p>荞麦粉加上切碎的蕨菜和猪肉熬得稠稠的汤，第一口就柔和、胃里舒服。配鱿鱼酱、拌豆芽、泡菜，一碗饭很快就见底。这天运气好直接进去了；午饭高峰会排长队，最好提前用 CatchTable 排上。店面宽敞干净，有自助台还能平板点单，挺方便。</p>
@@ -3395,7 +3476,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>稠稠的口感有时觉得重，咸淡偶尔偏咸</li>
+                <li><strong>稠稠的口感有时觉得重</strong>，咸淡偶尔偏咸</li>
                 <li>马尾藻汤等海藻香看个人</li>
                 <li>车位只有 8 个，高峰很快停满</li>
                 <li>午饭高峰偶尔要排很久</li>
@@ -3466,11 +3547,13 @@
           </div>
         </div>
         <p class="post-excerpt">从 1998 年起只卖猪肉汤面这一样的莲洞 올래국수 本店。清而浓的牛骨汤配厚厚的肉片。午餐高峰手写排队表要等很久，没有专用停车场，要停附近收费停车场（结账抵扣 1,000 韩元）。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">午饭高峰手写排队表等很久，店里忙乱</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">猪肉汤面 11,000韩元（单一菜单）</span>
           <span class="price-sub">饮料 2,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">午饭高峰手写排队表等很久，店里忙乱</span></div>
         <div class="post-text">
           <p>从 1998 年起只卖 고기국수 一样的莲洞小巷 <strong>올래국수 본점</strong>。早上 8 点开门，去机场路上顺路吃早饭正好。汤不是奶白浓稠那种，而是把肉单独煮好去油、像清炖牛骨汤一样清而有味的牛骨汤。厚厚的肉片一直到最后一口都还有。</p>
           <p>配上自家腌的泡菜、青阳辣椒和包饭酱，汤喝起来更清爽。只有一样菜单，翻桌算快，但午饭时手写排队表还是要等，店里也略乱。没有专用停车场，要停附近收费停车场，结账时能抵扣 1,000 韩元。周日休息。</p>
@@ -3487,7 +3570,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>午饭高峰手写排队表要等很久，店里忙乱</li>
+                <li><strong>午饭高峰手写排队表要等很久</strong>，店里忙乱</li>
                 <li>没有专用停车场，要停附近收费停车场（结账抵扣 1,000 韩元）</li>
                 <li>只有一样菜单，没别的选择</li>
                 <li>下午 3 点关门，周日休息</li>
@@ -3537,11 +3620,13 @@
           </div>
         </div>
         <p class="post-excerpt">一天分 6 次煮的济州生猪蹄，노형동 바로족발보쌈。猪蹄不腥又弹，点主菜还送一碗辣嫩豆腐汤。晚市要等位、店里吵，불족발 口感偏硬，这些有点遗憾。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">晚市高峰要等位，店里吵</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">原味猪蹄 31,000/36,000/42,000韩元</span>
           <span class="price-sub">猪蹄&辣猪蹄(中) 42,000韩元 · 荞麦冷面(小) 7,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">晚市高峰要等位，店里吵</span></div>
         <div class="post-text">
           <p>为晚饭吃什么纠结半天，最后还是定了猪蹄。老衡洞济州第一高中对面的<strong>바로족발보쌈</strong>，一到晚市本馆、别馆都挤满人。猪蹄是一天分 6 次煮的济州生猪蹄，几乎没腥味，皮弹肉嫩。点主菜送一碗辣嫩的순두부찌개，正好解腻。</p>
           <p>这天点了上面堆着大块年糕的 족발·불족발 各半（中 42,000 韩元）。个人觉得比起辣的불족발，原味족발 的软嫩更好；불족발 的肉有时偏硬。配 막국수和주먹밥就很实在。</p>
@@ -3559,7 +3644,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>晚市高峰要等位，店里吵</li>
+                <li><strong>晚市高峰要等位</strong>，店里吵</li>
                 <li>辣猪蹄有时比原味猪蹄硬</li>
                 <li>别馆前只有几个车位，得停附近公营停车场</li>
               </ul>
@@ -3628,11 +3713,13 @@
           </div>
         </div>
         <p class="post-excerpt">送女儿上学后顺路去的 노형동 꼬신김밥。用自家腌的萝卜、油豆腐、黄瓜、胡萝卜，现点现卷，清爽不腻。꼬신김밥 3,500 韩元，配自助拉面或汤年糕正好。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">想要重口紫菜包饭会觉得淡</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">招牌 꼬신김밥 3,500韩元 · 芝士炸猪排 5,000韩元</span>
           <span class="price-sub">汤年糕 5,500韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">想要重口紫菜包饭会觉得淡</span></div>
         <div class="post-text">
           <p>送女儿上学、上班前还有点空，就去老衡洞小巷的<strong>꼬신김밥 노형점</strong>吃了早饭。不用普通腌黄萝卜，而是自家腌的萝卜、油豆腐、黄瓜、胡萝卜和鸡蛋，现点现卷。饭不咸，先尝到的是清爽。</p>
           <p>配汤年糕（5,500 韩元）或自助拉面（3,500 韩元）正合适。反过来，想要火腿、蟹棒满满的重口小吃店紫菜包饭，或者酸甜黄萝卜那种，可能会觉得淡。黄瓜和醋饭的组合也看人。以外带为主，不另送汤或小菜，也没有专用停车场。周日休息，周二、周五是 9 点到 3 点。</p>
@@ -3649,7 +3736,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>想要重口紫菜包饭会觉得淡</li>
+                <li><strong>想要重口紫菜包饭会觉得淡</strong></li>
                 <li>黄瓜、醋饭看个人口味</li>
                 <li>以外带为主，无汤无小菜</li>
                 <li>无专用停车场，周日休息、各天营业时间不同</li>
@@ -3731,11 +3818,13 @@
           </div>
         </div>
         <p class="post-excerpt">去机场或西归浦时，在和平路入口顺路吃的 노랑해바라기김밥。用炸油豆腐的紫菜包饭香，700 韩元的热鱼饼汤暖心，还免费停车。不过辣鱼饼卷挺辣，去晚了可能卖完。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">辣鱼饼卷挺辣</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">原味 3,500韩元 · 济州鹿尾菜/生酮/豆皮/鳀鱼 4,500韩元</span>
           <span class="price-sub">鱼饼 700韩元（3串2,000韩元）</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">辣鱼饼卷挺辣</span></div>
         <div class="post-text">
           <p>在去机场或翻山去西归浦的和平路入口，有家<strong>노랑해바라기김밥</strong>。凌晨 5 点开门，一早要赶机场的日子顺路吃早饭正合适。紫菜包饭从基本的 정성 한줄（3,500 韩元）起，种类实在。700 韩元一串的热鱼饼一定要配，汤辣乎乎的，解酒正好。</p>
           <p>里面有炸过的油豆腐，香；停车免费也是大优点。只是 매운 어묵 한줄比想象中辣，不能吃辣的要小心。店里小，高峰时打包更方便；下午晚点去，材料卖完就点不到想吃的。周三休息。不同时段服务会显得有点冷淡。</p>
@@ -3752,7 +3841,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>辣鱼饼卷挺辣</li>
+                <li><strong>辣鱼饼卷挺辣</strong></li>
                 <li>店里小，高峰宜打包；去晚了会卖完</li>
                 <li>服务有时偏冷淡</li>
                 <li>周三休息</li>
@@ -3854,11 +3943,13 @@
           </div>
         </div>
         <p class="post-excerpt">8 月在咸德海水浴场玩水之后去吃的 한라갈비 本店。济州生排骨 600g 36,000 韩元、48 熟成调味排骨 1kg 35,000 韩元，专用车位 20 多个。不过在加油站旁的巷子里，第一次去要看清楚招牌。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">在加油站旁巷子里，第一次去要看清招牌</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">济州生排骨(600g) 36,000韩元 · 48熟成调味排骨(1kg) 35,000韩元</span>
           <span class="price-sub">厚切黑猪肉(600g) 43,500韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">在加油站旁巷子里，第一次去要看清招牌</span></div>
         <div class="post-text">
           <p>8 月女儿放暑假，在咸德海水浴场玩水后，晚饭去了<strong>한라갈비 함덕본점</strong>。2026 年 3 月才开的新店，楼里楼外专用车位 20 多个，开车来很方便。</p>
           <p>济州生排骨（600g）36,000 韩元，48 熟成调味排骨（1kg）35,000 韩元，在咸德来说分量对价格挺划算。加蕨菜的黑猪肉泡菜锅、明太鱼拌冷面等配菜也很搭。有包间、团体座、自助台和儿童椅，一家人吃正合适。</p>
@@ -3876,7 +3967,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>在加油站旁的巷子里，第一次去要看清楚招牌</li>
+                <li><strong>在加油站旁的巷子里</strong>，第一次去要看清楚招牌</li>
                 <li>2026 年新开的店 —— 没有老店氛围</li>
                 <li>旺季、周末晚上人多</li>
               </ul>
@@ -3927,11 +4018,13 @@
           </div>
         </div>
         <p class="post-excerpt">西门公设市场里的 제주서문수산 是电话预约制的熟成刺身套餐。熟成刺身可以直接吃，也能放在醋饭上做自助寿司。套餐上得快、要预付定金、市场入口不好找，这些先知道。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">上菜快，想慢慢喝酒会有点赶</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">特选套餐(1人) 100,000韩元 · 基本套餐 2人 150,000韩元</span>
           <span class="price-sub">3人 220,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">上菜快，想慢慢喝酒会有点赶</span></div>
         <div class="post-text">
           <p>跟老婆想安静吃顿晚饭，提前打电话预约的地方。西门公设市场里的 서문로4길 <strong>제주서문수산</strong>。只有五六张桌子的小店，按时令出熟成刺身和海鲜套餐。分 17:00 第一场、19:00 第二场，全预约制。人越多人均越便宜，聚会来也不心疼。</p>
           <p>最喜欢的是：柔软筋道的熟成刺身可以直接吃，也能放在另上的醋饭上做自助寿司。接着딱새우장、보말죽、꽃게볶음우동、炒饭和清汤一路端上来，吃得饱饱的。</p>
@@ -3948,7 +4041,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>上菜快，想慢慢喝酒会有点赶</li>
+                <li><strong>上菜快</strong>，想慢慢喝酒会有点赶</li>
                 <li>热菜占比大，只冲着刺身量来会觉得不够</li>
                 <li>必须电话预约并先付订金</li>
                 <li>市场里的入口和停车动线有点绕</li>
@@ -4031,11 +4124,13 @@
           </div>
         </div>
         <p class="post-excerpt">8 月初去机场那边办完事，顺路去老衡洞 늘봄흑돼지。炭火烤黑猪肉配멜젓、猪皮都不错。1 人份 22,000~26,000 韩元、炭火旺、大厅人多、要自己烤，提前有数。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">1人份22,000~26,000韩元——不算便宜</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">黑猪五花肉·梅花肉·猪颈肉·猪颊肉·横膈膜肉·调味烤肉 各 22,000韩元</span>
           <span class="price-sub">늘봄定食 15,000韩元 · 生排骨 26,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">1人份22,000~26,000韩元——不算便宜</span></div>
         <div class="post-text">
           <p>8 月初的傍晚，去机场那边办完事，直接到老衡洞吃晚饭。한라대학로 大路边的<strong>늘봄흑돼지</strong>。从한라대入口十字路口往한라대 方向进去一点，是一栋两层独楼，晚上招牌灯远远就能看到。楼前楼后停车位宽，开车来方便。</p>
           <p>一坐下，装着木炭的火炉上架起铁网，切好花刀的黑猪肉和杏鲍菇就上来了。炭火旺，肉熟得快，一分神边缘就焦，翻面的时机别错过。把猪皮放铁网边上烤到焦黄，嚼着很弹，是个小惊喜。肉蘸멜젓，配洋葱腌菜、拌葱丝吃，腻味一下就压住。基本小菜辣酱蟹、嫩豆腐、萝卜缨泡菜也都下饭。</p>
@@ -4055,7 +4150,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>1 人份 22,000~26,000 韩元 —— 不算便宜</li>
+                <li><strong>1 人份 22,000~26,000 韩元</strong> —— 不算便宜</li>
                 <li>炭火旺，翻面时机不对就焦</li>
                 <li>大厅大又吵，高峰要等、烟也大</li>
                 <li>要自己烤</li>
@@ -4107,11 +4202,13 @@
           </div>
         </div>
         <p class="post-excerpt">7 月中旬在旧左兜风，顺路去吃的东福里 해녀촌。海女会自己经营，生鱼片新鲜；회국수 13,000 韩元，粗面配酸辣酱，生鱼片和蔬菜堆得满满的。午餐排队、大厅挤，有心理准备。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">午饭时游客、家庭多，要排队</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">生鱼片拌面(회국수) 13,000韩元 · 海胆面 15,000韩元</span>
           <span class="price-sub">综合物脍 18,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">午饭时游客、家庭多，要排队</span></div>
         <div class="post-text">
           <p>7 月中旬往旧左方向兜风，午饭去了东福里 해녀촌。海就在眼前。这是东福里海女会自己经营的店，海女捕的鱼按季节做成生鱼片拌面。店前有宽敞的免费停车场，开车来方便。</p>
           <p>회국수（13,000 韩元）在大盘里铺上粗面，浇满酸辣酱，再铺上生鱼片、生菜和蔬菜。面条像쫄면 一样筋道，酱辣中带鲜。鱼肉弹、没有腥味。和脆脆的蔬菜拌着吃，盛夏也有胃口。</p>
@@ -4130,7 +4227,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>午饭时游客、家庭多，要排队</li>
+                <li><strong>午饭时游客、家庭多</strong>，要排队</li>
                 <li>生鱼片不算很多，酱偏酸辣</li>
                 <li>周二休息，最后点单 18:20</li>
                 <li>忙的时候服务过得很快</li>
@@ -4182,11 +4279,13 @@
           </div>
         </div>
         <p class="post-excerpt">7 月陆地上的朋友来玩，带去 숙성도 제주본점。960 熟成带骨里脊、带骨梅花肉由店员全程代烤。等位久、价格高、用餐后 15 分钟内要出车，这些先知道。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">CatchTable等位久</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">960熟成骨里脊(350g) 39,000韩元 · 960熟成骨梅花肉(350g) 38,000韩元</span>
           <span class="price-sub">山茶紫苏油荞麦面 10,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">CatchTable等位久</span></div>
         <div class="post-text">
           <p>7 月，陆地上的朋友来玩，晚饭想让他们尝尝济州黑猪肉，就去了<strong>숙성도 제주본점</strong>。是还上了 Blue Ribbon Survey 2026 的热门店。用 CatchTable 事先排了队，等了也挺久。</p>
           <p>招牌是 960 小时熟成的带骨里脊（350g 39,000 韩元）和带骨梅花肉。肉厚、汁多，店员从头到尾按火候烤好，不用操心烤。配明太鱼籽腌酱、带鱼内脏酱，再来一份 동백 들기름 막국수 和 갈치속젓볶음밥，组合也搭。</p>
@@ -4204,7 +4303,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>CatchTable 等位久</li>
+                <li><strong>CatchTable 等位久</strong></li>
                 <li>350g 38,000~39,000 韩元 —— 讲究性价比就有负担</li>
                 <li>架空层停车场常满，用餐后 15 分钟内要出车</li>
               </ul>
@@ -4334,11 +4433,13 @@
           </div>
         </div>
         <p class="post-excerpt">前一天喝了点酒，第二天早上解酒去的 서사로 우진해장국。蕨菜和猪肉熬得浓稠的 고사리육개장（11,000 韩元）是招牌。从早上就排长队、停车位紧张，要有心理准备。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">像粥一样浓稠的口感分人</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">蕨菜肉丝汤 11,000韩元 · 海藻猪肉汤 11,000韩元</span>
           <span class="price-sub">绿豆煎饼 17,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">像粥一样浓稠的口感分人</span></div>
         <div class="post-text">
           <p>前一天晚上喝了点酒，第二天早上解酒去了旧城区 서사로 的<strong>우진해장국</strong>。凌晨 6 点开门，这么早客人已经不少。招牌是 고사리육개장（11,000 韩元）。</p>
           <p>和一般的清汤육개장 不同，蕨菜和撕碎的猪肉熬得久，像粥一样浓稠滑口。第一次吃会有点意外。香脆的绿豆煎饼和몸국也值得一起点。</p>
@@ -4355,7 +4456,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>像粥一样浓稠的口感分人</li>
+                <li><strong>像粥一样浓稠的口感分人</strong></li>
                 <li>早午高峰排队久</li>
                 <li>饭点停车场入口要排队</li>
               </ul>
@@ -4515,11 +4616,13 @@
           </div>
         </div>
         <p class="post-excerpt">5 月去机场接人，顺路吃的 자매국수。清淡又浓的猪肉汤面、酸辣甜的拌面，36 个月以下免费宝宝面。搬到梨湖二洞后专用停车场很宽，但午餐高峰要排队。</p>
+        <div class="con-line con-line-list"><span class="con-ico">⚠️</span><span class="con-txt">午饭高峰、周末排队久</span></div>
         <div class="price-card">
           <strong>参考价格</strong>
           <span class="price-main">猪肉汤面 10,000韩元 · 拌面 10,000韩元</span>
           <span class="price-sub">白切猪肉(小) 19,000韩元</span>
         </div>
+        <div class="con-line con-line-detail"><span class="con-label">⚠️ 最多人反映的缺点</span><span class="con-txt">午饭高峰、周末排队久</span></div>
         <div class="post-text">
           <p>5 月中旬去机场接人，路上想吃午饭，就去了<strong>자매국수</strong>。搬到梨湖二洞以后，店面和停车场宽了很多。离机场近，这次接机路上就顺路来了。</p>
           <p>고기국수 10,000韩元汤清淡又有味。비빔국수酸辣带甜，配一份软嫩的돔베고기正好。36 个月以下宝宝面免费，带小孩来很合适。</p>
@@ -4537,7 +4640,7 @@
             <div class="review-box cons">
               <h3>不足之处</h3>
               <ul>
-                <li>午饭高峰、周末排队久</li>
+                <li><strong>午饭高峰、周末排队久</strong></li>
                 <li>口味大众化，想找老店味道会觉得淡</li>
               </ul>
             </div>
