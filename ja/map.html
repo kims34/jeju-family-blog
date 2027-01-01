@@ -391,6 +391,12 @@
   .mp-chip.active { background: var(--ink); border-color: var(--ink); color: var(--bg); }
   .mp-chip .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: 0 0 auto; }
 
+  /* Theme comparison strip (2027-01-01): one clean line, scrolls sideways on phones */
+  .mp-themes { display: flex; align-items: center; gap: 7px; overflow-x: auto; margin: 8px 2px 0; padding: 0 0 2px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .mp-themes::-webkit-scrollbar { display: none; }
+  .mp-themes .mp-themes-label { flex: 0 0 auto; margin-right: 2px; font-size: 12.5px; font-weight: 800; color: var(--sea); letter-spacing: 0.02em; white-space: nowrap; }
+  .mp-themes a { flex: 0 0 auto; text-decoration: none; white-space: nowrap; font-size: 12.5px; font-weight: 600; color: var(--ink-muted); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 11px; }
+
   /* Area colours (pins, badges, dots) */
   .a-airport { background: #D96226; }
   .a-oldcity { background: #2A686D; }
@@ -550,6 +556,8 @@
 <button type="button" class="mp-chip" data-area="seogwipo"><i class="dot a-seogwipo"></i>西帰浦・南部 <b>7</b></button>
 <button type="button" class="mp-chip" data-area="west"><i class="dot a-west"></i>涯月・西部 <b>6</b></button>
     </div>
+
+    <nav class="mp-themes" aria-label="テーマ比較表"><span class="mp-themes-label">テーマ別</span><a href="theme/airport-noodle.html">空港の麺</a><a href="theme/black-pork.html">黒豚・焼肉</a><a href="theme/seafood.html">刺身・海鮮・太刀魚</a><a href="theme/easy-parking.html">駐車しやすい</a></nav>
 
     <div class="mp-map-card" id="mapPanel">
       <div class="mp-map-stage">

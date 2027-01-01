@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
-    <lastBuildDate>Fri, 01 Jan 2027 15:23:26 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:44:34 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -24,6 +24,22 @@
       <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
       <category>제주 일상</category>
       <description>새해 첫날이다. 제주는 1도, 바람이 세게 분다. 체감은 영하 십몇 도라고 한다. 오후 늦게부터 눈이 온다니 아침에 마당 한번 대충 쓸어 놓고 들어왔다. 아침에 딸 방 문 두드려서 “새해 복 많이 받아” 했더니 안에서 “넹.” 한 마디. 문은 안 열린다. 아내는 부엌에서 떡국 끓인다고 바쁘고. 할 일 없어서 폰 앨범을 2023년 1월까지 내려 봤다.</description>
+    </item>
+    <item>
+      <title>제주 3박 4일 맛집·동선 코스 — 5년차 도민이 실제로 다니는 권역별 묶음</title>
+      <link>https://doldamjeju.com/posts/tips-2027-01-01-course.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/tips-2027-01-01-course.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>3박 4일로 제주 오는 손님이 제일 많이 하는 실수가 하루에 동쪽이랑 서쪽을 다 넣는 거다. 5년 살아 보니 그렇게 다니면 하루 종일 운전만 하다 저녁에 지친다. 우리 집은 지금 하루에 한 권역만 잡는다. 제주시(공항·신제주), 애월·서쪽, 성산·동쪽, 서귀포·남쪽 — 이렇게 네 덩이로 나눠 놓으면 3박 4일이 오히려 느슨하다. 손님 데리고 실제로 다니는 순서 그대로 적어 둔다.</description>
+    </item>
+    <item>
+      <title>제주 고등어회·갈치구이 어디 갈까? 직접 먹어본 곳 솔직 비교</title>
+      <link>https://doldamjeju.com/posts/tips-2027-01-01-seafood-compare.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/tips-2027-01-01-seafood-compare.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>고등어회랑 갈치구이는 제주 와서 꼭 먹어 봐야 하는 메뉴인데, 막상 찾아보면 가격 차이가 커서 어디로 가야 할지 모르겠다. 5년 살면서 지갑 열고 직접 먹어 본 네 곳을 가격·영업시간·주차까지 그대로 비교해 둔다. 모슬포 두 집은 고등어회, 서귀포는 활 고등어회, 애월은 통갈치구이다. 아래 가격은 전부 내가 간 날 가게에서 낸 값이고, 영업시간과 휴무는 바뀔 수 있으니 가기 전에 한 번 더 보는 게 좋다.</description>
     </item>
     <item>
       <title>7월 캠핑카 사진 속 구름이는 아내만 올려다보고 있었다</title>

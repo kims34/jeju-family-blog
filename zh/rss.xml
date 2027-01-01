@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
-    <lastBuildDate>Fri, 01 Jan 2027 15:23:26 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:44:34 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -24,6 +24,22 @@
       <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
       <category>济州日常</category>
       <description>新年第一天，济州1度、风很大，说傍晚要下雪。翻手机相册翻到2023年1月17日在海边咖啡店窗边拍的照片：那时候云朵还小，一只手就能托起来，背后是冬天的海。</description>
+    </item>
+    <item>
+      <title>济州3晚4天美食动线：住满5年的本地人按区域这样排</title>
+      <link>https://doldamjeju.com/zh/posts/tips-2027-01-01-course.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/tips-2027-01-01-course.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>济州生活贴士</category>
+      <description>3晚4天最怕一天横穿东西两头。住济州第5年，我们家现在一天只排一个区域：济州市（机场·新济州）→ 涯月·西部 → 城山·东部 → 西归浦·南部。实际吃过的店、价格和休息日都写在里面了。</description>
+    </item>
+    <item>
+      <title>济州青花鱼刺身·烤带鱼去哪吃？亲自吃过的4家老实对比</title>
+      <link>https://doldamjeju.com/zh/posts/tips-2027-01-01-seafood-compare.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/tips-2027-01-01-seafood-compare.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>济州生活贴士</category>
+      <description>济州必吃的青花鱼刺身和烤带鱼，价格差得不小。住了5年、自费吃过四家：摹瑟浦的两家青花鱼刺身、西归浦的活鱼刺身、涯月的整条烤带鱼，把价格、时间、停车一起摆出来比。</description>
     </item>
     <item>
       <title>7月房车里的那张照片，云朵只抬头盯着老婆</title>
