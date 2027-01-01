@@ -9,7 +9,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -20,7 +20,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -31,7 +31,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -42,7 +42,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -53,27 +53,39 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://doldamjeju.com/rss.xml</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://doldamjeju.com/zh/rss.xml</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://doldamjeju.com/posts/2027-01-01.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2027-01-01.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2027-01-01.html"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/day-2027-01-01.jpg</image:loc>
+      <image:title>새해 첫날, 구름이는 4년 전 겨울 바다에서 한 손만 했다</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://doldamjeju.com/posts/2026-12-30.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-30.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-30.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -85,7 +97,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-30-minkyung.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-30-minkyung.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-30-minkyung.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -97,7 +109,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-29.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -109,7 +121,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-29-gohyang.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29-gohyang.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29-gohyang.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -121,7 +133,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-29-slowmatcha.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29-slowmatcha.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29-slowmatcha.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -133,7 +145,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-28.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-28.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-28.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -145,7 +157,7 @@
     <loc>https://doldamjeju.com/posts/zh-guide-2026-12-27.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/zh-guide-2026-12-27.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/zh-guide-2026-12-27.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -157,7 +169,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-28-dokkaebi.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-28-dokkaebi.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-28-dokkaebi.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -169,7 +181,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-27-jeilsusan.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-27-jeilsusan.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-27-jeilsusan.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -181,7 +193,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-27-camper-snow.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-27-camper-snow.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-27-camper-snow.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -193,7 +205,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-27-seureureuk.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-27-seureureuk.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-27-seureureuk.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -205,7 +217,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-26-snow.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-26-snow.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-26-snow.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -217,7 +229,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-26-mrsdudley.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-26-mrsdudley.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-26-mrsdudley.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -229,7 +241,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-26.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-26.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-26.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -241,7 +253,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-29-panpogeuttae.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29-panpogeuttae.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29-panpogeuttae.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -253,7 +265,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-24-haemu.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-24-haemu.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-24-haemu.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -265,7 +277,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-30-matna.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-30-matna.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-30-matna.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -277,7 +289,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-29-oneunjeong.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29-oneunjeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29-oneunjeong.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -289,7 +301,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-21-dongbaek.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-21-dongbaek.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-21-dongbaek.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -301,7 +313,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-20-bisugi.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-20-bisugi.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-20-bisugi.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -313,7 +325,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-19.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-19.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-19.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -325,7 +337,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-20-beomil.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-20-beomil.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-20-beomil.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -337,7 +349,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-19-cheongun.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-19-cheongun.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-19-cheongun.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -349,7 +361,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-18-dontteongi.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-18-dontteongi.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-18-dontteongi.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -361,7 +373,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-17-dangkae.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-17-dangkae.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-17-dangkae.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -373,7 +385,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-16-maji.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-16-maji.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-16-maji.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -385,7 +397,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-15-miyeong.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-15-miyeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-15-miyeong.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -397,7 +409,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-15.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-15.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-15.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -409,7 +421,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-14-ilpum.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-14-ilpum.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-14-ilpum.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -421,7 +433,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-13-budu.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-13-budu.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-13-budu.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -433,7 +445,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-12.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-12.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-12.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -445,7 +457,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-12-gwanghae.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-12-gwanghae.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-12-gwanghae.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -457,7 +469,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-11-samhwa.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-11-samhwa.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-11-samhwa.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -469,7 +481,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-10-goijeong.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-10-goijeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-10-goijeong.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -481,7 +493,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-09-mangangchon.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-09-mangangchon.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-09-mangangchon.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -493,7 +505,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-06.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-06.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-06.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -505,7 +517,7 @@
     <loc>https://doldamjeju.com/posts/2026-12-04-gyutaene.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-04-gyutaene.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-04-gyutaene.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -517,7 +529,7 @@
     <loc>https://doldamjeju.com/posts/2026-11-28.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-28.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-28.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -529,7 +541,7 @@
     <loc>https://doldamjeju.com/posts/2026-11-22.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-22.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-22.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -541,7 +553,7 @@
     <loc>https://doldamjeju.com/posts/2026-11-20-guksiteumeong.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-20-guksiteumeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-20-guksiteumeong.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -553,7 +565,7 @@
     <loc>https://doldamjeju.com/posts/2026-11-15.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-15.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-15.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -565,7 +577,7 @@
     <loc>https://doldamjeju.com/posts/2026-11-11-gaengine.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-11-gaengine.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-11-gaengine.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -577,7 +589,7 @@
     <loc>https://doldamjeju.com/posts/2026-11-07.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-07.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-07.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -589,7 +601,7 @@
     <loc>https://doldamjeju.com/posts/2026-11-03-cheongchosu.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-03-cheongchosu.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-03-cheongchosu.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -601,7 +613,7 @@
     <loc>https://doldamjeju.com/posts/2026-10-30-sinjeju-bomal.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-30-sinjeju-bomal.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-30-sinjeju-bomal.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -613,7 +625,7 @@
     <loc>https://doldamjeju.com/posts/2026-10-22-moonheeyoung.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-22-moonheeyoung.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-22-moonheeyoung.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -625,7 +637,7 @@
     <loc>https://doldamjeju.com/posts/2026-10-25.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-25.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-25.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -637,7 +649,7 @@
     <loc>https://doldamjeju.com/posts/2026-10-18.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-18.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-18.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -649,7 +661,7 @@
     <loc>https://doldamjeju.com/posts/2026-10-12-gosari.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-12-gosari.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-12-gosari.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -661,7 +673,7 @@
     <loc>https://doldamjeju.com/posts/2026-10-09.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-09.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-09.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -673,7 +685,7 @@
     <loc>https://doldamjeju.com/posts/2026-10-03-ollae.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-03-ollae.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-03-ollae.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -685,7 +697,7 @@
     <loc>https://doldamjeju.com/posts/2026-09-26-barojokbal.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-09-26-barojokbal.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-09-26-barojokbal.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -697,7 +709,7 @@
     <loc>https://doldamjeju.com/posts/2026-09-20.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-09-20.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-09-20.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -709,7 +721,7 @@
     <loc>https://doldamjeju.com/posts/2026-09-16-kkosin.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-09-16-kkosin.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-09-16-kkosin.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -721,7 +733,7 @@
     <loc>https://doldamjeju.com/posts/2026-09-12.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-09-12.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-09-12.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -733,7 +745,7 @@
     <loc>https://doldamjeju.com/posts/2026-09-05-sunflower.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-09-05-sunflower.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-09-05-sunflower.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -745,7 +757,7 @@
     <loc>https://doldamjeju.com/posts/2026-08-29.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-08-29.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-08-29.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -757,7 +769,7 @@
     <loc>https://doldamjeju.com/posts/2026-08-20.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-08-20.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-08-20.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -769,7 +781,7 @@
     <loc>https://doldamjeju.com/posts/2026-08-22-hallagalbi.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-08-22-hallagalbi.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-08-22-hallagalbi.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -781,7 +793,7 @@
     <loc>https://doldamjeju.com/posts/2026-08-15-seomun.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-08-15-seomun.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-08-15-seomun.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -793,7 +805,7 @@
     <loc>https://doldamjeju.com/posts/2026-08-03.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-08-03.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-08-03.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -805,7 +817,7 @@
     <loc>https://doldamjeju.com/posts/2026-08-04-neulbom.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-08-04-neulbom.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-08-04-neulbom.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -817,7 +829,7 @@
     <loc>https://doldamjeju.com/posts/2026-07-18-haenyeochon.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-07-18-haenyeochon.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-07-18-haenyeochon.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -829,7 +841,7 @@
     <loc>https://doldamjeju.com/posts/2026-07-12-suksungdo.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-07-12-suksungdo.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-07-12-suksungdo.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -841,7 +853,7 @@
     <loc>https://doldamjeju.com/posts/2026-07-26.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-07-26.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-07-26.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -853,7 +865,7 @@
     <loc>https://doldamjeju.com/posts/2026-07-18.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-07-18.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-07-18.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -865,7 +877,7 @@
     <loc>https://doldamjeju.com/posts/2026-07-04.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-07-04.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-07-04.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -877,7 +889,7 @@
     <loc>https://doldamjeju.com/posts/2026-06-28-woojin.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-06-28-woojin.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-06-28-woojin.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -889,7 +901,7 @@
     <loc>https://doldamjeju.com/posts/2026-06-21.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-06-21.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-06-21.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -901,7 +913,7 @@
     <loc>https://doldamjeju.com/posts/2026-06-14.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-06-14.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-06-14.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -913,7 +925,7 @@
     <loc>https://doldamjeju.com/posts/2026-06-06.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-06-06.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-06-06.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -925,7 +937,7 @@
     <loc>https://doldamjeju.com/posts/2026-05-23.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-05-23.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-05-23.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -937,7 +949,7 @@
     <loc>https://doldamjeju.com/posts/2026-05-17-jamae.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-05-17-jamae.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-05-17-jamae.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -949,7 +961,7 @@
     <loc>https://doldamjeju.com/posts/2026-05-09.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-05-09.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-05-09.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -961,7 +973,7 @@
     <loc>https://doldamjeju.com/posts/2026-04-25.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-04-25.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-04-25.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -973,7 +985,7 @@
     <loc>https://doldamjeju.com/posts/2026-04-11.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-04-11.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-04-11.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -985,7 +997,7 @@
     <loc>https://doldamjeju.com/posts/2026-04-04.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-04-04.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-04-04.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -997,7 +1009,7 @@
     <loc>https://doldamjeju.com/posts/2026-03-28.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-03-28.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-03-28.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1009,7 +1021,7 @@
     <loc>https://doldamjeju.com/posts/2026-03-14.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-03-14.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-03-14.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1018,10 +1030,22 @@
     </image:image>
   </url>
   <url>
+    <loc>https://doldamjeju.com/zh/posts/2027-01-01.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2027-01-01.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2027-01-01.html"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/day-2027-01-01.jpg</image:loc>
+      <image:title>新年第一天，四年前的冬天海边，云朵一只手就托住了</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://doldamjeju.com/zh/posts/2026-12-30.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-30.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-30.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1033,7 +1057,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-30-minkyung.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-30-minkyung.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-30-minkyung.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1045,7 +1069,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-29.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1057,7 +1081,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-29-gohyang.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29-gohyang.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29-gohyang.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1069,7 +1093,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-29-slowmatcha.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29-slowmatcha.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29-slowmatcha.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1081,7 +1105,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-28.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-28.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-28.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1093,7 +1117,7 @@
     <loc>https://doldamjeju.com/zh/posts/zh-guide-2026-12-27.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/zh-guide-2026-12-27.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/zh-guide-2026-12-27.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1105,7 +1129,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-28-dokkaebi.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-28-dokkaebi.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-28-dokkaebi.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1117,7 +1141,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-27-jeilsusan.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-27-jeilsusan.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-27-jeilsusan.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1129,7 +1153,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-27-camper-snow.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-27-camper-snow.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-27-camper-snow.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1141,7 +1165,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-27-seureureuk.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-27-seureureuk.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-27-seureureuk.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1153,7 +1177,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-26-snow.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-26-snow.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-26-snow.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1165,7 +1189,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-26-mrsdudley.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-26-mrsdudley.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-26-mrsdudley.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1177,7 +1201,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-26.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-26.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-26.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1189,7 +1213,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-29-panpogeuttae.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29-panpogeuttae.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29-panpogeuttae.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1201,7 +1225,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-24-haemu.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-24-haemu.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-24-haemu.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1213,7 +1237,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-30-matna.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-30-matna.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-30-matna.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1225,7 +1249,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-29-oneunjeong.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-29-oneunjeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-29-oneunjeong.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1237,7 +1261,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-21-dongbaek.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-21-dongbaek.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-21-dongbaek.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1249,7 +1273,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-20-bisugi.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-20-bisugi.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-20-bisugi.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1261,7 +1285,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-19.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-19.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-19.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1273,7 +1297,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-20-beomil.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-20-beomil.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-20-beomil.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1285,7 +1309,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-19-cheongun.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-19-cheongun.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-19-cheongun.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1297,7 +1321,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-18-dontteongi.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-18-dontteongi.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-18-dontteongi.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1309,7 +1333,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-17-dangkae.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-17-dangkae.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-17-dangkae.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1321,7 +1345,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-16-maji.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-16-maji.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-16-maji.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1333,7 +1357,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-15-miyeong.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-15-miyeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-15-miyeong.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1345,7 +1369,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-15.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-15.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-15.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1357,7 +1381,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-14-ilpum.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-14-ilpum.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-14-ilpum.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1369,7 +1393,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-13-budu.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-13-budu.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-13-budu.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1381,7 +1405,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-12.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-12.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-12.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1393,7 +1417,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-12-gwanghae.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-12-gwanghae.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-12-gwanghae.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1405,7 +1429,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-11-samhwa.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-11-samhwa.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-11-samhwa.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1417,7 +1441,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-10-goijeong.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-10-goijeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-10-goijeong.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1429,7 +1453,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-09-mangangchon.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-09-mangangchon.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-09-mangangchon.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1441,7 +1465,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-06.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-06.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-06.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1453,7 +1477,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-12-04-gyutaene.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-12-04-gyutaene.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-12-04-gyutaene.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1465,7 +1489,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-11-28.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-28.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-28.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1477,7 +1501,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-11-22.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-22.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-22.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1489,7 +1513,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-11-20-guksiteumeong.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-20-guksiteumeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-20-guksiteumeong.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1501,7 +1525,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-11-15.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-15.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-15.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1513,7 +1537,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-11-11-gaengine.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-11-gaengine.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-11-gaengine.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1525,7 +1549,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-11-07.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-07.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-07.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1537,7 +1561,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-11-03-cheongchosu.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-11-03-cheongchosu.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-11-03-cheongchosu.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1549,7 +1573,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-10-30-sinjeju-bomal.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-30-sinjeju-bomal.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-30-sinjeju-bomal.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1561,7 +1585,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-10-22-moonheeyoung.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-22-moonheeyoung.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-22-moonheeyoung.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1573,7 +1597,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-10-25.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-25.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-25.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1585,7 +1609,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-10-18.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-18.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-18.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1597,7 +1621,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-10-12-gosari.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-12-gosari.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-12-gosari.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1609,7 +1633,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-10-09.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-09.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-09.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1621,7 +1645,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-10-03-ollae.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-10-03-ollae.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-10-03-ollae.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1633,7 +1657,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-09-26-barojokbal.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-09-26-barojokbal.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-09-26-barojokbal.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1645,7 +1669,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-09-20.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-09-20.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-09-20.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1657,7 +1681,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-09-16-kkosin.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-09-16-kkosin.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-09-16-kkosin.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1669,7 +1693,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-09-12.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-09-12.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-09-12.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1681,7 +1705,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-09-05-sunflower.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-09-05-sunflower.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-09-05-sunflower.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1693,7 +1717,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-08-29.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-08-29.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-08-29.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1705,7 +1729,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-08-20.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-08-20.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-08-20.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1717,7 +1741,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-08-22-hallagalbi.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-08-22-hallagalbi.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-08-22-hallagalbi.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1729,7 +1753,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-08-15-seomun.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-08-15-seomun.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-08-15-seomun.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1741,7 +1765,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-08-03.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-08-03.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-08-03.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1753,7 +1777,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-08-04-neulbom.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-08-04-neulbom.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-08-04-neulbom.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1765,7 +1789,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-07-18-haenyeochon.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-07-18-haenyeochon.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-07-18-haenyeochon.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1777,7 +1801,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-07-12-suksungdo.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-07-12-suksungdo.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-07-12-suksungdo.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1789,7 +1813,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-07-26.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-07-26.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-07-26.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1801,7 +1825,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-07-18.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-07-18.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-07-18.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1813,7 +1837,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-07-04.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-07-04.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-07-04.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1825,7 +1849,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-06-28-woojin.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-06-28-woojin.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-06-28-woojin.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1837,7 +1861,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-06-21.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-06-21.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-06-21.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1849,7 +1873,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-06-14.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-06-14.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-06-14.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1861,7 +1885,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-06-06.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-06-06.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-06-06.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1873,7 +1897,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-05-23.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-05-23.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-05-23.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1885,7 +1909,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-05-17-jamae.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-05-17-jamae.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-05-17-jamae.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1897,7 +1921,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-05-09.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-05-09.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-05-09.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1909,7 +1933,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-04-25.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-04-25.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-04-25.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1921,7 +1945,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-04-11.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-04-11.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-04-11.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1933,7 +1957,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-04-04.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-04-04.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-04-04.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1945,7 +1969,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-03-28.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-03-28.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-03-28.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1957,7 +1981,7 @@
     <loc>https://doldamjeju.com/zh/posts/2026-03-14.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2026-03-14.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2026-03-14.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1970,7 +1994,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/area/nohyeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/area/nohyeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/area/nohyeong.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1979,7 +2003,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/area/nohyeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/area/nohyeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/area/nohyeong.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1988,7 +2012,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/area/nohyeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/area/nohyeong.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/area/nohyeong.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1997,7 +2021,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/area/city.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/area/city.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/area/city.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2006,7 +2030,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/area/city.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/area/city.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/area/city.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2015,7 +2039,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/area/city.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/area/city.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/area/city.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2024,7 +2048,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/area/east.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/area/east.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/area/east.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2033,7 +2057,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/area/east.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/area/east.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/area/east.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2042,7 +2066,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/area/east.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/area/east.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/area/east.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2051,7 +2075,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/area/seogwipo.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/area/seogwipo.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/area/seogwipo.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2060,7 +2084,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/area/seogwipo.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/area/seogwipo.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/area/seogwipo.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2069,7 +2093,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/area/seogwipo.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/area/seogwipo.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/area/seogwipo.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2077,7 +2101,7 @@
     <loc>https://doldamjeju.com/zh/theme/airport.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/airport.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/theme/airport.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2085,7 +2109,7 @@
     <loc>https://doldamjeju.com/zh-tw/theme/airport.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/airport.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/theme/airport.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2093,7 +2117,7 @@
     <loc>https://doldamjeju.com/zh/theme/noodle.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/noodle.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/theme/noodle.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2101,7 +2125,7 @@
     <loc>https://doldamjeju.com/zh-tw/theme/noodle.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/noodle.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/theme/noodle.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2109,7 +2133,7 @@
     <loc>https://doldamjeju.com/zh/theme/pork.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/pork.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/theme/pork.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2117,7 +2141,7 @@
     <loc>https://doldamjeju.com/zh-tw/theme/pork.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/pork.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/theme/pork.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2125,7 +2149,7 @@
     <loc>https://doldamjeju.com/zh/theme/kimbap.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/kimbap.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/theme/kimbap.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2133,7 +2157,7 @@
     <loc>https://doldamjeju.com/zh-tw/theme/kimbap.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/kimbap.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://doldamjeju.com/zh-tw/theme/kimbap.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2143,7 +2167,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/airport-noodle.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/airport-noodle.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/airport-noodle.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2153,7 +2177,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/airport-noodle.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/airport-noodle.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/airport-noodle.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2163,7 +2187,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/airport-noodle.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/airport-noodle.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/airport-noodle.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2173,7 +2197,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/airport-noodle.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/airport-noodle.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/airport-noodle.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2183,7 +2207,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/black-pork.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/black-pork.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/black-pork.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2193,7 +2217,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/black-pork.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/black-pork.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/black-pork.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2203,7 +2227,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/black-pork.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/black-pork.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/black-pork.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2213,7 +2237,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/black-pork.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/black-pork.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/black-pork.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2223,7 +2247,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/seafood.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/seafood.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/seafood.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2233,7 +2257,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/seafood.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/seafood.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/seafood.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2243,7 +2267,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/seafood.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/seafood.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/seafood.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2253,7 +2277,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/seafood.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/seafood.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/seafood.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2263,7 +2287,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/easy-parking.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/easy-parking.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/easy-parking.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2273,7 +2297,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/easy-parking.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/easy-parking.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/easy-parking.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2283,7 +2307,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/easy-parking.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/easy-parking.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/easy-parking.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2293,7 +2317,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/theme/easy-parking.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/theme/easy-parking.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/theme/easy-parking.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2303,7 +2327,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/about.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/about.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -2313,7 +2337,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/about.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/about.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -2323,7 +2347,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/about.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/about.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -2333,7 +2357,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/about.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/about.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -2343,7 +2367,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/privacy.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -2353,7 +2377,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/privacy.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -2363,7 +2387,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/privacy.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -2373,7 +2397,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/privacy.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -2383,7 +2407,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/contact.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -2393,7 +2417,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/contact.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -2403,7 +2427,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/contact.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -2413,7 +2437,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/contact.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -2423,7 +2447,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/map.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/map.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/map.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2433,7 +2457,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/map.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/map.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/map.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2443,7 +2467,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/map.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/map.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/map.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2453,7 +2477,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/map.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doldamjeju.com/en/map.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://doldamjeju.com/ja/map.html"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

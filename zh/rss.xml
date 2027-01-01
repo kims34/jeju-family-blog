@@ -5,11 +5,11 @@
     <link>https://doldamjeju.com/zh/</link>
     <description>定居济州第5年的一家四口自费记录：济州岛美食真实测评、优缺点与韩文地址、济州旅行实用贴士、家庭日常。无赞助。</description>
     <language>zh-CN</language>
-    <copyright>© 2026 济州石墙之家 (doldamjeju.com)</copyright>
+    <copyright>© 2027 济州石墙之家 (doldamjeju.com)</copyright>
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 18:55:59 +0900</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:23:26 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -17,6 +17,14 @@
       <title>济州石墙之家</title>
       <link>https://doldamjeju.com/zh/</link>
     </image>
+    <item>
+      <title>新年第一天，四年前的冬天海边，云朵一只手就托住了</title>
+      <link>https://doldamjeju.com/zh/posts/2027-01-01.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2027-01-01.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>济州日常</category>
+      <description>新年第一天，济州1度、风很大，说傍晚要下雪。翻手机相册翻到2023年1月17日在海边咖啡店窗边拍的照片：那时候云朵还小，一只手就能托起来，背后是冬天的海。</description>
+    </item>
     <item>
       <title>7月房车里的那张照片，云朵只抬头盯着老婆</title>
       <link>https://doldamjeju.com/zh/posts/2026-12-30.html</link>
