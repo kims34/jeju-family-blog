@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
-    <lastBuildDate>Sat, 02 Jan 2027 15:02:55 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:21:21 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -17,6 +17,14 @@
       <title>济州石墙之家</title>
       <link>https://doldamjeju.com/zh/</link>
     </image>
+    <item>
+      <title>春节前一天，西归浦窗边积着雪，云朵在桌上歪了歪头</title>
+      <link>https://doldamjeju.com/zh/posts/2027-01-02.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2027-01-02.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+      <category>济州日常</category>
+      <description>周六，济州4度、西北风很大，说下午要飘雪。看着趴在窗前的云朵，翻手机相册翻到2023年1月21日——春节前一天在西归浦窗边拍的照片：窗外一片雪，云朵戴着粉色胸背带坐在橙色桌上歪着头。晚上给女儿看，她先认出了旁边的平板。</description>
+    </item>
     <item>
       <title>济州1100道路·516道路下雪封路？出发前先看这三个地方</title>
       <link>https://doldamjeju.com/zh/posts/tips-2027-01-02.html</link>

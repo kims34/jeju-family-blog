@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
-    <lastBuildDate>Sat, 02 Jan 2027 15:02:55 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:21:21 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -17,6 +17,14 @@
       <title>제주 돌담집</title>
       <link>https://doldamjeju.com/</link>
     </image>
+    <item>
+      <title>설 전날 눈 쌓인 서귀포 창가, 구름이는 테이블 위에서 고개를 갸웃했다</title>
+      <link>https://doldamjeju.com/posts/2027-01-02.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/2027-01-02.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+      <category>제주 일상</category>
+      <description>토요일이다. 제주는 4도, 북서풍이 시속 35킬로로 분다. 체감은 영하 8도란다. 오후엔 눈발이 날린다니 나갈 생각은 접었다. 구름이가 창문에 앞발 걸고 밖을 본다. 그 뒤통수를 보다가 폰 사진첩을 뒤졌는데, 거의 4년 전 사진이 나왔다. 2023년 1월 21일. 설날 전날이었다.</description>
+    </item>
     <item>
       <title>1100도로·5·16도로 눈길 통제, 출발 전에 보는 곳 세 군데</title>
       <link>https://doldamjeju.com/posts/tips-2027-01-02.html</link>
