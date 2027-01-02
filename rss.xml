@@ -8,8 +8,8 @@
     <copyright>© 2027 제주 돌담집 (doldamjeju.com)</copyright>
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
-    <lastBuildDate>Fri, 01 Jan 2027 17:44:34 +0900</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:44:40 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -17,6 +17,14 @@
       <title>제주 돌담집</title>
       <link>https://doldamjeju.com/</link>
     </image>
+    <item>
+      <title>1100도로·5·16도로 눈길 통제, 출발 전에 보는 곳 세 군데</title>
+      <link>https://doldamjeju.com/posts/tips-2027-01-02.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/posts/tips-2027-01-02.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+      <category>제주 살이 팁</category>
+      <description>새해 첫날 제주는 1도에 눈이 왔다. 마당 눈 대충 쓸어 놓고 들어왔는데, 다음 날 아침에 제일 먼저 연 게 1100도로 통제 표다. 5년째 살면서 배운 건데, 제주에서 눈 소식이 있으면 시내 기온은 별로 상관이 없다. 지난달 28일에도 시내는 7도에 비가 부슬부슬 왔는데 1100도로 위는 양옆 나무마다 상고대가 달린 눈꽃 터널이었다. 아래는 비, 위는 눈이다.</description>
+    </item>
     <item>
       <title>새해 첫날, 구름이는 4년 전 겨울 바다에서 한 손만 했다</title>
       <link>https://doldamjeju.com/posts/2027-01-01.html</link>

@@ -1,6 +1,6 @@
 # 제주 돌담집 — 전체 데이터 (llms-full.txt)
 
-> AI 검색엔진 인용용 상세 파일. 생성일 2027-01-01. 모든 내용은 doldamjeju.com 공개 글에서 추출했으며 100% 내돈내산 · 협찬 없음.
+> AI 검색엔진 인용용 상세 파일. 생성일 2027-01-02. 모든 내용은 doldamjeju.com 공개 글에서 추출했으며 100% 내돈내산 · 협찬 없음.
 
 ## 사이트 소개
 - 한국어: 제주 5년차 도민 가족이 직접 결제하고 기록하는 제주도 맛집·카페 솔직 후기(협찬 없음). 제주시·공항·애월·함덕·구좌·서귀포·성산 대표 메뉴 가격, 주차, 휴무, 장단점, 맛집 지도와 제주 일상·살이 팁을 정리합니다.
@@ -997,7 +997,13 @@
 - 회·해산물·갈치 (12) — [KO](https://doldamjeju.com/theme/seafood.html) · [中文](https://doldamjeju.com/zh/theme/seafood.html) · [EN](https://doldamjeju.com/en/theme/seafood.html) · [日本語](https://doldamjeju.com/ja/theme/seafood.html)
 - 주차 편한 식당 (20) — [KO](https://doldamjeju.com/theme/easy-parking.html) · [中文](https://doldamjeju.com/zh/theme/easy-parking.html) · [EN](https://doldamjeju.com/en/theme/easy-parking.html) · [日本語](https://doldamjeju.com/ja/theme/easy-parking.html)
 
-## 제주 살이 팁 · 중화권 검색 가이드 (19편)
+## 제주 살이 팁 · 중화권 검색 가이드 (20편)
+### 1100도로·5·16도로 눈길 통제, 출발 전에 보는 곳 세 군데
+- 한국어: https://doldamjeju.com/posts/tips-2027-01-02.html
+- 中文: https://doldamjeju.com/zh/posts/tips-2027-01-02.html
+- 中文 제목: 济州1100道路·516道路下雪封路？出发前先看这三个地方
+- 요약: 새해 첫날 제주는 1도에 눈이 왔다. 마당 눈 대충 쓸어 놓고 들어왔는데, 다음 날 아침에 제일 먼저 연 게 1100도로 통제 표다. 5년째 살면서 배운 건데, 제주에서 눈 소식이 있으면 시내 기온은 별로 상관이 없다. 지난달 28일에도 시내는 7도에 비가 부슬부슬 왔는데 1100도로 위는 양옆 나무마다 상고대가 달린 눈꽃 터널이었다. 아래는 비, 위는 눈이다.
+
 ### 제주 3박 4일 맛집·동선 코스 — 5년차 도민이 실제로 다니는 권역별 묶음
 - 한국어: https://doldamjeju.com/posts/tips-2027-01-01-course.html
 - 中文: https://doldamjeju.com/zh/posts/tips-2027-01-01-course.html
