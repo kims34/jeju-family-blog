@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
-    <lastBuildDate>Sat, 02 Jan 2027 14:58:45 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:02:55 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -17,14 +17,6 @@
       <title>제주 돌담집</title>
       <link>https://doldamjeju.com/</link>
     </image>
-    <item>
-      <title>바람 35km 부는 토요일, 구름이는 돌담 밑에서 딱 멈췄다</title>
-      <link>https://doldamjeju.com/posts/2027-01-02.html</link>
-      <guid isPermaLink="true">https://doldamjeju.com/posts/2027-01-02.html</guid>
-      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
-      <category>제주 일상</category>
-      <description>토요일이다. 제주는 4도, 북서풍이 시속 35킬로로 분다. 체감은 영하 8도란다. 아침에 마당에 나갔다가 캠핑카 위에 덮어 둔 방수포 펄럭이는 소리에 발이 멈췄다. 묶어 둔 끈 한쪽이 풀렸더라. 장갑도 없이 나가서 손 시린 거 참아 가며 다시 매고 들어왔다. 아내는 문가에 서서 “오후엔 진눈깨비 온다던데” 한마디 던지고 부엌으로 간다.</description>
-    </item>
     <item>
       <title>1100도로·5·16도로 눈길 통제, 출발 전에 보는 곳 세 군데</title>
       <link>https://doldamjeju.com/posts/tips-2027-01-02.html</link>
