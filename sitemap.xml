@@ -70,6 +70,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://doldamjeju.com/posts/2027-01-02.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2027-01-02.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2027-01-02.html"/>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/day-2027-01-02.png</image:loc>
+      <image:title>바람 35km 부는 토요일, 구름이는 돌담 밑에서 딱 멈췄다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://doldamjeju.com/posts/tips-2027-01-02.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/tips-2027-01-02.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/tips-2027-01-02.html"/>
@@ -1063,6 +1075,18 @@
     <image:image>
       <image:loc>https://doldamjeju.com/tip-2026-03-14-west-east.jpg</image:loc>
       <image:title>제주 동쪽 vs 서쪽, 주말 하루 나들이 동선 잡는 법</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://doldamjeju.com/zh/posts/2027-01-02.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://doldamjeju.com/posts/2027-01-02.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://doldamjeju.com/zh/posts/2027-01-02.html"/>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://doldamjeju.com/day-2027-01-02.png</image:loc>
+      <image:title>周六风速35公里，云朵在石墙根下一坐就不走了</image:title>
     </image:image>
   </url>
   <url>

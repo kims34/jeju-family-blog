@@ -9,7 +9,7 @@
     <generator>doldamjeju build_posts.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
-    <lastBuildDate>Sat, 02 Jan 2027 14:44:40 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:58:45 +0900</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://doldamjeju.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -17,6 +17,14 @@
       <title>济州石墙之家</title>
       <link>https://doldamjeju.com/zh/</link>
     </image>
+    <item>
+      <title>周六风速35公里，云朵在石墙根下一坐就不走了</title>
+      <link>https://doldamjeju.com/zh/posts/2027-01-02.html</link>
+      <guid isPermaLink="true">https://doldamjeju.com/zh/posts/2027-01-02.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+      <category>济州日常</category>
+      <description>周六的济州4度，西北风每小时35公里，体感零下8度。早上带云朵散步，风比雪还厉害，它走到石墙根下就一屁股坐下，抬头看着我，一步也不肯走了。回到家，平时周六早上关着房门的女儿出来说，要跟朋友去市里，还先开口让我开车送她。</description>
+    </item>
     <item>
       <title>济州1100道路·516道路下雪封路？出发前先看这三个地方</title>
       <link>https://doldamjeju.com/zh/posts/tips-2027-01-02.html</link>
